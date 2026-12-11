@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Markedsverdi for boliger og eiendomsinvestering",
+    "description": "Fırsat Bul sammenligner en annonse med lignende annonser i samme distrikt, anslår markedsverdien og rangerer boliger under markedspris. En iPhone-app.",
+    "og": "Betaler du for mye for en bolig? Se anslått markedsverdi før du gir et bud."
+  },
+  "ui": {
+    "nav_label": "Nettsted",
+    "download": "Last ned",
+    "platforms": "for iPhone",
+    "language": "Språk"
+  },
+  "nav": [
+    "Kupp",
+    "Analyse",
+    "Søk kupp",
+    "Kort",
+    "Mer",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "Appikon for Fırsat Bul",
+    "lead": "Se boligene under markedspris først.",
+    "cta2": "Slik fungerer det",
+    "alts": [
+      "Utforsk-skjermen: utvalgte kupp, kuppscore og andel under markedspris",
+      "Markeder-skjermen: boliger under markedspris og utvalgt kupp",
+      "Annonseanalyse: prisantydning, medianverdi for sammenlignbare boliger og anslått prisforskjell"
+    ]
+  },
+  "s1": {
+    "h": "Er prisen rimelig? Sammenlign med lignende boliger.",
+    "p": "Fırsat Bul sammenligner en annonse med lignende annonser i samme distrikt, anslår markedsverdien og rangerer annonser under markedspris for deg.",
+    "steps": [
+      [
+        "Velg kriterier.",
+        "Distrikt, rom, budsjett, byggets alder, skjøte og mulighet for boliglån."
+      ],
+      [
+        "Sammenlign.",
+        "Anslått markedsverdi ut fra medianprisen per m² for lignende annonser."
+      ],
+      [
+        "Grip kuppet.",
+        "Avstand til markedspris og kuppscore av 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Markeder-skjermen: boliger under markedspris"
+    ]
+  },
+  "s2": {
+    "h": "En kuppscore for hver annonse.",
+    "p": "Prisantydning, medianverdi for sammenlignbare boliger og anslått prisforskjell på én skjerm. Se hva som påvirker scoren, lignende annonser og et budintervall; les verdien også i gram gull og dollar.",
+    "link": "Prøv i appen",
+    "alt": "Kuppanalyse: prisantydning, medianverdi for sammenlignbare boliger og anslått prisforskjell"
+  },
+  "duo1": {
+    "h": "Flere nettsteder, én liste.",
+    "p": "Annonser samlet fra flere boligsider. Ligger samme bolig ute på flere sider, vises den som én annonse; hvert kupp har tillitsnivå og begrunnelse ved siden av.",
+    "alt": "Resultater i Søk kupp: kupp som passer kriteriene, med kuppscore"
+  },
+  "duo2": {
+    "h": "Sveip, lik, lagre.",
+    "p": "Bla gjennom kuppene ett om gangen med Kuppkort. Forkast det du ikke liker, lagre det du liker; et forkastet kort kommer aldri tilbake.",
+    "alt": "Kuppkort: kuppkort sortert etter score, med knapper for å forkaste og like"
+  },
+  "more": {
+    "h": "Alt klart før du gir et bud.",
+    "p": "Fra kalkulatorer til forhandlingsnotater: verktøy for investorer i én app.",
+    "cards": [
+      {
+        "h": "Lån, kostnader, leieavkastning",
+        "p": "Terminbeløp, dokumentavgift og skatter, oppussingsbudsjett; langsiktig leieavkastning og nedbetalingstid etter område.",
+        "alt": "Investorverktøy: lånekalkulator, kjøpskostnader, leieavkastning"
+      },
+      {
+        "h": "Forhandlingsassistent",
+        "p": "Første bud, målpris og øvre grense basert på lignende annonser, med en ferdig melding.",
+        "alt": "Annonseanalyse: kjøpskostnader, sjekkliste for visning og oppussingsbudsjett"
+      },
+      {
+        "h": "Kuppvarsel",
+        "p": "Gir beskjed når en ny annonse blant de skannede passer kriteriene dine for distrikt, rom, budsjett og score.",
+        "alt": "Utforsk-skjermen: søk kupp etter kriterier, mest lønnsomme og kuppkort"
+      },
+      {
+        "h": "Risikorapport",
+        "p": "Varsler om delt eierskap, brukstillatelse, mulighet for boliglån og uvanlige priser.",
+        "alt": "Søk kupp-skjermen: valg for varsel om nye kupp"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Ofte stilte spørsmål",
+    "items": [
+      {
+        "q": "Hvordan beregnes anslått markedsverdi?",
+        "a": "Ut fra medianprisen per m² for lignende annonser i samme distrikt. Ved hvert kupp står det hvor mange lignende annonser det er sammenlignet med, om annonsen også ligger ute på andre sider og hvor fersk den er."
+      },
+      {
+        "q": "Hva får jeg uten Pro?",
+        "a": "Kuppscore, markedsavvik og distrikt for hver annonse, pluss 3 detaljerte analyser per dag. Kuppvarsel, forhandlings- og risikoverktøy og ubegrensede analyser følger med Fırsat Bul Pro-abonnementet."
+      },
+      {
+        "q": "Finnes det en nettversjon?",
+        "a": "Nei. Fırsat Bul er en mobilapp som lastes ned fra App Store."
+      },
+      {
+        "q": "Lagres personopplysninger?",
+        "a": "Annonsørers navn, telefonnummer og bilder lagres ikke og vises ikke; telefonnumre og e-postadresser i annonsetekster skjules."
+      },
+      {
+        "q": "Er dette investeringsråd?",
+        "a": "Nei. Opplysningene er statistiske anslag basert på annonsedata, ikke investeringsråd."
+      }
+    ]
+  },
+  "download": {
+    "h": "Sjekk før du gir bud\npå neste bolig.",
+    "lead": "På App Store for iPhone."
+  },
+  "badges": {
+    "ios_small": "Last ned fra",
+    "android_small": "TILGJENGELIG PÅ",
+    "ios_aria": "Last ned fra App Store",
+    "android_aria": "Tilgjengelig på Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · på App Store som «Fırsat Bul: Eiendomsradar»",
+    "note": "Opplysningene er ikke investeringsråd, men statistiske anslag basert på annonsedata. Skjermbildene viser fiktive eksempelannonser.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Kupp",
+          "Analyse"
+        ]
+      ],
+      [
+        "Funksjoner",
+        [
+          "Søk kupp",
+          "Kuppkort",
+          "Investorverktøy"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Kundestøtte"
+        ]
+      ],
+      [
+        "Juridisk",
+        [
+          "Personvernerklæring",
+          "Bruksvilkår"
+        ]
+      ]
+    ],
+    "rights": "Alle rettigheter forbeholdt."
+  }
+}

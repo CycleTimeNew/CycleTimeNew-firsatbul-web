@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Market Value for Homes and Property Investment",
+    "description": "Fırsat Bul compares a listing with similar listings in the same district, estimates its market value and ranks homes priced below market. An iPhone app.",
+    "og": "Paying too much for a listing? See its estimated market value before you make an offer."
+  },
+  "ui": {
+    "nav_label": "Site",
+    "download": "Get",
+    "platforms": "for iPhone",
+    "language": "Language"
+  },
+  "nav": [
+    "Deals",
+    "Analysis",
+    "Deal Search",
+    "Cards",
+    "More",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "Fırsat Bul app icon",
+    "lead": "Be the first to spot homes below market.",
+    "cta2": "How it works",
+    "alts": [
+      "Discover screen: featured deals, deal score and below-market percentage",
+      "Markets screen: homes below market and the featured deal",
+      "Listing analysis: asking price, comparable median value and estimated price gap"
+    ]
+  },
+  "s1": {
+    "h": "Is the price fair? Check the comparables.",
+    "p": "Fırsat Bul compares a listing with similar listings in the same district, estimates its market value and ranks below-market listings for you.",
+    "steps": [
+      [
+        "Set your criteria.",
+        "District, rooms, budget, building age, title deed and mortgage eligibility."
+      ],
+      [
+        "Compare.",
+        "Estimated market value from the median price per m² of similar listings."
+      ],
+      [
+        "Catch the deal.",
+        "Below-market gap and a deal score out of 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Markets screen: homes below market"
+    ]
+  },
+  "s2": {
+    "h": "A deal score for every listing.",
+    "p": "Asking price, comparable median value and estimated price gap on one screen. See what drives the score, similar listings and an offer range; read the value in grams of gold and US dollars too.",
+    "link": "Try it in the app",
+    "alt": "Deal analysis: asking price, comparable median value and estimated price gap"
+  },
+  "duo1": {
+    "h": "Many sites, one list.",
+    "p": "Listings gathered from multiple listing sites. If the same home is posted on several sites, it shows up as a single listing; every deal comes with its confidence level and the reasoning behind it.",
+    "alt": "Deal Search results: deals matching your criteria and their deal score"
+  },
+  "duo2": {
+    "h": "Swipe, like, save.",
+    "p": "Browse deals one by one with Deal Cards. Pass on the ones you don't like and save the ones you do; a card you pass on never comes back.",
+    "alt": "Deal Cards: deal cards ranked by score, with pass and like buttons"
+  },
+  "more": {
+    "h": "Everything ready before you make an offer.",
+    "p": "From calculators to negotiation notes, investor tools in one app.",
+    "cards": [
+      {
+        "h": "Mortgage, costs, rental yield",
+        "p": "Mortgage payments, title deed fee and taxes, renovation budget; long-term rental yield and payback period by area.",
+        "alt": "Investor tools: mortgage calculator, purchase costs, rental yield"
+      },
+      {
+        "h": "Negotiation Assistant",
+        "p": "An opening offer, target price and ceiling based on similar listings, with a ready-made message.",
+        "alt": "Listing analysis: purchase costs, inspection checklist and renovation budget"
+      },
+      {
+        "h": "Deal alert",
+        "p": "Notifies you when a newly scanned listing matches your district, rooms, budget and score criteria.",
+        "alt": "Discover screen: search deals by criteria, most profitable and deal cards"
+      },
+      {
+        "h": "Risk report",
+        "p": "Warnings for shared title deeds, occupancy permits, mortgage eligibility and unusual prices.",
+        "alt": "Deal Search screen: option to get notified about new deals"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Frequently asked questions",
+    "items": [
+      {
+        "q": "How is the estimated market value calculated?",
+        "a": "From the median price per m² of similar listings in the same district. Each deal shows how many similar listings it was compared with, whether it is also posted on other sites and how recent it is."
+      },
+      {
+        "q": "What do I get without Pro?",
+        "a": "The deal score, market gap and district for every listing, plus 3 detailed analyses a day. Deal alerts, negotiation and risk tools, and unlimited analyses come with a Fırsat Bul Pro subscription."
+      },
+      {
+        "q": "Is there a web version?",
+        "a": "No. Fırsat Bul is a mobile app, downloaded from the App Store."
+      },
+      {
+        "q": "Is personal data stored?",
+        "a": "Listing owners' names, phone numbers and photos are never stored or shown; phone numbers and email addresses in listing descriptions are hidden."
+      },
+      {
+        "q": "Is this investment advice?",
+        "a": "No. The data shown are statistical estimates based on listing data, not investment advice."
+      }
+    ]
+  },
+  "download": {
+    "h": "Check before you make an offer\non your next listing.",
+    "lead": "On the App Store for iPhone."
+  },
+  "badges": {
+    "ios_small": "Download on the",
+    "android_small": "GET IT ON",
+    "ios_aria": "Download on the App Store",
+    "android_aria": "Get it on Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · on the App Store as “Fırsat Bul: Turkey Real Estate”",
+    "note": "The data shown are not investment advice; they are statistical estimates based on listing data. Screenshots use fictional sample listings.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Deals",
+          "Analysis"
+        ]
+      ],
+      [
+        "Features",
+        [
+          "Deal Search",
+          "Deal Cards",
+          "Investor tools"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Support"
+        ]
+      ],
+      [
+        "Legal",
+        [
+          "Privacy policy",
+          "Terms of use"
+        ]
+      ]
+    ],
+    "rights": "All rights reserved."
+  }
+}

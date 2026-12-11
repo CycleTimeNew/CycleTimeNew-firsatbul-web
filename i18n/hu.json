@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — piaci érték lakásvásárláshoz és ingatlanbefektetéshez",
+    "description": "A Fırsat Bul összeveti a hirdetést az ugyanabban a kerületben lévő hasonló hirdetésekkel, kiszámolja a becsült piaci értéket, és rangsorolja a piaci ár alatti ingatlanokat. iPhone-alkalmazás.",
+    "og": "Túl sokat fizetnél egy ingatlanért? Ajánlattétel előtt nézd meg a becsült piaci értéket."
+  },
+  "ui": {
+    "nav_label": "Webhely",
+    "download": "Letöltés",
+    "platforms": "iPhone-ra",
+    "language": "Nyelv"
+  },
+  "nav": [
+    "Lehetőségek",
+    "Elemzés",
+    "Lehetőségkereső",
+    "Kártyák",
+    "Továbbiak",
+    "GYIK"
+  ],
+  "hero": {
+    "icon_alt": "A Fırsat Bul alkalmazás ikonja",
+    "lead": "Lásd elsőként a piaci ár alatti ingatlant.",
+    "cta2": "Hogyan működik",
+    "alts": [
+      "Felfedezés képernyő: kiemelt lehetőségek, lehetőségpontszám és piaci ár alatti arány",
+      "Piacok képernyő: piaci ár alatti ingatlanok és kiemelt lehetőség",
+      "Hirdetéselemzés: hirdetési ár, az összehasonlítható hirdetések mediánértéke és a becsült árkülönbség"
+    ]
+  },
+  "s1": {
+    "h": "Korrekt az ár? Nézd meg összehasonlítható hirdetésekkel.",
+    "p": "A Fırsat Bul összeveti a hirdetést az ugyanabban a kerületben lévő hasonló hirdetésekkel, kiszámolja a becsült piaci értéket, és rangsorolja neked a piaci ár alatti hirdetéseket.",
+    "steps": [
+      [
+        "Add meg a feltételeidet.",
+        "Kerület, szobaszám, keret, az épület kora, tulajdoni lap és hitelképesség."
+      ],
+      [
+        "Hasonlítsd össze.",
+        "Becsült piaci érték a hasonló hirdetések medián m²-árából."
+      ],
+      [
+        "Csapj le a lehetőségre.",
+        "Piaci ár alatti különbség és 100-as skálájú lehetőségpontszám."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Piacok képernyő: piaci ár alatti ingatlanok"
+    ]
+  },
+  "s2": {
+    "h": "Minden hirdetéshez lehetőségpontszám.",
+    "p": "Hirdetési ár, az összehasonlítható hirdetések mediánértéke és a becsült árkülönbség egy képernyőn. Nézd meg a pontszám tényezőit, a hasonló hirdetéseket és az ajánlati sávot; az értéket grammnyi aranyban és dollárban is láthatod.",
+    "link": "Próbáld ki az appban",
+    "alt": "Lehetőségelemzés: hirdetési ár, az összehasonlítható hirdetések mediánértéke és a becsült árkülönbség"
+  },
+  "duo1": {
+    "h": "Több oldal, egy lista.",
+    "p": "Több hirdetési oldalról összegyűjtött hirdetések. Ha ugyanaz az ingatlan több oldalon is fent van, egy hirdetésként jelenik meg; minden lehetőség mellett ott a megbízhatósági szint és az indoklás.",
+    "alt": "Lehetőségkereső találatai: a feltételeknek megfelelő lehetőségek és lehetőségpontszám"
+  },
+  "duo2": {
+    "h": "Húzd el, kedveld, mentsd.",
+    "p": "A Lehetőségkártyákkal egyenként böngészheted a lehetőségeket. Amit nem szeretsz, vesd el, amit igen, mentsd el; az elvetett kártya többé nem jön elő.",
+    "alt": "Lehetőségkártyák: lehetőségkártya pontszám szerinti sorrendben, elvetés és kedvelés gombokkal"
+  },
+  "more": {
+    "h": "Ajánlattétel előtt minden kéznél van.",
+    "p": "A kalkulátoroktól az alkujegyzetekig: befektetői eszközök egyetlen appban.",
+    "cards": [
+      {
+        "h": "Hitel, költségek, bérleti hozam",
+        "p": "Hiteltörlesztő, illetékek és adók, felújítási keret; hosszú távú bérleti hozam és megtérülés térségenként.",
+        "alt": "Befektetői eszközök: hitelkalkulátor, vásárlási költség, bérleti hozam"
+      },
+      {
+        "h": "Alkuasszisztens",
+        "p": "Hasonló hirdetéseken alapuló első ajánlat, célár és felső határ; kész üzenettel együtt.",
+        "alt": "Hirdetéselemzés: vásárlási költség, ellenőrzőlista és felújítási keret"
+      },
+      {
+        "h": "Lehetőségriasztás",
+        "p": "Szól, ha az átnézett hirdetések között új találat van, amely megfelel a kerület, szobaszám, keret és pontszám feltételeidnek.",
+        "alt": "Felfedezés képernyő: lehetőségkeresés feltételekkel, a legjövedelmezőbbek és Lehetőségkártyák"
+      },
+      {
+        "h": "Kockázati jelentés",
+        "p": "Figyelmeztetések osztatlan közös tulajdonra, használatbavételi engedélyre, hitelképességre és szokatlan árra.",
+        "alt": "Lehetőségkereső képernyő: értesítés új lehetőségekről"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Gyakori kérdések",
+    "items": [
+      {
+        "q": "Hogyan számolódik a becsült piaci érték?",
+        "a": "Az ugyanabban a kerületben lévő hasonló hirdetések medián m²-árából. Minden lehetőség mellett ott áll, hány hasonló hirdetéssel történt az összevetés, fent van-e a hirdetés más oldalakon is, és mennyire friss."
+      },
+      {
+        "q": "Mi érhető el Pro nélkül?",
+        "a": "Minden hirdetés lehetőségpontszáma, piaci eltérése és kerülete; napi 3 részletes elemzés. A lehetőségriasztás, az alku- és kockázati eszközök, valamint a korlátlan elemzés a Fırsat Bul Pro előfizetés része."
+      },
+      {
+        "q": "Van webes verzió?",
+        "a": "Nincs. A Fırsat Bul mobilalkalmazás, és az App Store-ból töltheted le."
+      },
+      {
+        "q": "Tároltok személyes adatokat?",
+        "a": "A hirdetők nevét, telefonszámát és fényképét nem tároljuk és nem jelenítjük meg; a hirdetésszövegekben szereplő telefonszámokat és e-mail-címeket elrejtjük."
+      },
+      {
+        "q": "Ez befektetési tanácsadás?",
+        "a": "Nem. A megjelenített adatok hirdetési adatokon alapuló statisztikai becslések; nem minősülnek befektetési tanácsadásnak."
+      }
+    ]
+  },
+  "download": {
+    "h": "Mielőtt ajánlatot teszel a következő ingatlanra,\nnézd meg itt.",
+    "lead": "iPhone-ra, az App Store-ban."
+  },
+  "badges": {
+    "ios_small": "Letöltés az",
+    "android_small": "SZEREZD MEG:",
+    "ios_aria": "Letöltés az App Store-ból",
+    "android_aria": "Szerezd meg: Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · az App Store-ban „Fırsat Bul: Ingatlanradar” néven",
+    "note": "A megjelenített adatok nem minősülnek befektetési tanácsadásnak; hirdetési adatokon alapuló statisztikai becslések. A képernyőképek kitalált mintahirdetésekkel készültek.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Lehetőségek",
+          "Elemzés"
+        ]
+      ],
+      [
+        "Funkciók",
+        [
+          "Lehetőségkereső",
+          "Lehetőségkártyák",
+          "Befektetői eszközök"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Támogatás"
+        ]
+      ],
+      [
+        "Jogi információk",
+        [
+          "Adatvédelmi szabályzat",
+          "Felhasználási feltételek"
+        ]
+      ]
+    ],
+    "rights": "Minden jog fenntartva."
+  }
+}

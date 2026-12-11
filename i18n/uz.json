@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Uy va ko‘chmas mulkka sarmoya uchun bozor qiymati",
+    "description": "Fırsat Bul e’lonni shu tumandagi o‘xshash e’lonlar bilan solishtiradi, taxminiy bozor qiymatini hisoblaydi va bozordan arzon uylarni saralaydi. iPhone ilovasi.",
+    "og": "Uyga ortiqcha to‘layapsizmi? Taklif berishdan oldin taxminiy bozor qiymatini ko‘ring."
+  },
+  "ui": {
+    "nav_label": "Sayt",
+    "download": "Yuklab olish",
+    "platforms": "iPhone uchun",
+    "language": "Til"
+  },
+  "nav": [
+    "Fursatlar",
+    "Tahlil",
+    "Fursat qidirish",
+    "Kartalar",
+    "Yana",
+    "Savol-javob"
+  ],
+  "hero": {
+    "icon_alt": "Fırsat Bul ilova belgisi",
+    "lead": "Bozordan arzon uyni birinchi bo‘lib ko‘ring.",
+    "cta2": "Qanday ishlaydi",
+    "alts": [
+      "Kashf etish ekrani: tanlangan fursatlar, fursat bali va bozordan pastlik foizi",
+      "Bozorlar ekrani: bozordan arzon uylar va tanlangan fursat",
+      "E’lon tahlili: e’lon narxi, o‘xshash e’lonlar mediana qiymati va taxminiy narx farqi"
+    ]
+  },
+  "s1": {
+    "h": "Narx adolatlimi? O‘xshash e’lonlar bilan solishtiring.",
+    "p": "Fırsat Bul e’lonni shu tumandagi o‘xshash e’lonlar bilan solishtiradi, taxminiy bozor qiymatini hisoblaydi va bozordan arzon e’lonlarni siz uchun saralaydi.",
+    "steps": [
+      [
+        "Mezoningizni tanlang.",
+        "Tuman, xonalar, byudjet, bino yoshi, kadastr hujjati va kreditga mosligi."
+      ],
+      [
+        "Solishtiring.",
+        "O‘xshash e’lonlarning 1 m² mediana narxidan taxminiy bozor qiymati."
+      ],
+      [
+        "Fursatni qo‘ldan boy bermang.",
+        "Bozordan past farq va 100 ballik fursat bali."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Bozorlar ekrani: bozordan arzon uylar"
+    ]
+  },
+  "s2": {
+    "h": "Har bir e’longa fursat bali.",
+    "p": "E’lon narxi, o‘xshash e’lonlar mediana qiymati va taxminiy narx farqi bitta ekranda. Ball omillarini, o‘xshash e’lonlarni va taklif oralig‘ini ko‘ring; qiymatni gramm oltin va dollar hisobida ham bilib oling.",
+    "link": "Ilovada sinab ko‘ring",
+    "alt": "Fursat tahlili: e’lon narxi, o‘xshash e’lonlar mediana qiymati va taxminiy narx farqi"
+  },
+  "duo1": {
+    "h": "Bir nechta sayt, bitta ro‘yxat.",
+    "p": "Bir nechta e’lon saytidan to‘plangan e’lonlar. Bitta uy bir nechta saytda joylangan bo‘lsa, bitta e’lon sifatida ko‘rinadi; har bir fursatning ishonchlilik darajasi va asosi yonida.",
+    "alt": "Fursat qidirish natijalari: mezonga mos fursatlar va fursat bali"
+  },
+  "duo2": {
+    "h": "Suring, yoqtiring, saqlang.",
+    "p": "Fursat kartalari bilan fursatlarni birma-bir ko‘rib chiqing. Yoqmaganini o‘tkazib yuboring, yoqqanini saqlang; o‘tkazib yuborilgan karta qayta chiqmaydi.",
+    "alt": "Fursat kartalari: ball bo‘yicha saralangan karta, o‘tkazish va yoqtirish tugmalari"
+  },
+  "more": {
+    "h": "Taklif berishdan oldin hammasi tayyor.",
+    "p": "Kalkulyatorlardan muzokara qaydlarigacha, investor vositalari bitta ilovada.",
+    "cards": [
+      {
+        "h": "Kredit, xarajat, ijara daromadi",
+        "p": "Kredit to‘lovi, ro‘yxatdan o‘tkazish yig‘imi va soliq, ta’mir byudjeti; hududlar bo‘yicha uzoq muddatli ijara daromadi va o‘zini oqlash muddati.",
+        "alt": "Investor vositalari: kredit hisoblash, xarid xarajati, ijara daromadi"
+      },
+      {
+        "h": "Muzokara yordamchisi",
+        "p": "O‘xshash e’lonlarga asoslangan dastlabki taklif, maqsadli narx va yuqori chegara; tayyor xabar bilan.",
+        "alt": "E’lon tahlili: xarid xarajati, tekshiruv ro‘yxati va ta’mir byudjeti"
+      },
+      {
+        "h": "Fursat bildirishnomasi",
+        "p": "Skanerlangan e’lonlar orasidan tuman, xona, byudjet va ball mezoningizga mos yangi e’lon topilganda xabar beradi.",
+        "alt": "Kashf etish ekrani: mezon bo‘yicha fursat qidirish, eng foydalisi va fursat kartalari"
+      },
+      {
+        "h": "Xavf hisoboti",
+        "p": "Ulushli mulk, foydalanishga ruxsat, kreditga moslik va g‘ayrioddiy narx bo‘yicha ogohlantirishlar.",
+        "alt": "Fursat qidirish ekrani: yangi fursatlar haqida xabar berish opsiyasi"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Ko‘p beriladigan savollar",
+    "items": [
+      {
+        "q": "Taxminiy bozor qiymati qanday hisoblanadi?",
+        "a": "Shu tumandagi o‘xshash e’lonlarning 1 m² mediana narxidan. Nechta o‘xshash e’lon bilan solishtirilgani, e’lon boshqa saytlarda ham joylanganmi va qanchalik yangi ekani har bir fursat yonida yoziladi."
+      },
+      {
+        "q": "Pro’siz nimalar bor?",
+        "a": "Har bir e’lonning fursat bali, bozordan farqi va tumani; kuniga 3 ta batafsil tahlil. Fursat bildirishnomasi, muzokara va xavf vositalari hamda cheksiz tahlil Fırsat Bul Pro obunasida."
+      },
+      {
+        "q": "Veb versiyasi bormi?",
+        "a": "Yo‘q. Fırsat Bul mobil ilova bo‘lib, App Store’dan yuklab olinadi."
+      },
+      {
+        "q": "Shaxsiy ma’lumotlar saqlanadimi?",
+        "a": "E’lon egalarining ismi, telefoni va surati saqlanmaydi va ko‘rsatilmaydi; e’lon tavsiflaridagi telefon raqamlari va e-pochta manzillari yashiriladi."
+      },
+      {
+        "q": "Bu sarmoya bo‘yicha maslahatmi?",
+        "a": "Yo‘q. Taqdim etilgan ma’lumotlar e’lon ma’lumotlariga asoslangan statistik taxminlardir; sarmoya bo‘yicha maslahat emas."
+      }
+    ]
+  },
+  "download": {
+    "h": "Keyingi e’longa taklif berishdan oldin\nko‘rib chiqing.",
+    "lead": "iPhone uchun App Store’da."
+  },
+  "badges": {
+    "ios_small": "Yuklab oling",
+    "android_small": "YUKLAB OLING",
+    "ios_aria": "App Store’dan yuklab oling",
+    "android_aria": "Google Play’dan yuklab oling"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · App Store’da «Fırsat Bul: Turkey Real Estate» nomi bilan",
+    "note": "Taqdim etilgan ma’lumotlar sarmoya bo‘yicha maslahat emas; ular e’lon ma’lumotlariga asoslangan statistik taxminlardir. Skrinshotlar o‘ylab topilgan namunaviy e’lonlar bilan tayyorlangan.",
+    "cols": [
+      [
+        "Ilova",
+        [
+          "App Store",
+          "Fursatlar",
+          "Tahlil"
+        ]
+      ],
+      [
+        "Imkoniyatlar",
+        [
+          "Fursat qidirish",
+          "Fursat kartalari",
+          "Investor vositalari"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Yordam"
+        ]
+      ],
+      [
+        "Huquqiy maʼlumot",
+        [
+          "Maxfiylik siyosati",
+          "Foydalanish shartlari"
+        ]
+      ]
+    ],
+    "rights": "Barcha huquqlar himoyalangan."
+  }
+}

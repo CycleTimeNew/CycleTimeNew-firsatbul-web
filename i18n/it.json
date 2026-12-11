@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Valore di mercato per casa e investimenti immobiliari",
+    "description": "Fırsat Bul confronta un annuncio con annunci simili nello stesso distretto, stima il valore di mercato e ordina le case sotto prezzo di mercato. App per iPhone.",
+    "og": "Stai pagando troppo per un annuncio? Scopri il valore di mercato stimato prima di fare un’offerta."
+  },
+  "ui": {
+    "nav_label": "Sito",
+    "download": "Scarica",
+    "platforms": "per iPhone",
+    "language": "Lingua"
+  },
+  "nav": [
+    "Occasioni",
+    "Analisi",
+    "Cerca",
+    "Schede",
+    "Altro",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "Icona dell’app Fırsat Bul",
+    "lead": "Scopri per primo le case sotto prezzo di mercato.",
+    "cta2": "Come funziona",
+    "alts": [
+      "Schermata Scopri: occasioni in evidenza, punteggio occasione e percentuale sotto mercato",
+      "Schermata Mercati: case sotto prezzo di mercato e occasione in evidenza",
+      "Analisi dell’annuncio: prezzo richiesto, valore mediano dei comparabili e differenza di prezzo stimata"
+    ]
+  },
+  "s1": {
+    "h": "Il prezzo è giusto? Confrontalo con i comparabili.",
+    "p": "Fırsat Bul confronta un annuncio con annunci simili nello stesso distretto, stima il valore di mercato e ordina per te gli annunci sotto mercato.",
+    "steps": [
+      [
+        "Scegli i criteri.",
+        "Distretto, locali, budget, età dell’edificio, atto di proprietà e mutuabilità."
+      ],
+      [
+        "Confronta.",
+        "Valore di mercato stimato dal prezzo mediano al m² di annunci simili."
+      ],
+      [
+        "Cogli l’occasione.",
+        "Differenza sotto mercato e punteggio occasione su 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Schermata Mercati: case sotto prezzo di mercato"
+    ]
+  },
+  "s2": {
+    "h": "Un punteggio occasione per ogni annuncio.",
+    "p": "Prezzo richiesto, valore mediano dei comparabili e differenza di prezzo stimata in un’unica schermata. Vedi i fattori del punteggio, gli annunci simili e una forbice di offerta; leggi il valore anche in grammi d’oro e in dollari.",
+    "link": "Provalo nell’app",
+    "alt": "Analisi dell’occasione: prezzo richiesto, valore mediano dei comparabili e differenza di prezzo stimata"
+  },
+  "duo1": {
+    "h": "Più siti, un’unica lista.",
+    "p": "Annunci raccolti da più siti immobiliari. Se la stessa casa è pubblicata su più siti, compare come un solo annuncio; ogni occasione mostra livello di affidabilità e motivazione.",
+    "alt": "Risultati di Cerca: occasioni che rispettano i criteri e relativo punteggio"
+  },
+  "duo2": {
+    "h": "Scorri, metti like, salva.",
+    "p": "Sfoglia le occasioni una alla volta con le Schede. Scarta quelle che non ti piacciono e salva le altre; una scheda scartata non torna più.",
+    "alt": "Schede: scheda occasione ordinata per punteggio, con pulsanti scarta e mi piace"
+  },
+  "more": {
+    "h": "Tutto pronto prima di fare un’offerta.",
+    "p": "Dai calcolatori agli appunti per la trattativa, gli strumenti per investitori in un’unica app.",
+    "cards": [
+      {
+        "h": "Mutuo, costi, rendimento da affitto",
+        "p": "Rata del mutuo, imposte di registro e tasse, budget di ristrutturazione; rendimento da affitto a lungo termine e tempo di rientro per zona.",
+        "alt": "Strumenti per investitori: calcolo mutuo, costi d’acquisto, rendimento da affitto"
+      },
+      {
+        "h": "Assistente trattativa",
+        "p": "Prima offerta, prezzo obiettivo e tetto massimo basati su annunci simili, con un messaggio pronto.",
+        "alt": "Analisi dell’annuncio: costi d’acquisto, checklist di verifica e budget di ristrutturazione"
+      },
+      {
+        "h": "Avviso occasioni",
+        "p": "Ti avvisa quando tra gli annunci analizzati ne compare uno nuovo che rispetta i tuoi criteri di distretto, locali, budget e punteggio.",
+        "alt": "Schermata Scopri: cerca occasioni per criteri, più redditizie e schede"
+      },
+      {
+        "h": "Report rischi",
+        "p": "Avvisi su proprietà indivisa, certificato di agibilità, mutuabilità e prezzi anomali.",
+        "alt": "Schermata Cerca: opzione per ricevere avvisi su nuove occasioni"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Domande frequenti",
+    "items": [
+      {
+        "q": "Come viene calcolato il valore di mercato stimato?",
+        "a": "Dal prezzo mediano al m² di annunci simili nello stesso distretto. Per ogni occasione è indicato con quanti annunci simili è stata confrontata, se è pubblicata anche su altri siti e quanto è recente."
+      },
+      {
+        "q": "Cosa ottengo senza Pro?",
+        "a": "Punteggio occasione, differenza dal mercato e distretto di ogni annuncio, più 3 analisi dettagliate al giorno. Avviso occasioni, strumenti di trattativa e rischio e analisi illimitate sono inclusi nell’abbonamento Fırsat Bul Pro."
+      },
+      {
+        "q": "Esiste una versione web?",
+        "a": "No. Fırsat Bul è un’app mobile e si scarica dall’App Store."
+      },
+      {
+        "q": "Vengono conservati dati personali?",
+        "a": "Nomi, numeri di telefono e foto degli inserzionisti non vengono conservati né mostrati; numeri di telefono e indirizzi email nelle descrizioni degli annunci vengono oscurati."
+      },
+      {
+        "q": "È una consulenza d’investimento?",
+        "a": "No. I dati mostrati sono stime statistiche basate sugli annunci, non una consulenza d’investimento."
+      }
+    ]
+  },
+  "download": {
+    "h": "Prima della prossima offerta,\ndai un’occhiata.",
+    "lead": "Su App Store per iPhone."
+  },
+  "badges": {
+    "ios_small": "Scarica su",
+    "android_small": "DISPONIBILE SU",
+    "ios_aria": "Scarica su App Store",
+    "android_aria": "Disponibile su Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · su App Store come «Fırsat Bul: Radar immobiliare»",
+    "note": "I dati mostrati non sono una consulenza d’investimento, ma stime statistiche basate sugli annunci. Le schermate mostrano annunci di esempio fittizi.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Occasioni",
+          "Analisi"
+        ]
+      ],
+      [
+        "Funzioni",
+        [
+          "Cerca occasioni",
+          "Schede occasione",
+          "Strumenti per investitori"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Assistenza"
+        ]
+      ],
+      [
+        "Note legali",
+        [
+          "Informativa sulla privacy",
+          "Termini di utilizzo"
+        ]
+      ]
+    ],
+    "rights": "Tutti i diritti riservati."
+  }
+}

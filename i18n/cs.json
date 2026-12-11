@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — tržní hodnota pro bydlení i investice do nemovitostí",
+    "description": "Fırsat Bul porovná inzerát s podobnými inzeráty ve stejném okrese, spočítá odhad tržní hodnoty a seřadí nemovitosti pod tržní cenou. Aplikace pro iPhone.",
+    "og": "Neplatíte za nemovitost příliš? Než podáte nabídku, podívejte se na odhad tržní hodnoty."
+  },
+  "ui": {
+    "nav_label": "Web",
+    "download": "Stáhnout",
+    "platforms": "pro iPhone",
+    "language": "Jazyk"
+  },
+  "nav": [
+    "Příležitosti",
+    "Analýza",
+    "Hledání příležitostí",
+    "Karty",
+    "Další",
+    "Časté dotazy"
+  ],
+  "hero": {
+    "icon_alt": "Ikona aplikace Fırsat Bul",
+    "lead": "Nemovitost pod tržní cenou uvidíte jako první.",
+    "cta2": "Jak to funguje",
+    "alts": [
+      "Obrazovka Objevovat: vybrané příležitosti, skóre příležitosti a podíl pod tržní cenou",
+      "Obrazovka Trhy: nemovitosti pod tržní cenou a vybraná příležitost",
+      "Analýza inzerátu: cena inzerátu, medián srovnatelných inzerátů a odhadovaný cenový rozdíl"
+    ]
+  },
+  "s1": {
+    "h": "Je cena férová? Porovnejte ji se srovnatelnými.",
+    "p": "Fırsat Bul porovná inzerát s podobnými inzeráty ve stejném okrese, spočítá odhad tržní hodnoty a seřadí pro vás inzeráty pod tržní cenou.",
+    "steps": [
+      [
+        "Vyberte si kritéria.",
+        "Okres, počet pokojů, rozpočet, stáří budovy, druh vlastnictví a vhodnost pro hypotéku."
+      ],
+      [
+        "Porovnejte.",
+        "Odhad tržní hodnoty z mediánové ceny za m² podobných inzerátů."
+      ],
+      [
+        "Využijte příležitost.",
+        "Rozdíl oproti tržní ceně a skóre příležitosti ze 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Obrazovka Trhy: nemovitosti pod tržní cenou"
+    ]
+  },
+  "s2": {
+    "h": "Skóre příležitosti pro každý inzerát.",
+    "p": "Cena inzerátu, medián srovnatelných inzerátů a odhadovaný cenový rozdíl na jedné obrazovce. Podívejte se na faktory skóre, podobné inzeráty a rozpětí nabídky; hodnotu uvidíte i v gramech zlata a v dolarech.",
+    "link": "Vyzkoušejte v aplikaci",
+    "alt": "Analýza příležitosti: cena inzerátu, medián srovnatelných inzerátů a odhadovaný cenový rozdíl"
+  },
+  "duo1": {
+    "h": "Více webů, jeden seznam.",
+    "p": "Inzeráty sesbírané z více realitních webů. Když je stejná nemovitost na několika webech, zobrazí se jako jeden inzerát; u každé příležitosti vidíte míru spolehlivosti a zdůvodnění.",
+    "alt": "Výsledky Hledání příležitostí: příležitosti odpovídající kritériím a skóre příležitosti"
+  },
+  "duo2": {
+    "h": "Listujte, lajkujte, ukládejte.",
+    "p": "S Kartami příležitostí procházíte příležitosti jednu po druhé. Co se vám nelíbí, vyřaďte, co se vám líbí, uložte; vyřazená karta se už nevrátí.",
+    "alt": "Karty příležitostí: karta příležitosti podle skóre, tlačítka Vyřadit a Líbí se"
+  },
+  "more": {
+    "h": "Než podáte nabídku, máte vše připravené.",
+    "p": "Od kalkulaček po poznámky k vyjednávání: nástroje pro investory v jedné aplikaci.",
+    "cards": [
+      {
+        "h": "Hypotéka, náklady, výnos z nájmu",
+        "p": "Splátka hypotéky, poplatky a daně při převodu, rozpočet na rekonstrukci; dlouhodobý výnos z nájmu a doba návratnosti podle lokality.",
+        "alt": "Nástroje pro investory: hypoteční kalkulačka, náklady na koupi, výnos z nájmu"
+      },
+      {
+        "h": "Asistent vyjednávání",
+        "p": "První nabídka, cílová cena a horní hranice na základě podobných inzerátů; včetně připravené zprávy.",
+        "alt": "Analýza inzerátu: náklady na koupi, kontrolní seznam a rozpočet na rekonstrukci"
+      },
+      {
+        "h": "Upozornění na příležitosti",
+        "p": "Dá vám vědět, když mezi procházenými inzeráty najde nový, který odpovídá vašim kritériím okresu, počtu pokojů, rozpočtu a skóre.",
+        "alt": "Obrazovka Objevovat: hledání příležitostí podle kritérií, nejvýhodnější a Karty příležitostí"
+      },
+      {
+        "h": "Zpráva o rizicích",
+        "p": "Upozornění na spoluvlastnický podíl, kolaudaci, vhodnost pro hypotéku a neobvyklou cenu.",
+        "alt": "Obrazovka Hledání příležitostí: možnost upozornění na nové příležitosti"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Časté dotazy",
+    "items": [
+      {
+        "q": "Jak se počítá odhad tržní hodnoty?",
+        "a": "Z mediánové ceny za m² podobných inzerátů ve stejném okrese. U každé příležitosti je uvedeno, s kolika podobnými inzeráty se porovnávalo, zda je inzerát i na jiných webech a jak je aktuální."
+      },
+      {
+        "q": "Co je k dispozici bez Pro?",
+        "a": "Skóre příležitosti, rozdíl oproti trhu a okres u každého inzerátu; 3 podrobné analýzy denně. Upozornění na příležitosti, nástroje pro vyjednávání a rizika i neomezené analýzy jsou součástí předplatného Fırsat Bul Pro."
+      },
+      {
+        "q": "Existuje webová verze?",
+        "a": "Ne. Fırsat Bul je mobilní aplikace a stáhnete ji z App Storu."
+      },
+      {
+        "q": "Ukládají se osobní údaje?",
+        "a": "Jména, telefony a fotografie inzerentů se neukládají ani nezobrazují; telefonní čísla a e-mailové adresy v popisech inzerátů jsou skryté."
+      },
+      {
+        "q": "Je to investiční doporučení?",
+        "a": "Ne. Uváděné údaje jsou statistické odhady založené na datech z inzerátů; nejde o investiční doporučení."
+      }
+    ]
+  },
+  "download": {
+    "h": "Než podáte nabídku na další nemovitost,\npodívejte se sem.",
+    "lead": "Pro iPhone v App Storu."
+  },
+  "badges": {
+    "ios_small": "Stáhněte si v",
+    "android_small": "NYNÍ NA",
+    "ios_aria": "Stáhněte si v App Storu",
+    "android_aria": "Nyní na Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · v App Storu jako „Fırsat Bul: Realitní radar“",
+    "note": "Uváděné údaje nejsou investičním doporučením; jde o statistické odhady založené na datech z inzerátů. Snímky obrazovky byly vytvořeny s fiktivními ukázkovými inzeráty.",
+    "cols": [
+      [
+        "Aplikace",
+        [
+          "App Store",
+          "Příležitosti",
+          "Analýza"
+        ]
+      ],
+      [
+        "Funkce",
+        [
+          "Hledání příležitostí",
+          "Karty příležitostí",
+          "Nástroje pro investory"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Podpora"
+        ]
+      ],
+      [
+        "Právní informace",
+        [
+          "Zásady ochrany osobních údajů",
+          "Podmínky použití"
+        ]
+      ]
+    ],
+    "rights": "Všechna práva vyhrazena."
+  }
+}

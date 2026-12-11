@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — tržna vrednost za dom in naložbe v nepremičnine",
+    "description": "Fırsat Bul primerja oglas s podobnimi oglasi v istem okrožju, oceni tržno vrednost in razvrsti nepremičnine pod tržno ceno. Aplikacija za iPhone.",
+    "og": "Ali za nepremičnino plačujete preveč? Pred ponudbo si oglejte ocenjeno tržno vrednost."
+  },
+  "ui": {
+    "nav_label": "Spletno mesto",
+    "download": "Prenesi",
+    "platforms": "za iPhone",
+    "language": "Jezik"
+  },
+  "nav": [
+    "Priložnosti",
+    "Analiza",
+    "Iskanje priložnosti",
+    "Kartice",
+    "Več",
+    "Vprašanja"
+  ],
+  "hero": {
+    "icon_alt": "Ikona aplikacije Fırsat Bul",
+    "lead": "Prvi opazite nepremičnino pod tržno ceno.",
+    "cta2": "Kako deluje",
+    "alts": [
+      "Zaslon Odkrij: izpostavljene priložnosti, ocena priložnosti in delež pod tržno ceno",
+      "Zaslon Trgi: nepremičnine pod tržno ceno in izpostavljena priložnost",
+      "Analiza oglasa: cena oglasa, mediana primerljivih oglasov in ocenjena razlika v ceni"
+    ]
+  },
+  "s1": {
+    "h": "Je cena poštena? Primerjajte jo s primerljivimi.",
+    "p": "Fırsat Bul primerja oglas s podobnimi oglasi v istem okrožju, oceni tržno vrednost in za vas razvrsti oglase pod tržno ceno.",
+    "steps": [
+      [
+        "Izberite merila.",
+        "Okrožje, število sob, proračun, starost stavbe, lastniški list in primernost za kredit."
+      ],
+      [
+        "Primerjajte.",
+        "Ocenjena tržna vrednost iz mediane cene na m² podobnih oglasov."
+      ],
+      [
+        "Ujemite priložnost.",
+        "Razlika pod tržno ceno in ocena priložnosti od 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Zaslon Trgi: nepremičnine pod tržno ceno"
+    ]
+  },
+  "s2": {
+    "h": "Ocena priložnosti za vsak oglas.",
+    "p": "Cena oglasa, mediana primerljivih oglasov in ocenjena razlika v ceni na enem zaslonu. Oglejte si dejavnike ocene, podobne oglase in razpon ponudbe; vrednost vidite tudi v gramih zlata in v dolarjih.",
+    "link": "Preizkusite v aplikaciji",
+    "alt": "Analiza priložnosti: cena oglasa, mediana primerljivih oglasov in ocenjena razlika v ceni"
+  },
+  "duo1": {
+    "h": "Več spletnih strani, en seznam.",
+    "p": "Oglasi, zbrani z več oglasnih strani. Če je ista nepremičnina objavljena na več straneh, je prikazana kot en oglas; ob vsaki priložnosti sta stopnja zanesljivosti in utemeljitev.",
+    "alt": "Rezultati Iskanja priložnosti: priložnosti, ki ustrezajo merilom, in ocena priložnosti"
+  },
+  "duo2": {
+    "h": "Podrsajte, všečkajte, shranite.",
+    "p": "S Karticami priložnosti pregledujete priložnosti eno za drugo. Zavrzite, kar vam ni všeč, shranite, kar vam je; zavržena kartica se ne vrne več.",
+    "alt": "Kartice priložnosti: kartica priložnosti po oceni, gumba Zavrzi in Všeč mi je"
+  },
+  "more": {
+    "h": "Pred ponudbo je vse pripravljeno.",
+    "p": "Od kalkulatorjev do zapiskov za pogajanja, orodja za vlagatelje v eni aplikaciji.",
+    "cards": [
+      {
+        "h": "Kredit, stroški, donos najemnine",
+        "p": "Obrok kredita, davek na promet in dajatve, proračun za prenovo; dolgoročni donos najemnine in doba povračila po območjih.",
+        "alt": "Orodja za vlagatelje: izračun kredita, stroški nakupa, donos najemnine"
+      },
+      {
+        "h": "Pomočnik za pogajanja",
+        "p": "Prva ponudba, ciljna cena in zgornja meja na podlagi podobnih oglasov; skupaj s pripravljenim sporočilom.",
+        "alt": "Analiza oglasa: stroški nakupa, seznam za ogled in proračun za prenovo"
+      },
+      {
+        "h": "Opozorilo o priložnostih",
+        "p": "Obvesti vas, ko med pregledanimi oglasi najde novega, ki ustreza vašim merilom glede okrožja, sob, proračuna in ocene.",
+        "alt": "Zaslon Odkrij: iskanje priložnosti po merilih, najdonosnejše in Kartice priložnosti"
+      },
+      {
+        "h": "Poročilo o tveganjih",
+        "p": "Opozorila za solastništvo, uporabno dovoljenje, primernost za kredit in nenavadno ceno.",
+        "alt": "Zaslon Iskanje priložnosti: možnost obvestil o novih priložnostih"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Pogosta vprašanja",
+    "items": [
+      {
+        "q": "Kako se izračuna ocenjena tržna vrednost?",
+        "a": "Iz mediane cene na m² podobnih oglasov v istem okrožju. Ob vsaki priložnosti piše, s koliko podobnimi oglasi je bila primerjana, ali je oglas objavljen tudi na drugih straneh in kako ažuren je."
+      },
+      {
+        "q": "Kaj je na voljo brez Pro?",
+        "a": "Ocena priložnosti, razlika do tržne cene in okrožje vsakega oglasa; 3 podrobne analize na dan. Opozorilo o priložnostih, orodja za pogajanja in tveganja ter neomejene analize so del naročnine Fırsat Bul Pro."
+      },
+      {
+        "q": "Ali obstaja spletna različica?",
+        "a": "Ne. Fırsat Bul je mobilna aplikacija, ki jo prenesete iz trgovine App Store."
+      },
+      {
+        "q": "Ali se osebni podatki shranjujejo?",
+        "a": "Imena, telefonske številke in fotografije oglaševalcev se ne shranjujejo in ne prikazujejo; telefonske številke in e-poštni naslovi v opisih oglasov so skriti."
+      },
+      {
+        "q": "Je to naložbeni nasvet?",
+        "a": "Ne. Prikazani podatki so statistične ocene, ki temeljijo na podatkih iz oglasov; niso naložbeni nasvet."
+      }
+    ]
+  },
+  "download": {
+    "h": "Preden oddate ponudbo za naslednji oglas,\npoglejte sem.",
+    "lead": "Za iPhone v trgovini App Store."
+  },
+  "badges": {
+    "ios_small": "Prenesite iz",
+    "android_small": "NA VOLJO V",
+    "ios_aria": "Prenesite iz App Store",
+    "android_aria": "Na voljo v Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · v trgovini App Store kot „Fırsat Bul: Radar nepremičnin“",
+    "note": "Prikazani podatki niso naložbeni nasvet; so statistične ocene, ki temeljijo na podatkih iz oglasov. Posnetki zaslona so pripravljeni z izmišljenimi vzorčnimi oglasi.",
+    "cols": [
+      [
+        "Aplikacija",
+        [
+          "App Store",
+          "Priložnosti",
+          "Analiza"
+        ]
+      ],
+      [
+        "Funkcije",
+        [
+          "Iskanje priložnosti",
+          "Kartice priložnosti",
+          "Orodja za vlagatelje"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Podpora"
+        ]
+      ],
+      [
+        "Pravno",
+        [
+          "Pravilnik o zasebnosti",
+          "Pogoji uporabe"
+        ]
+      ]
+    ],
+    "rights": "Vse pravice pridržane."
+  }
+}

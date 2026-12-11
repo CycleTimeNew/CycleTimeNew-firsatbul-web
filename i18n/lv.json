@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — tirgus vērtība mājokļiem un nekustamā īpašuma investīcijām",
+    "description": "Fırsat Bul salīdzina sludinājumu ar līdzīgiem sludinājumiem tajā pašā rajonā, aprēķina aptuveno tirgus vērtību un sakārto mājokļus, kas ir lētāki par tirgus cenu. iPhone lietotne.",
+    "og": "Vai pārmaksā par sludinājumu? Uzzini aptuveno tirgus vērtību, pirms izsaki piedāvājumu."
+  },
+  "ui": {
+    "nav_label": "Vietne",
+    "download": "Lejupielādēt",
+    "platforms": "iPhone ierīcēm",
+    "language": "Valoda"
+  },
+  "nav": [
+    "Darījumi",
+    "Analīze",
+    "Darījumu meklēšana",
+    "Kartītes",
+    "Vairāk",
+    "BUJ"
+  ],
+  "hero": {
+    "icon_alt": "Fırsat Bul lietotnes ikona",
+    "lead": "Pirmais ieraugi mājokli zem tirgus cenas.",
+    "cta2": "Kā tas darbojas",
+    "alts": [
+      "Ekrāns Atklāt: izceltie darījumi, izdevīguma vērtējums un atlaide pret tirgus cenu",
+      "Ekrāns Tirgi: mājokļi zem tirgus cenas un izceltais darījums",
+      "Sludinājuma analīze: sludinājuma cena, salīdzināmo sludinājumu mediāna un aptuvenā cenu starpība"
+    ]
+  },
+  "s1": {
+    "h": "Vai cena ir godīga? Salīdzini ar līdzīgiem sludinājumiem.",
+    "p": "Fırsat Bul salīdzina sludinājumu ar līdzīgiem sludinājumiem tajā pašā rajonā, aprēķina aptuveno tirgus vērtību un sakārto tev sludinājumus zem tirgus cenas.",
+    "steps": [
+      [
+        "Izvēlies kritērijus.",
+        "Rajons, istabas, budžets, ēkas vecums, īpašuma dokumenti un atbilstība kredītam."
+      ],
+      [
+        "Salīdzini.",
+        "Aptuvenā tirgus vērtība pēc līdzīgu sludinājumu m² cenas mediānas."
+      ],
+      [
+        "Noķer izdevīgu darījumu.",
+        "Starpība līdz tirgus cenai un izdevīguma vērtējums no 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Ekrāns Tirgi: mājokļi zem tirgus cenas"
+    ]
+  },
+  "s2": {
+    "h": "Izdevīguma vērtējums katram sludinājumam.",
+    "p": "Sludinājuma cena, salīdzināmo sludinājumu mediāna un aptuvenā cenu starpība vienā ekrānā. Apskati vērtējuma faktorus, līdzīgus sludinājumus un piedāvājuma diapazonu; redzi vērtību arī gramos zelta un dolāros.",
+    "link": "Izmēģini lietotnē",
+    "alt": "Darījuma analīze: sludinājuma cena, salīdzināmo sludinājumu mediāna un aptuvenā cenu starpība"
+  },
+  "duo1": {
+    "h": "Vairākas vietnes, viens saraksts.",
+    "p": "Sludinājumi no vairākām sludinājumu vietnēm. Ja tas pats mājoklis publicēts vairākās vietnēs, tas redzams kā viens sludinājums; pie katra darījuma ir ticamības līmenis un pamatojums.",
+    "alt": "Darījumu meklēšanas rezultāti: kritērijiem atbilstoši darījumi un izdevīguma vērtējums"
+  },
+  "duo2": {
+    "h": "Pavelc, atzīmē, saglabā.",
+    "p": "Ar darījumu kartītēm pārskati darījumus pa vienam. Atmet to, kas nepatīk, saglabā to, kas patīk; atmesta kartīte vairs neparādīsies.",
+    "alt": "Darījumu kartītes: darījuma kartīte pēc vērtējuma, atmešanas un patīk pogas"
+  },
+  "more": {
+    "h": "Viss gatavs, pirms izsaki piedāvājumu.",
+    "p": "No kalkulatoriem līdz piezīmēm sarunām: investora rīki vienā lietotnē.",
+    "cards": [
+      {
+        "h": "Kredīts, izmaksas, īres ienesīgums",
+        "p": "Kredīta maksājums, īpašuma reģistrācijas nodeva un nodokļi, remonta budžets; ilgtermiņa īres ienesīgums un atmaksāšanās laiks pa reģioniem.",
+        "alt": "Investora rīki: kredīta kalkulators, pirkuma izmaksas, īres ienesīgums"
+      },
+      {
+        "h": "Sarunu asistents",
+        "p": "Pirmais piedāvājums, mērķa cena un augšējā robeža, balstoties uz līdzīgiem sludinājumiem; kopā ar gatavu ziņu.",
+        "alt": "Sludinājuma analīze: pirkuma izmaksas, pārbaudes saraksts un remonta budžets"
+      },
+      {
+        "h": "Darījumu brīdinājums",
+        "p": "Paziņo, kad starp skenētajiem sludinājumiem atrasts jauns, kas atbilst rajona, istabu, budžeta un vērtējuma kritērijiem.",
+        "alt": "Ekrāns Atklāt: darījumu meklēšana pēc kritērijiem, ienesīgākie darījumi un darījumu kartītes"
+      },
+      {
+        "h": "Riska ziņojums",
+        "p": "Brīdinājumi par kopīpašumu, ekspluatācijas atļauju, atbilstību kredītam un neparastu cenu.",
+        "alt": "Darījumu meklēšanas ekrāns: paziņojumi par jauniem darījumiem"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Biežāk uzdotie jautājumi",
+    "items": [
+      {
+        "q": "Kā tiek aprēķināta aptuvenā tirgus vērtība?",
+        "a": "Pēc līdzīgu sludinājumu m² cenas mediānas tajā pašā rajonā. Pie katra darījuma norādīts, ar cik līdzīgiem sludinājumiem tas salīdzināts, vai sludinājums publicēts arī citās vietnēs un cik tas ir aktuāls."
+      },
+      {
+        "q": "Kas pieejams bez Pro?",
+        "a": "Katra sludinājuma izdevīguma vērtējums, starpība pret tirgu un rajons; 3 detalizētas analīzes dienā. Darījumu brīdinājums, sarunu un riska rīki un neierobežotas analīzes ir pieejamas ar Fırsat Bul Pro abonementu."
+      },
+      {
+        "q": "Vai ir tīmekļa versija?",
+        "a": "Nē. Fırsat Bul ir mobilā lietotne, un to var lejupielādēt no App Store."
+      },
+      {
+        "q": "Vai tiek glabāti personas dati?",
+        "a": "Sludinājumu īpašnieku vārdi, tālruņi un fotoattēli netiek ne glabāti, ne rādīti; tālruņu numuri un e-pasta adreses sludinājumu aprakstos tiek paslēptas."
+      },
+      {
+        "q": "Vai tas ir ieguldījumu ieteikums?",
+        "a": "Nē. Sniegtie dati ir statistiski aprēķini, kas balstīti uz sludinājumu datiem, nevis ieguldījumu ieteikums."
+      }
+    ]
+  },
+  "download": {
+    "h": "Paskaties, pirms izsaki\npiedāvājumu nākamajam sludinājumam.",
+    "lead": "App Store veikalā iPhone ierīcēm."
+  },
+  "badges": {
+    "ios_small": "Lejupielādējiet",
+    "android_small": "IEGŪSTIET VIETNĒ",
+    "ios_aria": "Lejupielādējiet App Store",
+    "android_aria": "Iegūstiet vietnē Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · App Store veikalā ar nosaukumu „Fırsat Bul: Turkey Real Estate“",
+    "note": "Sniegtie dati nav ieguldījumu ieteikums; tie ir statistiski aprēķini, kas balstīti uz sludinājumu datiem. Ekrānuzņēmumos izmantoti izdomāti sludinājumu piemēri.",
+    "cols": [
+      [
+        "Lietotne",
+        [
+          "App Store",
+          "Darījumi",
+          "Analīze"
+        ]
+      ],
+      [
+        "Funkcijas",
+        [
+          "Darījumu meklēšana",
+          "Darījumu kartītes",
+          "Investora rīki"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Atbalsts"
+        ]
+      ],
+      [
+        "Juridiskā informācija",
+        [
+          "Privātuma politika",
+          "Lietošanas noteikumi"
+        ]
+      ]
+    ],
+    "rights": "Visas tiesības aizsargātas."
+  }
+}

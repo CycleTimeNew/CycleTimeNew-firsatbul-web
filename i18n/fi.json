@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Markkina-arvo asunnoille ja kiinteistösijoittamiseen",
+    "description": "Fırsat Bul vertaa ilmoitusta saman alueen samankaltaisiin ilmoituksiin, arvioi markkina-arvon ja listaa markkinahinnan alittavat asunnot. iPhone-sovellus.",
+    "og": "Maksatko asunnosta liikaa? Katso arvioitu markkina-arvo ennen kuin teet tarjouksen."
+  },
+  "ui": {
+    "nav_label": "Sivusto",
+    "download": "Lataa",
+    "platforms": "iPhonelle",
+    "language": "Kieli"
+  },
+  "nav": [
+    "Löydöt",
+    "Analyysi",
+    "Hae löytöjä",
+    "Kortit",
+    "Lisää",
+    "UKK"
+  ],
+  "hero": {
+    "icon_alt": "Fırsat Bul -sovelluksen kuvake",
+    "lead": "Näe markkinahinnan alittavat asunnot ensimmäisenä.",
+    "cta2": "Näin se toimii",
+    "alts": [
+      "Tutki-näkymä: nostetut löydöt, löytöpisteet ja alitus markkinahinnasta",
+      "Markkinat-näkymä: markkinahinnan alittavat asunnot ja nostettu löytö",
+      "Ilmoitusanalyysi: pyyntihinta, vertailukohteiden mediaaniarvo ja arvioitu hintaero"
+    ]
+  },
+  "s1": {
+    "h": "Onko hinta reilu? Vertaa samankaltaisiin.",
+    "p": "Fırsat Bul vertaa ilmoitusta saman alueen samankaltaisiin ilmoituksiin, arvioi markkina-arvon ja järjestää markkinahinnan alittavat ilmoitukset puolestasi.",
+    "steps": [
+      [
+        "Valitse kriteerit.",
+        "Alue, huoneet, budjetti, rakennuksen ikä, lainhuuto ja lainakelpoisuus."
+      ],
+      [
+        "Vertaa.",
+        "Arvioitu markkina-arvo samankaltaisten ilmoitusten mediaani-m²-hinnasta."
+      ],
+      [
+        "Nappaa löytö.",
+        "Ero markkinahintaan ja löytöpisteet asteikolla 0–100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Markkinat-näkymä: markkinahinnan alittavat asunnot"
+    ]
+  },
+  "s2": {
+    "h": "Löytöpisteet jokaiselle ilmoitukselle.",
+    "p": "Pyyntihinta, vertailukohteiden mediaaniarvo ja arvioitu hintaero yhdessä näkymässä. Näe pisteisiin vaikuttavat tekijät, samankaltaiset ilmoitukset ja tarjoushaarukka; katso arvo myös grammoina kultaa ja dollareina.",
+    "link": "Kokeile sovelluksessa",
+    "alt": "Löytöanalyysi: pyyntihinta, vertailukohteiden mediaaniarvo ja arvioitu hintaero"
+  },
+  "duo1": {
+    "h": "Monta sivustoa, yksi lista.",
+    "p": "Ilmoitukset koottuna useilta asuntosivustoilta. Jos sama asunto on myynnissä usealla sivustolla, se näkyy yhtenä ilmoituksena; jokaisen löydön vieressä on sen luotettavuustaso ja perustelu.",
+    "alt": "Hae löytöjä -tulokset: kriteereihin sopivat löydöt ja niiden löytöpisteet"
+  },
+  "duo2": {
+    "h": "Pyyhkäise, tykkää, tallenna.",
+    "p": "Selaa löytöjä yksi kerrallaan Löytökorteilla. Hylkää ne, joista et pidä, ja tallenna ne, joista pidät; hylätty kortti ei tule enää uudelleen.",
+    "alt": "Löytökortit: löytökortti pisteiden mukaan järjestettynä, hylkää- ja tykkää-painikkeet"
+  },
+  "more": {
+    "h": "Kaikki valmiina ennen tarjousta.",
+    "p": "Laskureista neuvottelumuistiinpanoihin: sijoittajan työkalut samassa sovelluksessa.",
+    "cards": [
+      {
+        "h": "Laina, kulut, vuokratuotto",
+        "p": "Lainan kuukausierä, lainhuutomaksu ja verot, remonttibudjetti; pitkän aikavälin vuokratuotto ja takaisinmaksuaika alueittain.",
+        "alt": "Sijoittajan työkalut: lainalaskuri, ostokulut, vuokratuotto"
+      },
+      {
+        "h": "Neuvotteluavustaja",
+        "p": "Avaustarjous, tavoitehinta ja yläraja samankaltaisten ilmoitusten perusteella, valmiin viestin kera.",
+        "alt": "Ilmoitusanalyysi: ostokulut, tarkistuslista ja remonttibudjetti"
+      },
+      {
+        "h": "Löytöhälytys",
+        "p": "Ilmoittaa, kun läpikäydyistä ilmoituksista löytyy uusi, joka sopii alue-, huone-, budjetti- ja pistekriteereihisi.",
+        "alt": "Tutki-näkymä: hae löytöjä kriteereillä, kannattavimmat ja löytökortit"
+      },
+      {
+        "h": "Riskiraportti",
+        "p": "Varoitukset yhteisomistuksesta, käyttöönottoluvasta, lainakelpoisuudesta ja poikkeavista hinnoista.",
+        "alt": "Hae löytöjä -näkymä: ilmoitus uusista löydöistä"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Usein kysytyt kysymykset",
+    "items": [
+      {
+        "q": "Miten arvioitu markkina-arvo lasketaan?",
+        "a": "Saman alueen samankaltaisten ilmoitusten mediaani-m²-hinnasta. Jokaisen löydön kohdalla kerrotaan, moneenko samankaltaiseen ilmoitukseen sitä verrattiin, onko ilmoitus myös muilla sivustoilla ja kuinka tuore se on."
+      },
+      {
+        "q": "Mitä saan ilman Prota?",
+        "a": "Jokaisen ilmoituksen löytöpisteet, ero markkinahintaan ja alue sekä 3 yksityiskohtaista analyysia päivässä. Löytöhälytys, neuvottelu- ja riskityökalut sekä rajattomat analyysit kuuluvat Fırsat Bul Pro -tilaukseen."
+      },
+      {
+        "q": "Onko verkkoversiota?",
+        "a": "Ei. Fırsat Bul on mobiilisovellus, jonka voit ladata App Storesta."
+      },
+      {
+        "q": "Tallennetaanko henkilötietoja?",
+        "a": "Ilmoittajien nimiä, puhelinnumeroita ja kuvia ei tallenneta eikä näytetä; ilmoitustekstien puhelinnumerot ja sähköpostiosoitteet piilotetaan."
+      },
+      {
+        "q": "Onko tämä sijoitusneuvontaa?",
+        "a": "Ei. Tiedot ovat ilmoitustietoihin perustuvia tilastollisia arvioita, eivät sijoitusneuvontaa."
+      }
+    ]
+  },
+  "download": {
+    "h": "Katso ennen kuin teet\ntarjouksen seuraavasta asunnosta.",
+    "lead": "App Storessa iPhonelle."
+  },
+  "badges": {
+    "ios_small": "Lataa",
+    "android_small": "SAATAVILLA",
+    "ios_aria": "Lataa App Storesta",
+    "android_aria": "Saatavilla Google Playssa"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · App Storessa nimellä ”Fırsat Bul: Kiinteistötutka”",
+    "note": "Tiedot eivät ole sijoitusneuvontaa, vaan ilmoitustietoihin perustuvia tilastollisia arvioita. Kuvakaappauksissa on kuvitteellisia esimerkki-ilmoituksia.",
+    "cols": [
+      [
+        "Sovellus",
+        [
+          "App Store",
+          "Löydöt",
+          "Analyysi"
+        ]
+      ],
+      [
+        "Ominaisuudet",
+        [
+          "Hae löytöjä",
+          "Löytökortit",
+          "Sijoittajan työkalut"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Tuki"
+        ]
+      ],
+      [
+        "Lakiasiat",
+        [
+          "Tietosuojakäytäntö",
+          "Käyttöehdot"
+        ]
+      ]
+    ],
+    "rights": "Kaikki oikeudet pidätetään."
+  }
+}

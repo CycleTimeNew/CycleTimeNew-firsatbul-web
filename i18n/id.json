@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Nilai Pasar untuk Rumah dan Investasi Properti",
+    "description": "Fırsat Bul membandingkan sebuah iklan dengan iklan serupa di distrik yang sama, memperkirakan nilai pasarnya, dan mengurutkan rumah yang dijual di bawah harga pasar. Aplikasi iPhone.",
+    "og": "Bayar terlalu mahal untuk sebuah rumah? Lihat perkiraan nilai pasarnya sebelum menawar."
+  },
+  "ui": {
+    "nav_label": "Situs",
+    "download": "Unduh",
+    "platforms": "Untuk iPhone",
+    "language": "Bahasa"
+  },
+  "nav": [
+    "Peluang",
+    "Analisis",
+    "Cari Peluang",
+    "Kartu",
+    "Lainnya",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "Ikon aplikasi Fırsat Bul",
+    "lead": "Jadilah yang pertama melihat rumah di bawah harga pasar.",
+    "cta2": "Cara kerjanya",
+    "alts": [
+      "Layar Jelajahi: peluang unggulan, skor peluang, dan persentase di bawah harga pasar",
+      "Layar Pasar: rumah di bawah harga pasar dan peluang unggulan",
+      "Analisis iklan: harga iklan, nilai median pembanding, dan perkiraan selisih harga"
+    ]
+  },
+  "s1": {
+    "h": "Harganya wajar? Cek pembandingnya.",
+    "p": "Fırsat Bul membandingkan sebuah iklan dengan iklan serupa di distrik yang sama, memperkirakan nilai pasarnya, dan mengurutkan iklan di bawah harga pasar untukmu.",
+    "steps": [
+      [
+        "Pilih kriteriamu.",
+        "Distrik, jumlah kamar, anggaran, usia bangunan, sertifikat, dan kelayakan KPR."
+      ],
+      [
+        "Bandingkan.",
+        "Perkiraan nilai pasar dari harga median per m² iklan serupa."
+      ],
+      [
+        "Tangkap peluangnya.",
+        "Selisih di bawah harga pasar dan skor peluang dari 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Layar Pasar: rumah di bawah harga pasar"
+    ]
+  },
+  "s2": {
+    "h": "Skor peluang untuk setiap iklan.",
+    "p": "Harga iklan, nilai median pembanding, dan perkiraan selisih harga dalam satu layar. Lihat faktor penentu skor, iklan serupa, dan rentang tawaran; baca juga nilainya dalam gram emas dan dolar.",
+    "link": "Coba di aplikasi",
+    "alt": "Analisis peluang: harga iklan, nilai median pembanding, dan perkiraan selisih harga"
+  },
+  "duo1": {
+    "h": "Banyak situs, satu daftar.",
+    "p": "Iklan dikumpulkan dari berbagai situs iklan. Jika rumah yang sama tayang di beberapa situs, ia muncul sebagai satu iklan; setiap peluang dilengkapi tingkat keyakinan dan alasannya.",
+    "alt": "Hasil Cari Peluang: peluang yang sesuai kriteria dan skor peluangnya"
+  },
+  "duo2": {
+    "h": "Geser, suka, simpan.",
+    "p": "Jelajahi peluang satu per satu dengan Kartu Peluang. Lewati yang tidak kamu suka, simpan yang kamu suka; kartu yang dilewati tidak akan muncul lagi.",
+    "alt": "Kartu Peluang: kartu peluang urut skor, dengan tombol lewati dan suka"
+  },
+  "more": {
+    "h": "Semua siap sebelum kamu menawar.",
+    "p": "Dari kalkulator hingga catatan negosiasi, alat investor dalam satu aplikasi.",
+    "cards": [
+      {
+        "h": "KPR, biaya, imbal hasil sewa",
+        "p": "Cicilan KPR, biaya balik nama dan pajak, anggaran renovasi; imbal hasil sewa jangka panjang dan masa balik modal per wilayah.",
+        "alt": "Alat investor: kalkulator KPR, biaya pembelian, imbal hasil sewa"
+      },
+      {
+        "h": "Asisten Negosiasi",
+        "p": "Tawaran awal, harga target, dan batas atas berdasarkan iklan serupa; lengkap dengan pesan siap kirim.",
+        "alt": "Analisis iklan: biaya pembelian, daftar periksa, dan anggaran renovasi"
+      },
+      {
+        "h": "Peringatan peluang",
+        "p": "Memberi tahu saat iklan baru yang sesuai kriteria distrik, kamar, anggaran, dan skor ditemukan dari iklan yang dipindai.",
+        "alt": "Layar Jelajahi: cari peluang dengan kriteria, paling untung, dan kartu peluang"
+      },
+      {
+        "h": "Laporan risiko",
+        "p": "Peringatan untuk sertifikat bersama, izin layak huni, kelayakan KPR, dan harga tidak wajar.",
+        "alt": "Layar Cari Peluang: opsi beri tahu untuk peluang baru"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Pertanyaan umum",
+    "items": [
+      {
+        "q": "Bagaimana perkiraan nilai pasar dihitung?",
+        "a": "Dari harga median per m² iklan serupa di distrik yang sama. Di setiap peluang tertulis berapa iklan serupa yang dibandingkan, apakah iklan juga tayang di situs lain, dan seberapa baru datanya."
+      },
+      {
+        "q": "Apa yang didapat tanpa Pro?",
+        "a": "Skor peluang, selisih harga pasar, dan distrik setiap iklan; 3 analisis detail per hari. Peringatan peluang, alat negosiasi dan risiko, serta analisis tanpa batas ada di langganan Fırsat Bul Pro."
+      },
+      {
+        "q": "Apakah ada versi web?",
+        "a": "Tidak. Fırsat Bul adalah aplikasi seluler yang diunduh dari App Store."
+      },
+      {
+        "q": "Apakah data pribadi disimpan?",
+        "a": "Nama, nomor telepon, dan foto pemilik iklan tidak disimpan dan tidak ditampilkan; nomor telepon dan alamat email dalam deskripsi iklan disembunyikan."
+      },
+      {
+        "q": "Apakah ini saran investasi?",
+        "a": "Bukan. Data yang disajikan adalah perkiraan statistik berdasarkan data iklan, bukan saran investasi."
+      }
+    ]
+  },
+  "download": {
+    "h": "Cek dulu sebelum menawar\niklan berikutnya.",
+    "lead": "Di App Store untuk iPhone."
+  },
+  "badges": {
+    "ios_small": "Download di",
+    "android_small": "TERSEDIA DI",
+    "ios_aria": "Download di App Store",
+    "android_aria": "Tersedia di Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · di App Store sebagai “Fırsat Bul: Radar Properti”",
+    "note": "Data yang disajikan bukan saran investasi; ini adalah perkiraan statistik berdasarkan data iklan. Tangkapan layar memakai contoh iklan fiktif.",
+    "cols": [
+      [
+        "Aplikasi",
+        [
+          "App Store",
+          "Peluang",
+          "Analisis"
+        ]
+      ],
+      [
+        "Fitur",
+        [
+          "Cari Peluang",
+          "Kartu Peluang",
+          "Alat investor"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Dukungan"
+        ]
+      ],
+      [
+        "Legal",
+        [
+          "Kebijakan privasi",
+          "Ketentuan penggunaan"
+        ]
+      ]
+    ],
+    "rights": "Hak cipta dilindungi undang-undang."
+  }
+}

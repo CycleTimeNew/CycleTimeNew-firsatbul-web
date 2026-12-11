@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Valor de mercado para imóveis e investimento imobiliário",
+    "description": "O Fırsat Bul compara um anúncio com anúncios parecidos no mesmo distrito, estima o valor de mercado e lista os imóveis abaixo do mercado. App para iPhone.",
+    "og": "Pagando caro demais por um imóvel? Veja o valor de mercado estimado antes de fazer uma oferta."
+  },
+  "ui": {
+    "nav_label": "Site",
+    "download": "Obter",
+    "platforms": "para iPhone",
+    "language": "Idioma"
+  },
+  "nav": [
+    "Oportunidades",
+    "Análise",
+    "Buscar",
+    "Cartões",
+    "Mais",
+    "Perguntas"
+  ],
+  "hero": {
+    "icon_alt": "Ícone do app Fırsat Bul",
+    "lead": "Seja o primeiro a ver imóveis abaixo do mercado.",
+    "cta2": "Como funciona",
+    "alts": [
+      "Tela Descobrir: oportunidades em destaque, nota de oportunidade e percentual abaixo do mercado",
+      "Tela Mercados: imóveis abaixo do mercado e oportunidade em destaque",
+      "Análise do anúncio: preço pedido, valor mediano dos comparáveis e diferença de preço estimada"
+    ]
+  },
+  "s1": {
+    "h": "O preço é justo? Compare com imóveis parecidos.",
+    "p": "O Fırsat Bul compara um anúncio com anúncios parecidos no mesmo distrito, estima o valor de mercado e organiza para você os anúncios abaixo do mercado.",
+    "steps": [
+      [
+        "Escolha seus critérios.",
+        "Distrito, quartos, orçamento, idade do prédio, escritura e elegibilidade para financiamento."
+      ],
+      [
+        "Compare.",
+        "Valor de mercado estimado a partir do preço mediano por m² de anúncios parecidos."
+      ],
+      [
+        "Pegue a oportunidade.",
+        "Diferença abaixo do mercado e nota de oportunidade de 0 a 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Tela Mercados: imóveis abaixo do mercado"
+    ]
+  },
+  "s2": {
+    "h": "Uma nota de oportunidade para cada anúncio.",
+    "p": "Preço pedido, valor mediano dos comparáveis e diferença de preço estimada em uma só tela. Veja os fatores da nota, anúncios parecidos e uma faixa de oferta; confira o valor também em gramas de ouro e em dólares.",
+    "link": "Experimente no app",
+    "alt": "Análise de oportunidade: preço pedido, valor mediano dos comparáveis e diferença de preço estimada"
+  },
+  "duo1": {
+    "h": "Vários sites, uma só lista.",
+    "p": "Anúncios reunidos de vários sites de imóveis. Se o mesmo imóvel estiver em vários sites, ele aparece como um único anúncio; cada oportunidade mostra o nível de confiança e o motivo.",
+    "alt": "Resultados da busca: oportunidades que atendem aos critérios e sua nota"
+  },
+  "duo2": {
+    "h": "Deslize, curta, salve.",
+    "p": "Navegue pelas oportunidades uma a uma com os Cartões. Descarte o que não gostar e salve o que gostar; um cartão descartado não volta mais.",
+    "alt": "Cartões: cartão de oportunidade por ordem de nota, com botões de descartar e curtir"
+  },
+  "more": {
+    "h": "Tudo pronto antes de fazer uma oferta.",
+    "p": "De calculadoras a notas de negociação, ferramentas para investidores no mesmo app.",
+    "cards": [
+      {
+        "h": "Financiamento, custos, rentabilidade do aluguel",
+        "p": "Parcela do financiamento, taxas de escritura e impostos, orçamento de reforma; rentabilidade do aluguel a longo prazo e prazo de retorno por região.",
+        "alt": "Ferramentas para investidores: simulação de financiamento, custos de compra, rentabilidade do aluguel"
+      },
+      {
+        "h": "Assistente de Negociação",
+        "p": "Primeira oferta, preço-alvo e teto com base em anúncios parecidos, com uma mensagem pronta.",
+        "alt": "Análise do anúncio: custos de compra, checklist de vistoria e orçamento de reforma"
+      },
+      {
+        "h": "Alerta de oportunidade",
+        "p": "Avisa quando, entre os anúncios analisados, surge um novo que atende aos seus critérios de distrito, quartos, orçamento e nota.",
+        "alt": "Tela Descobrir: buscar oportunidades por critérios, mais lucrativas e cartões"
+      },
+      {
+        "h": "Relatório de riscos",
+        "p": "Alertas sobre escritura compartilhada, habite-se, elegibilidade para financiamento e preços fora do comum.",
+        "alt": "Tela Buscar: opção de aviso para novas oportunidades"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "Como o valor de mercado estimado é calculado?",
+        "a": "Com base no preço mediano por m² de anúncios parecidos no mesmo distrito. Cada oportunidade mostra com quantos anúncios parecidos foi comparada, se também está publicada em outros sites e o quanto é recente."
+      },
+      {
+        "q": "O que tenho sem o Pro?",
+        "a": "A nota de oportunidade, a diferença em relação ao mercado e o distrito de cada anúncio, além de 3 análises detalhadas por dia. Alerta de oportunidade, ferramentas de negociação e de risco e análises ilimitadas fazem parte da assinatura Fırsat Bul Pro."
+      },
+      {
+        "q": "Existe versão web?",
+        "a": "Não. O Fırsat Bul é um app para celular e é baixado na App Store."
+      },
+      {
+        "q": "Dados pessoais são armazenados?",
+        "a": "Nomes, telefones e fotos dos anunciantes não são armazenados nem exibidos; números de telefone e endereços de e-mail nas descrições dos anúncios são ocultados."
+      },
+      {
+        "q": "Isso é recomendação de investimento?",
+        "a": "Não. Os dados apresentados são estimativas estatísticas baseadas em anúncios, não recomendação de investimento."
+      }
+    ]
+  },
+  "download": {
+    "h": "Antes da sua próxima oferta,\ndê uma olhada.",
+    "lead": "Na App Store para iPhone."
+  },
+  "badges": {
+    "ios_small": "Baixar na",
+    "android_small": "DISPONÍVEL NO",
+    "ios_aria": "Baixar na App Store",
+    "android_aria": "Disponível no Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · na App Store como “Fırsat Bul: Radar de Imóveis”",
+    "note": "Os dados apresentados não são recomendação de investimento; são estimativas estatísticas baseadas em anúncios. As capturas de tela usam anúncios fictícios de exemplo.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Oportunidades",
+          "Análise"
+        ]
+      ],
+      [
+        "Recursos",
+        [
+          "Buscar oportunidades",
+          "Cartões de oportunidade",
+          "Ferramentas para investidores"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Suporte"
+        ]
+      ],
+      [
+        "Legal",
+        [
+          "Política de Privacidade",
+          "Termos de Uso"
+        ]
+      ]
+    ],
+    "rights": "Todos os direitos reservados."
+  }
+}

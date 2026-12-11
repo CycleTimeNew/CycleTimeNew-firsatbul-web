@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Valeur de marché pour l’achat et l’investissement immobilier",
+    "description": "Fırsat Bul compare une annonce aux annonces similaires du même quartier, estime sa valeur de marché et classe les biens sous le prix du marché. Une app iPhone.",
+    "og": "Tu paies trop cher pour une annonce ? Vois sa valeur de marché estimée avant de faire une offre."
+  },
+  "ui": {
+    "nav_label": "Site",
+    "download": "Obtenir",
+    "platforms": "pour iPhone",
+    "language": "Langue"
+  },
+  "nav": [
+    "Bonnes affaires",
+    "Analyse",
+    "Recherche",
+    "Cartes",
+    "Plus",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "Icône de l’app Fırsat Bul",
+    "lead": "Repère avant tout le monde les biens sous le prix du marché.",
+    "cta2": "Comment ça marche",
+    "alts": [
+      "Écran Découvrir : bonnes affaires à la une, score d’opportunité et écart sous le marché",
+      "Écran Marchés : biens sous le prix du marché et bonne affaire à la une",
+      "Analyse d’annonce : prix affiché, valeur médiane des comparables et écart de prix estimé"
+    ]
+  },
+  "s1": {
+    "h": "Le prix est-il juste ? Compare avec les biens similaires.",
+    "p": "Fırsat Bul compare une annonce aux annonces similaires du même quartier, estime sa valeur de marché et classe pour toi les annonces sous le prix du marché.",
+    "steps": [
+      [
+        "Choisis tes critères.",
+        "Quartier, pièces, budget, âge de l’immeuble, titre de propriété et éligibilité au crédit."
+      ],
+      [
+        "Compare.",
+        "Valeur de marché estimée à partir du prix médian au m² des annonces similaires."
+      ],
+      [
+        "Saisis l’occasion.",
+        "Écart sous le marché et score d’opportunité sur 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Écran Marchés : biens sous le prix du marché"
+    ]
+  },
+  "s2": {
+    "h": "Un score d’opportunité pour chaque annonce.",
+    "p": "Prix affiché, valeur médiane des comparables et écart de prix estimé sur un seul écran. Vois les facteurs du score, les annonces similaires et une fourchette d’offre ; lis aussi la valeur en grammes d’or et en dollars.",
+    "link": "Essayer dans l’app",
+    "alt": "Analyse d’opportunité : prix affiché, valeur médiane des comparables et écart de prix estimé"
+  },
+  "duo1": {
+    "h": "Plusieurs sites, une seule liste.",
+    "p": "Des annonces issues de plusieurs sites immobiliers. Si le même bien est publié sur plusieurs sites, il n’apparaît qu’une fois ; chaque bonne affaire affiche son niveau de confiance et sa justification.",
+    "alt": "Résultats de recherche : bonnes affaires correspondant aux critères et leur score"
+  },
+  "duo2": {
+    "h": "Fais glisser, aime, enregistre.",
+    "p": "Parcours les bonnes affaires une à une avec les Cartes. Écarte celles qui ne te plaisent pas, enregistre les autres ; une carte écartée ne revient jamais.",
+    "alt": "Cartes : carte d’opportunité classée par score, avec boutons écarter et aimer"
+  },
+  "more": {
+    "h": "Tout est prêt avant de faire une offre.",
+    "p": "Des calculateurs aux notes de négociation, les outils de l’investisseur dans une seule app.",
+    "cards": [
+      {
+        "h": "Crédit, coûts, rendement locatif",
+        "p": "Mensualité de crédit, frais de mutation et taxes, budget travaux ; rendement locatif à long terme et durée d’amortissement par zone.",
+        "alt": "Outils investisseur : calcul de crédit, coût d’achat, rendement locatif"
+      },
+      {
+        "h": "Assistant de négociation",
+        "p": "Première offre, prix cible et plafond basés sur des annonces similaires, avec un message prêt à envoyer.",
+        "alt": "Analyse d’annonce : coût d’achat, liste de vérification et budget travaux"
+      },
+      {
+        "h": "Alerte bonne affaire",
+        "p": "Te prévient dès qu’une nouvelle annonce analysée correspond à tes critères de quartier, pièces, budget et score.",
+        "alt": "Écran Découvrir : recherche par critères, plus rentables et cartes d’opportunité"
+      },
+      {
+        "h": "Rapport de risques",
+        "p": "Alertes sur l’indivision, le certificat de conformité, l’éligibilité au crédit et les prix anormaux.",
+        "alt": "Écran Recherche : option pour être prévenu des nouvelles bonnes affaires"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Questions fréquentes",
+    "items": [
+      {
+        "q": "Comment la valeur de marché estimée est-elle calculée ?",
+        "a": "À partir du prix médian au m² des annonces similaires du même quartier. Chaque bonne affaire indique avec combien d’annonces similaires elle a été comparée, si elle est aussi publiée sur d’autres sites et à quel point elle est récente."
+      },
+      {
+        "q": "Qu’ai-je sans Pro ?",
+        "a": "Le score d’opportunité, l’écart au marché et le quartier de chaque annonce, plus 3 analyses détaillées par jour. L’alerte, les outils de négociation et de risques et les analyses illimitées sont inclus dans l’abonnement Fırsat Bul Pro."
+      },
+      {
+        "q": "Existe-t-il une version web ?",
+        "a": "Non. Fırsat Bul est une app mobile à télécharger sur l’App Store."
+      },
+      {
+        "q": "Mes données personnelles sont-elles conservées ?",
+        "a": "Les noms, numéros de téléphone et photos des annonceurs ne sont ni conservés ni affichés ; les numéros de téléphone et adresses e-mail figurant dans les descriptions sont masqués."
+      },
+      {
+        "q": "Est-ce un conseil en investissement ?",
+        "a": "Non. Les données présentées sont des estimations statistiques fondées sur les annonces, pas un conseil en investissement."
+      }
+    ]
+  },
+  "download": {
+    "h": "Avant ta prochaine offre,\njette un œil.",
+    "lead": "Sur l’App Store pour iPhone."
+  },
+  "badges": {
+    "ios_small": "Télécharger dans l’",
+    "android_small": "DISPONIBLE SUR",
+    "ios_aria": "Télécharger dans l’App Store",
+    "android_aria": "Disponible sur Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · sur l’App Store sous le nom « Fırsat Bul: Radar immobilier »",
+    "note": "Les données présentées ne constituent pas un conseil en investissement ; ce sont des estimations statistiques fondées sur les annonces. Les captures d’écran utilisent des annonces fictives.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Bonnes affaires",
+          "Analyse"
+        ]
+      ],
+      [
+        "Fonctionnalités",
+        [
+          "Recherche",
+          "Cartes",
+          "Outils investisseur"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Assistance"
+        ]
+      ],
+      [
+        "Mentions légales",
+        [
+          "Politique de confidentialité",
+          "Conditions d’utilisation"
+        ]
+      ]
+    ],
+    "rights": "Tous droits réservés."
+  }
+}

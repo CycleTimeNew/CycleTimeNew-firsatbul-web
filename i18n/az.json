@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Ev və daşınmaz əmlak investisiyası üçün bazar dəyəri",
+    "description": "Fırsat Bul elanı eyni rayondakı oxşar elanlarla müqayisə edir, təxmini bazar dəyərini hesablayır və bazardan ucuz evləri sıralayır. iPhone tətbiqi.",
+    "og": "Bir elana artıq pul ödəyirsən? Təklif verməzdən əvvəl təxmini bazar dəyərini gör."
+  },
+  "ui": {
+    "nav_label": "Sayt",
+    "download": "Yüklə",
+    "platforms": "iPhone üçün",
+    "language": "Dil"
+  },
+  "nav": [
+    "Fürsətlər",
+    "Analiz",
+    "Fürsət axtar",
+    "Kartlar",
+    "Daha çox",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "Fırsat Bul tətbiq ikonu",
+    "lead": "Bazardan ucuz evi ilk sən gör.",
+    "cta2": "Necə işləyir",
+    "alts": [
+      "Kəşf et ekranı: seçilmiş fürsətlər, fürsət balı və bazardan aşağı faiz",
+      "Bazarlar ekranı: bazardan ucuz evlər və seçilmiş fürsət",
+      "Elan analizi: elan qiyməti, oxşar elanların median dəyəri və təxmini qiymət fərqi"
+    ]
+  },
+  "s1": {
+    "h": "Qiymət ədalətlidir? Oxşar elanlarla yoxla.",
+    "p": "Fırsat Bul elanı eyni rayondakı oxşar elanlarla müqayisə edir, təxmini bazar dəyərini hesablayır və bazardan ucuz elanları sənin üçün sıralayır.",
+    "steps": [
+      [
+        "Meyarını seç.",
+        "Rayon, otaq, büdcə, bina yaşı, çıxarış və kreditə uyğunluq."
+      ],
+      [
+        "Müqayisə et.",
+        "Oxşar elanların median m² qiymətindən təxmini bazar dəyəri."
+      ],
+      [
+        "Fürsəti yaxala.",
+        "Bazardan aşağı fərq və 100 üzərindən fürsət balı."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Bazarlar ekranı: bazardan ucuz evlər"
+    ]
+  },
+  "s2": {
+    "h": "Hər elana bir fürsət balı.",
+    "p": "Elan qiyməti, oxşar elanların median dəyəri və təxmini qiymət fərqi bir ekranda. Balın amillərini, oxşar elanları və təklif aralığını gör; dəyəri qram qızıl və dollar qarşılığında da oxu.",
+    "link": "Tətbiqdə sına",
+    "alt": "Fürsət analizi: elan qiyməti, oxşar elanların median dəyəri və təxmini qiymət fərqi"
+  },
+  "duo1": {
+    "h": "Bir neçə sayt, bir siyahı.",
+    "p": "Bir neçə elan saytından toplanmış elanlar. Eyni ev bir neçə saytda yayımlanırsa, tək elan kimi görünür; hər fürsətin etibarlılıq səviyyəsi və əsaslandırması yanındadır.",
+    "alt": "Fürsət axtar nəticələri: meyara uyğun fürsətlər və fürsət balı"
+  },
+  "duo2": {
+    "h": "Sürüşdür, bəyən, yadda saxla.",
+    "p": "Fürsət kartları ilə fürsətləri bir-bir gəz. Bəyənmədiyini kənara at, bəyəndiyini yadda saxla; kənara atdığın kart bir daha gəlmir.",
+    "alt": "Fürsət kartları: bala görə sıralanmış fürsət kartı, kənara at və bəyən düymələri"
+  },
+  "more": {
+    "h": "Təklif verməzdən əvvəl hər şey hazır.",
+    "p": "Kalkulyatorlardan danışıq qeydlərinə qədər, investor alətləri bir tətbiqdə.",
+    "cards": [
+      {
+        "h": "Kredit, xərc, kirayə gəliri",
+        "p": "Kredit ödənişi, çıxarış rüsumu və vergi, təmir büdcəsi; bölgələrə görə uzunmüddətli kirayə gəliri və özünü ödəmə müddəti.",
+        "alt": "İnvestor alətləri: kredit hesablama, alış xərci, kirayə gəliri"
+      },
+      {
+        "h": "Danışıq köməkçisi",
+        "p": "Oxşar elanlara əsaslanan ilk təklif, hədəf qiymət və yuxarı hədd; hazır mesajla birlikdə.",
+        "alt": "Elan analizi: alış xərci, yoxlama siyahısı və təmir büdcəsi"
+      },
+      {
+        "h": "Fürsət bildirişi",
+        "p": "Skan edilən elanlardan rayon, otaq, büdcə və bal meyarına uyğun yeni elan tapılanda xəbər verir.",
+        "alt": "Kəşf et ekranı: meyarlarla fürsət axtar, ən sərfəlisi və fürsət kartları"
+      },
+      {
+        "h": "Risk hesabatı",
+        "p": "Paylı mülkiyyət, istismara icazə, kreditə uyğunluq və qeyri-adi qiymət üçün xəbərdarlıqlar.",
+        "alt": "Fürsət axtar ekranı: yeni fürsətlərdə xəbər ver seçimi"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Tez-tez verilən suallar",
+    "items": [
+      {
+        "q": "Təxmini bazar dəyəri necə hesablanır?",
+        "a": "Eyni rayondakı oxşar elanların median m² qiymətindən. Neçə oxşar elanla müqayisə edildiyi, elanın başqa saytlarda da yayımlanıb-yayımlanmadığı və nə qədər aktual olduğu hər fürsətin yanında yazılır."
+      },
+      {
+        "q": "Pro olmadan nələr var?",
+        "a": "Hər elanın fürsət balı, bazar fərqi və rayonu; gündə 3 ətraflı analiz. Fürsət bildirişi, danışıq və risk alətləri, həmçinin limitsiz analiz Fırsat Bul Pro abunəliyindədir."
+      },
+      {
+        "q": "Veb versiyası var?",
+        "a": "Xeyr. Fırsat Bul mobil tətbiqdir və App Store-dan yüklənir."
+      },
+      {
+        "q": "Şəxsi məlumatlar saxlanılır?",
+        "a": "Elan sahiblərinin adı, telefonu və şəkli saxlanılmır və göstərilmir; elan təsvirlərindəki telefon nömrələri və e-poçt ünvanları gizlədilir."
+      },
+      {
+        "q": "Bu investisiya məsləhətidir?",
+        "a": "Xeyr. Təqdim olunan məlumatlar elan məlumatlarına əsaslanan statistik təxminlərdir; investisiya məsləhəti deyil."
+      }
+    ]
+  },
+  "download": {
+    "h": "Növbəti elana təklif verməzdən\nəvvəl bax.",
+    "lead": "iPhone üçün App Store-da."
+  },
+  "badges": {
+    "ios_small": "Yükləyin",
+    "android_small": "ƏLDƏ EDİN",
+    "ios_aria": "App Store-dan yükləyin",
+    "android_aria": "Google Play-dən əldə edin"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · App Store-da «Fırsat Bul: Turkey Real Estate» adı ilə",
+    "note": "Təqdim olunan məlumatlar investisiya məsləhəti deyil; elan məlumatlarına əsaslanan statistik təxminlərdir. Ekran görüntüləri uydurma nümunə elanlarla hazırlanıb.",
+    "cols": [
+      [
+        "Tətbiq",
+        [
+          "App Store",
+          "Fürsətlər",
+          "Analiz"
+        ]
+      ],
+      [
+        "Funksiyalar",
+        [
+          "Fürsət axtar",
+          "Fürsət kartları",
+          "İnvestor alətləri"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Dəstək"
+        ]
+      ],
+      [
+        "Hüquqi məlumat",
+        [
+          "Məxfilik siyasəti",
+          "İstifadə şərtləri"
+        ]
+      ]
+    ],
+    "rights": "Bütün hüquqlar qorunur."
+  }
+}

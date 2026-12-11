@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Marktwert für Wohnungen und Immobilieninvestments",
+    "description": "Fırsat Bul vergleicht ein Inserat mit ähnlichen Inseraten im selben Bezirk, schätzt den Marktwert und listet Wohnungen unter Marktpreis auf. Eine iPhone-App.",
+    "og": "Zahlst du zu viel für ein Inserat? Sieh den geschätzten Marktwert, bevor du ein Angebot machst."
+  },
+  "ui": {
+    "nav_label": "Website",
+    "download": "Laden",
+    "platforms": "für iPhone",
+    "language": "Sprache"
+  },
+  "nav": [
+    "Deals",
+    "Analyse",
+    "Deal-Suche",
+    "Karten",
+    "Mehr",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "App-Symbol von Fırsat Bul",
+    "lead": "Entdecke Wohnungen unter Marktpreis als Erste:r.",
+    "cta2": "So funktioniert’s",
+    "alts": [
+      "Entdecken-Bildschirm: Top-Deals, Deal-Score und Anteil unter Marktpreis",
+      "Märkte-Bildschirm: Wohnungen unter Marktpreis und Top-Deal",
+      "Inseratsanalyse: Angebotspreis, Median der Vergleichsobjekte und geschätzte Preisdifferenz"
+    ]
+  },
+  "s1": {
+    "h": "Ist der Preis fair? Prüf es mit Vergleichsobjekten.",
+    "p": "Fırsat Bul vergleicht ein Inserat mit ähnlichen Inseraten im selben Bezirk, schätzt den Marktwert und listet Inserate unter Marktpreis für dich auf.",
+    "steps": [
+      [
+        "Kriterien wählen.",
+        "Bezirk, Zimmer, Budget, Gebäudealter, Grundbuch und Finanzierbarkeit."
+      ],
+      [
+        "Vergleichen.",
+        "Geschätzter Marktwert aus dem Median-Preis pro m² ähnlicher Inserate."
+      ],
+      [
+        "Deal schnappen.",
+        "Abstand zum Marktpreis und Deal-Score von 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Märkte-Bildschirm: Wohnungen unter Marktpreis"
+    ]
+  },
+  "s2": {
+    "h": "Ein Deal-Score für jedes Inserat.",
+    "p": "Angebotspreis, Median der Vergleichsobjekte und geschätzte Preisdifferenz auf einem Bildschirm. Sieh die Faktoren hinter dem Score, ähnliche Inserate und eine Angebotsspanne; lies den Wert auch in Gramm Gold und US-Dollar.",
+    "link": "In der App ausprobieren",
+    "alt": "Deal-Analyse: Angebotspreis, Median der Vergleichsobjekte und geschätzte Preisdifferenz"
+  },
+  "duo1": {
+    "h": "Mehrere Portale, eine Liste.",
+    "p": "Inserate aus mehreren Immobilienportalen. Steht dieselbe Wohnung auf mehreren Portalen, erscheint sie als ein Inserat; zu jedem Deal siehst du Vertrauensstufe und Begründung.",
+    "alt": "Ergebnisse der Deal-Suche: passende Deals und ihr Deal-Score"
+  },
+  "duo2": {
+    "h": "Wischen, liken, speichern.",
+    "p": "Geh die Deals mit Deal-Karten einzeln durch. Sortier aus, was dir nicht gefällt, und speichere, was dir gefällt; aussortierte Karten kommen nicht wieder.",
+    "alt": "Deal-Karten: Deal-Karte nach Score sortiert, mit Aussortieren- und Gefällt-mir-Tasten"
+  },
+  "more": {
+    "h": "Alles bereit, bevor du ein Angebot machst.",
+    "p": "Von Rechnern bis zu Verhandlungsnotizen: Tools für Investoren in einer App.",
+    "cards": [
+      {
+        "h": "Kredit, Kosten, Mietrendite",
+        "p": "Kreditrate, Grundbuchgebühr und Steuern, Renovierungsbudget; langfristige Mietrendite und Amortisation nach Region.",
+        "alt": "Investoren-Tools: Kreditrechner, Kaufnebenkosten, Mietrendite"
+      },
+      {
+        "h": "Verhandlungsassistent",
+        "p": "Erstes Angebot, Zielpreis und Obergrenze auf Basis ähnlicher Inserate, samt fertiger Nachricht.",
+        "alt": "Inseratsanalyse: Kaufnebenkosten, Prüfliste und Renovierungsbudget"
+      },
+      {
+        "h": "Deal-Alarm",
+        "p": "Meldet sich, sobald unter den gescannten Inseraten ein neues zu Bezirk, Zimmern, Budget und Score passt.",
+        "alt": "Entdecken-Bildschirm: Deals nach Kriterien suchen, profitabelste Deals und Deal-Karten"
+      },
+      {
+        "h": "Risikobericht",
+        "p": "Warnungen zu Bruchteilseigentum, Bewohnbarkeitsbescheinigung, Finanzierbarkeit und auffälligen Preisen.",
+        "alt": "Deal-Suche-Bildschirm: Benachrichtigung bei neuen Deals"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Häufige Fragen",
+    "items": [
+      {
+        "q": "Wie wird der geschätzte Marktwert berechnet?",
+        "a": "Aus dem Median-Preis pro m² ähnlicher Inserate im selben Bezirk. Bei jedem Deal steht, mit wie vielen ähnlichen Inseraten verglichen wurde, ob das Inserat auch auf anderen Portalen steht und wie aktuell es ist."
+      },
+      {
+        "q": "Was bekomme ich ohne Pro?",
+        "a": "Deal-Score, Marktabstand und Bezirk jedes Inserats sowie 3 Detailanalysen pro Tag. Deal-Alarm, Verhandlungs- und Risiko-Tools und unbegrenzte Analysen gibt es mit dem Fırsat Bul Pro-Abo."
+      },
+      {
+        "q": "Gibt es eine Webversion?",
+        "a": "Nein. Fırsat Bul ist eine mobile App und wird aus dem App Store geladen."
+      },
+      {
+        "q": "Werden persönliche Daten gespeichert?",
+        "a": "Namen, Telefonnummern und Fotos der Inserenten werden weder gespeichert noch angezeigt; Telefonnummern und E-Mail-Adressen in Inseratstexten werden ausgeblendet."
+      },
+      {
+        "q": "Ist das eine Anlageberatung?",
+        "a": "Nein. Die Daten sind statistische Schätzungen auf Basis von Inseratsdaten und keine Anlageberatung."
+      }
+    ]
+  },
+  "download": {
+    "h": "Schau hin, bevor du\nfürs nächste Inserat bietest.",
+    "lead": "Im App Store für iPhone."
+  },
+  "badges": {
+    "ios_small": "Laden im",
+    "android_small": "JETZT BEI",
+    "ios_aria": "Laden im App Store",
+    "android_aria": "Jetzt bei Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · im App Store als „Fırsat Bul: Immobilien-Radar“",
+    "note": "Die Daten sind keine Anlageberatung, sondern statistische Schätzungen auf Basis von Inseratsdaten. Die Bildschirmfotos zeigen fiktive Beispielinserate.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Deals",
+          "Analyse"
+        ]
+      ],
+      [
+        "Funktionen",
+        [
+          "Deal-Suche",
+          "Deal-Karten",
+          "Investoren-Tools"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Support"
+        ]
+      ],
+      [
+        "Rechtliches",
+        [
+          "Datenschutzerklärung",
+          "Nutzungsbedingungen"
+        ]
+      ]
+    ],
+    "rights": "Alle Rechte vorbehalten."
+  }
+}

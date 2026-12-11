@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Nilai Pasaran untuk Rumah dan Pelaburan Hartanah",
+    "description": "Fırsat Bul membandingkan sesuatu iklan dengan iklan serupa di daerah yang sama, menganggarkan nilai pasarannya dan menyusun rumah yang dijual di bawah harga pasaran. Aplikasi iPhone.",
+    "og": "Bayar terlalu mahal untuk sebuah rumah? Lihat anggaran nilai pasarannya sebelum membuat tawaran."
+  },
+  "ui": {
+    "nav_label": "Laman",
+    "download": "Muat turun",
+    "platforms": "Untuk iPhone",
+    "language": "Bahasa"
+  },
+  "nav": [
+    "Peluang",
+    "Analisis",
+    "Cari Peluang",
+    "Kad",
+    "Lagi",
+    "Soalan Lazim"
+  ],
+  "hero": {
+    "icon_alt": "Ikon aplikasi Fırsat Bul",
+    "lead": "Jadi yang pertama nampak rumah di bawah harga pasaran.",
+    "cta2": "Cara ia berfungsi",
+    "alts": [
+      "Skrin Teroka: peluang pilihan, skor peluang dan peratusan di bawah harga pasaran",
+      "Skrin Pasaran: rumah di bawah harga pasaran dan peluang pilihan",
+      "Analisis iklan: harga iklan, nilai median perbandingan dan anggaran perbezaan harga"
+    ]
+  },
+  "s1": {
+    "h": "Harga berpatutan? Semak perbandingannya.",
+    "p": "Fırsat Bul membandingkan sesuatu iklan dengan iklan serupa di daerah yang sama, menganggarkan nilai pasarannya dan menyusun iklan di bawah harga pasaran untuk anda.",
+    "steps": [
+      [
+        "Pilih kriteria anda.",
+        "Daerah, bilik, bajet, usia bangunan, geran dan kelayakan pinjaman."
+      ],
+      [
+        "Bandingkan.",
+        "Anggaran nilai pasaran daripada harga median setiap m² iklan serupa."
+      ],
+      [
+        "Rebut peluang.",
+        "Perbezaan di bawah harga pasaran dan skor peluang daripada 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Skrin Pasaran: rumah di bawah harga pasaran"
+    ]
+  },
+  "s2": {
+    "h": "Skor peluang untuk setiap iklan.",
+    "p": "Harga iklan, nilai median perbandingan dan anggaran perbezaan harga dalam satu skrin. Lihat faktor skor, iklan serupa dan julat tawaran; baca juga nilainya dalam gram emas dan dolar.",
+    "link": "Cuba dalam aplikasi",
+    "alt": "Analisis peluang: harga iklan, nilai median perbandingan dan anggaran perbezaan harga"
+  },
+  "duo1": {
+    "h": "Banyak laman, satu senarai.",
+    "p": "Iklan dikumpul daripada beberapa laman iklan. Jika rumah yang sama disiarkan di beberapa laman, ia dipaparkan sebagai satu iklan; setiap peluang disertakan tahap keyakinan dan alasannya.",
+    "alt": "Hasil Cari Peluang: peluang yang memenuhi kriteria dan skor peluang"
+  },
+  "duo2": {
+    "h": "Leret, suka, simpan.",
+    "p": "Teroka peluang satu demi satu dengan Kad Peluang. Tolak yang anda tidak suka, simpan yang anda suka; kad yang ditolak tidak akan muncul lagi.",
+    "alt": "Kad Peluang: kad peluang mengikut skor, dengan butang tolak dan suka"
+  },
+  "more": {
+    "h": "Semua sedia sebelum anda membuat tawaran.",
+    "p": "Daripada kalkulator hingga nota rundingan, alat pelabur dalam satu aplikasi.",
+    "cards": [
+      {
+        "h": "Pinjaman, kos, hasil sewa",
+        "p": "Ansuran pinjaman, yuran pindah milik dan cukai, bajet pengubahsuaian; hasil sewa jangka panjang dan tempoh pulangan modal mengikut kawasan.",
+        "alt": "Alat pelabur: kalkulator pinjaman, kos pembelian, hasil sewa"
+      },
+      {
+        "h": "Pembantu Rundingan",
+        "p": "Tawaran awal, harga sasaran dan had atas berdasarkan iklan serupa; berserta mesej sedia guna.",
+        "alt": "Analisis iklan: kos pembelian, senarai semak dan bajet pengubahsuaian"
+      },
+      {
+        "h": "Amaran peluang",
+        "p": "Memaklumkan anda apabila iklan baharu yang memenuhi kriteria daerah, bilik, bajet dan skor ditemui dalam iklan yang diimbas.",
+        "alt": "Skrin Teroka: cari peluang mengikut kriteria, paling menguntungkan dan kad peluang"
+      },
+      {
+        "h": "Laporan risiko",
+        "p": "Amaran untuk geran bersama, sijil layak menduduki, kelayakan pinjaman dan harga luar biasa.",
+        "alt": "Skrin Cari Peluang: pilihan maklumkan untuk peluang baharu"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Soalan lazim",
+    "items": [
+      {
+        "q": "Bagaimanakah anggaran nilai pasaran dikira?",
+        "a": "Daripada harga median setiap m² iklan serupa di daerah yang sama. Bilangan iklan serupa yang dibandingkan, sama ada iklan turut disiarkan di laman lain dan sejauh mana ia terkini dinyatakan di sebelah setiap peluang."
+      },
+      {
+        "q": "Apa yang ada tanpa Pro?",
+        "a": "Skor peluang, perbezaan pasaran dan daerah setiap iklan; 3 analisis terperinci sehari. Amaran peluang, alat rundingan dan risiko serta analisis tanpa had tersedia dalam langganan Fırsat Bul Pro."
+      },
+      {
+        "q": "Adakah versi web?",
+        "a": "Tidak. Fırsat Bul ialah aplikasi mudah alih dan dimuat turun dari App Store."
+      },
+      {
+        "q": "Adakah data peribadi disimpan?",
+        "a": "Nama, nombor telefon dan foto pemilik iklan tidak disimpan dan tidak dipaparkan; nombor telefon dan alamat e-mel dalam keterangan iklan disembunyikan."
+      },
+      {
+        "q": "Adakah ini nasihat pelaburan?",
+        "a": "Tidak. Data yang dipaparkan ialah anggaran statistik berdasarkan data iklan, bukan nasihat pelaburan."
+      }
+    ]
+  },
+  "download": {
+    "h": "Semak dahulu sebelum menawar\niklan seterusnya.",
+    "lead": "Di App Store untuk iPhone."
+  },
+  "badges": {
+    "ios_small": "Muat turun di",
+    "android_small": "DAPATKANNYA DI",
+    "ios_aria": "Muat turun di App Store",
+    "android_aria": "Dapatkannya di Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · di App Store sebagai “Fırsat Bul: Radar Hartanah”",
+    "note": "Data yang dipaparkan bukan nasihat pelaburan; ia ialah anggaran statistik berdasarkan data iklan. Tangkapan skrin menggunakan contoh iklan rekaan.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Peluang",
+          "Analisis"
+        ]
+      ],
+      [
+        "Ciri",
+        [
+          "Cari Peluang",
+          "Kad Peluang",
+          "Alat pelabur"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Sokongan"
+        ]
+      ],
+      [
+        "Undang-undang",
+        [
+          "Dasar privasi",
+          "Terma penggunaan"
+        ]
+      ]
+    ],
+    "rights": "Hak cipta terpelihara."
+  }
+}

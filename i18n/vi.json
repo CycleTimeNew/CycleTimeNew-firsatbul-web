@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Giá trị thị trường cho nhà ở và đầu tư bất động sản",
+    "description": "Fırsat Bul so sánh một tin đăng với các tin tương tự trong cùng quận, ước tính giá trị thị trường và xếp hạng những căn nhà rao dưới giá thị trường. Ứng dụng iPhone.",
+    "og": "Bạn có đang trả quá nhiều cho một căn nhà? Xem giá trị thị trường ước tính trước khi trả giá."
+  },
+  "ui": {
+    "nav_label": "Trang web",
+    "download": "Tải về",
+    "platforms": "Dành cho iPhone",
+    "language": "Ngôn ngữ"
+  },
+  "nav": [
+    "Cơ hội",
+    "Phân tích",
+    "Tìm cơ hội",
+    "Thẻ",
+    "Thêm nữa",
+    "Hỏi đáp"
+  ],
+  "hero": {
+    "icon_alt": "Biểu tượng ứng dụng Fırsat Bul",
+    "lead": "Thấy trước tiên những căn nhà dưới giá thị trường.",
+    "cta2": "Cách hoạt động",
+    "alts": [
+      "Màn hình Khám phá: cơ hội nổi bật, điểm cơ hội và tỷ lệ dưới giá thị trường",
+      "Màn hình Thị trường: nhà dưới giá thị trường và cơ hội nổi bật",
+      "Phân tích tin đăng: giá rao, giá trị trung vị của tin tương tự và chênh lệch giá ước tính"
+    ]
+  },
+  "s1": {
+    "h": "Giá có hợp lý không? So với tin tương tự.",
+    "p": "Fırsat Bul so sánh một tin đăng với các tin tương tự trong cùng quận, ước tính giá trị thị trường và xếp hạng các tin dưới giá thị trường cho bạn.",
+    "steps": [
+      [
+        "Chọn tiêu chí.",
+        "Quận, số phòng, ngân sách, tuổi tòa nhà, giấy tờ nhà và khả năng vay mua."
+      ],
+      [
+        "So sánh.",
+        "Giá trị thị trường ước tính từ giá trung vị mỗi m² của các tin tương tự."
+      ],
+      [
+        "Chớp cơ hội.",
+        "Mức chênh dưới giá thị trường và điểm cơ hội trên thang 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Màn hình Thị trường: nhà dưới giá thị trường"
+    ]
+  },
+  "s2": {
+    "h": "Mỗi tin đăng một điểm cơ hội.",
+    "p": "Giá rao, giá trị trung vị của tin tương tự và chênh lệch giá ước tính trên một màn hình. Xem các yếu tố tạo nên điểm số, tin tương tự và khoảng giá nên trả; xem cả giá trị quy ra gram vàng và đô la.",
+    "link": "Thử trong ứng dụng",
+    "alt": "Phân tích cơ hội: giá rao, giá trị trung vị của tin tương tự và chênh lệch giá ước tính"
+  },
+  "duo1": {
+    "h": "Nhiều trang, một danh sách.",
+    "p": "Tin đăng được tổng hợp từ nhiều trang rao vặt. Nếu cùng một căn nhà được đăng trên nhiều trang, nó chỉ hiện là một tin; mỗi cơ hội đều kèm mức độ tin cậy và lý do.",
+    "alt": "Kết quả Tìm cơ hội: các cơ hội khớp tiêu chí và điểm cơ hội"
+  },
+  "duo2": {
+    "h": "Vuốt, thích, lưu.",
+    "p": "Lướt từng cơ hội với Thẻ cơ hội. Bỏ qua căn bạn không thích, lưu căn bạn thích; thẻ đã bỏ qua sẽ không xuất hiện lại.",
+    "alt": "Thẻ cơ hội: thẻ xếp theo điểm, nút bỏ qua và thích"
+  },
+  "more": {
+    "h": "Mọi thứ sẵn sàng trước khi trả giá.",
+    "p": "Từ công cụ tính toán đến ghi chú thương lượng, công cụ cho nhà đầu tư trong cùng một ứng dụng.",
+    "cards": [
+      {
+        "h": "Vay, chi phí, lợi suất cho thuê",
+        "p": "Khoản trả góp, phí trước bạ và thuế, ngân sách sửa chữa; lợi suất cho thuê dài hạn và thời gian hoàn vốn theo khu vực.",
+        "alt": "Công cụ nhà đầu tư: tính khoản vay, chi phí mua, lợi suất cho thuê"
+      },
+      {
+        "h": "Trợ lý thương lượng",
+        "p": "Giá đề nghị ban đầu, giá mục tiêu và mức trần dựa trên tin tương tự; kèm tin nhắn soạn sẵn.",
+        "alt": "Phân tích tin đăng: chi phí mua, danh sách kiểm tra và ngân sách sửa chữa"
+      },
+      {
+        "h": "Cảnh báo cơ hội",
+        "p": "Báo cho bạn khi tìm thấy tin mới khớp tiêu chí quận, số phòng, ngân sách và điểm số trong các tin đã quét.",
+        "alt": "Màn hình Khám phá: tìm cơ hội theo tiêu chí, lời nhất và thẻ cơ hội"
+      },
+      {
+        "h": "Báo cáo rủi ro",
+        "p": "Cảnh báo về sổ chung, giấy phép sử dụng, khả năng vay mua và giá bất thường.",
+        "alt": "Màn hình Tìm cơ hội: tùy chọn báo khi có cơ hội mới"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "q": "Giá trị thị trường ước tính được tính thế nào?",
+        "a": "Từ giá trung vị mỗi m² của các tin tương tự trong cùng quận. Bên cạnh mỗi cơ hội đều ghi rõ đã so sánh với bao nhiêu tin tương tự, tin có đăng trên trang khác không và mức độ cập nhật."
+      },
+      {
+        "q": "Không có Pro thì được gì?",
+        "a": "Điểm cơ hội, chênh lệch so với thị trường và quận của mọi tin đăng; 3 lượt phân tích chi tiết mỗi ngày. Cảnh báo cơ hội, công cụ thương lượng và rủi ro cùng phân tích không giới hạn có trong gói Fırsat Bul Pro."
+      },
+      {
+        "q": "Có phiên bản web không?",
+        "a": "Không. Fırsat Bul là ứng dụng di động, tải về từ App Store."
+      },
+      {
+        "q": "Dữ liệu cá nhân có được lưu không?",
+        "a": "Tên, số điện thoại và ảnh của người đăng tin không được lưu hay hiển thị; số điện thoại và email trong mô tả tin đăng đều được ẩn."
+      },
+      {
+        "q": "Đây có phải lời khuyên đầu tư không?",
+        "a": "Không. Dữ liệu là ước tính thống kê dựa trên dữ liệu tin đăng, không phải lời khuyên đầu tư."
+      }
+    ]
+  },
+  "download": {
+    "h": "Xem trước khi trả giá\ncho tin đăng tiếp theo.",
+    "lead": "Trên App Store, dành cho iPhone."
+  },
+  "badges": {
+    "ios_small": "Tải về trên",
+    "android_small": "TẢI NỘI DUNG TRÊN",
+    "ios_aria": "Tải về trên App Store",
+    "android_aria": "Tải nội dung trên Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · trên App Store với tên “Fırsat Bul: Radar bất động sản”",
+    "note": "Dữ liệu không phải lời khuyên đầu tư; đây là ước tính thống kê dựa trên dữ liệu tin đăng. Ảnh chụp màn hình dùng tin đăng mẫu hư cấu.",
+    "cols": [
+      [
+        "Ứng dụng",
+        [
+          "App Store",
+          "Cơ hội",
+          "Phân tích"
+        ]
+      ],
+      [
+        "Tính năng",
+        [
+          "Tìm cơ hội",
+          "Thẻ cơ hội",
+          "Công cụ nhà đầu tư"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Hỗ trợ"
+        ]
+      ],
+      [
+        "Pháp lý",
+        [
+          "Chính sách quyền riêng tư",
+          "Điều khoản sử dụng"
+        ]
+      ]
+    ],
+    "rights": "Bảo lưu mọi quyền."
+  }
+}

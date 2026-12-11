@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Markedsværdi for boliger og ejendomsinvestering",
+    "description": "Fırsat Bul sammenligner en annonce med lignende annoncer i samme distrikt, anslår markedsværdien og rangerer boliger under markedsprisen. En iPhone-app.",
+    "og": "Betaler du for meget for en bolig? Se den anslåede markedsværdi, før du giver et bud."
+  },
+  "ui": {
+    "nav_label": "Websted",
+    "download": "Hent",
+    "platforms": "til iPhone",
+    "language": "Sprog"
+  },
+  "nav": [
+    "Fund",
+    "Analyse",
+    "Søg fund",
+    "Kort",
+    "Mere",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "Appikon for Fırsat Bul",
+    "lead": "Se boligerne under markedsprisen først.",
+    "cta2": "Sådan virker det",
+    "alts": [
+      "Opdag-skærmen: udvalgte fund, fundscore og andel under markedsprisen",
+      "Markeder-skærmen: boliger under markedsprisen og udvalgt fund",
+      "Annonceanalyse: udbudspris, medianværdi for sammenlignelige boliger og anslået prisforskel"
+    ]
+  },
+  "s1": {
+    "h": "Er prisen fair? Sammenlign med lignende boliger.",
+    "p": "Fırsat Bul sammenligner en annonce med lignende annoncer i samme distrikt, anslår markedsværdien og rangerer annoncer under markedsprisen for dig.",
+    "steps": [
+      [
+        "Vælg dine kriterier.",
+        "Distrikt, værelser, budget, bygningens alder, skøde og mulighed for boliglån."
+      ],
+      [
+        "Sammenlign.",
+        "Anslået markedsværdi ud fra medianprisen pr. m² for lignende annoncer."
+      ],
+      [
+        "Grib fundet.",
+        "Forskel til markedsprisen og fundscore ud af 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Markeder-skærmen: boliger under markedsprisen"
+    ]
+  },
+  "s2": {
+    "h": "En fundscore til hver annonce.",
+    "p": "Udbudspris, medianværdi for sammenlignelige boliger og anslået prisforskel på én skærm. Se, hvad der påvirker scoren, lignende annoncer og et budinterval; læs også værdien i gram guld og dollar.",
+    "link": "Prøv det i appen",
+    "alt": "Fundanalyse: udbudspris, medianværdi for sammenlignelige boliger og anslået prisforskel"
+  },
+  "duo1": {
+    "h": "Flere sider, én liste.",
+    "p": "Annoncer samlet fra flere boligsider. Er den samme bolig slået op på flere sider, vises den som én annonce; hvert fund har sit tillidsniveau og sin begrundelse ved siden af.",
+    "alt": "Resultater i Søg fund: fund, der matcher dine kriterier, og deres fundscore"
+  },
+  "duo2": {
+    "h": "Swipe, lik, gem.",
+    "p": "Gå fundene igennem ét ad gangen med Fundkort. Sorter fra, hvad du ikke kan lide, og gem, hvad du kan lide; et frasorteret kort kommer aldrig igen.",
+    "alt": "Fundkort: fundkort sorteret efter score, med knapper til at sortere fra og like"
+  },
+  "more": {
+    "h": "Alt klar, før du giver et bud.",
+    "p": "Fra beregnere til forhandlingsnoter: værktøjer til investorer i én app.",
+    "cards": [
+      {
+        "h": "Lån, omkostninger, lejeafkast",
+        "p": "Låneydelse, tinglysningsafgift og skatter, renoveringsbudget; langsigtet lejeafkast og tilbagebetalingstid pr. område.",
+        "alt": "Investorværktøjer: låneberegner, købsomkostninger, lejeafkast"
+      },
+      {
+        "h": "Forhandlingsassistent",
+        "p": "Første bud, målpris og loft baseret på lignende annoncer, med en færdig besked.",
+        "alt": "Annonceanalyse: købsomkostninger, tjekliste til gennemgang og renoveringsbudget"
+      },
+      {
+        "h": "Fundalarm",
+        "p": "Giver besked, når en ny annonce blandt de scannede matcher dine kriterier for distrikt, værelser, budget og score.",
+        "alt": "Opdag-skærmen: søg fund efter kriterier, mest rentable og fundkort"
+      },
+      {
+        "h": "Risikorapport",
+        "p": "Advarsler om delt ejerskab, ibrugtagningstilladelse, mulighed for boliglån og usædvanlige priser.",
+        "alt": "Søg fund-skærmen: mulighed for besked om nye fund"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Ofte stillede spørgsmål",
+    "items": [
+      {
+        "q": "Hvordan beregnes den anslåede markedsværdi?",
+        "a": "Ud fra medianprisen pr. m² for lignende annoncer i samme distrikt. Ved hvert fund står, hvor mange lignende annoncer der er sammenlignet med, om annoncen også er slået op på andre sider, og hvor ny den er."
+      },
+      {
+        "q": "Hvad får jeg uden Pro?",
+        "a": "Fundscore, markedsforskel og distrikt for hver annonce samt 3 detaljerede analyser om dagen. Fundalarm, forhandlings- og risikoværktøjer og ubegrænsede analyser følger med et Fırsat Bul Pro-abonnement."
+      },
+      {
+        "q": "Findes der en webversion?",
+        "a": "Nej. Fırsat Bul er en mobilapp, der hentes i App Store."
+      },
+      {
+        "q": "Gemmes personoplysninger?",
+        "a": "Annoncørers navne, telefonnumre og billeder gemmes og vises ikke; telefonnumre og e-mailadresser i annoncetekster skjules."
+      },
+      {
+        "q": "Er det investeringsrådgivning?",
+        "a": "Nej. Oplysningerne er statistiske skøn baseret på annoncedata, ikke investeringsrådgivning."
+      }
+    ]
+  },
+  "download": {
+    "h": "Tjek, før du giver bud\npå den næste bolig.",
+    "lead": "I App Store til iPhone."
+  },
+  "badges": {
+    "ios_small": "Hent i",
+    "android_small": "NU PÅ",
+    "ios_aria": "Hent i App Store",
+    "android_aria": "Nu på Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · i App Store som »Fırsat Bul: Boligradar«",
+    "note": "Oplysningerne er ikke investeringsrådgivning, men statistiske skøn baseret på annoncedata. Skærmbillederne viser fiktive eksempelannoncer.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Fund",
+          "Analyse"
+        ]
+      ],
+      [
+        "Funktioner",
+        [
+          "Søg fund",
+          "Fundkort",
+          "Investorværktøjer"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Support"
+        ]
+      ],
+      [
+        "Juridisk",
+        [
+          "Privatlivspolitik",
+          "Brugsvilkår"
+        ]
+      ]
+    ],
+    "rights": "Alle rettigheder forbeholdes."
+  }
+}

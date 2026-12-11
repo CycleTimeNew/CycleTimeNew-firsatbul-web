@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Wartość rynkowa mieszkań i inwestycji w nieruchomości",
+    "description": "Fırsat Bul porównuje ogłoszenie z podobnymi ogłoszeniami w tej samej dzielnicy, szacuje wartość rynkową i układa mieszkania poniżej ceny rynkowej. Aplikacja na iPhone’a.",
+    "og": "Przepłacasz za mieszkanie? Sprawdź szacowaną wartość rynkową, zanim złożysz ofertę."
+  },
+  "ui": {
+    "nav_label": "Witryna",
+    "download": "Pobierz",
+    "platforms": "na iPhone’a",
+    "language": "Język"
+  },
+  "nav": [
+    "Okazje",
+    "Analiza",
+    "Szukaj okazji",
+    "Karty",
+    "Więcej",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "Ikona aplikacji Fırsat Bul",
+    "lead": "Zobacz mieszkania poniżej ceny rynkowej jako pierwszy.",
+    "cta2": "Jak to działa",
+    "alts": [
+      "Ekran Odkrywaj: wyróżnione okazje, wynik okazji i procent poniżej rynku",
+      "Ekran Rynki: mieszkania poniżej ceny rynkowej i wyróżniona okazja",
+      "Analiza ogłoszenia: cena ofertowa, mediana wartości porównywalnych i szacowana różnica w cenie"
+    ]
+  },
+  "s1": {
+    "h": "Czy cena jest uczciwa? Porównaj z podobnymi.",
+    "p": "Fırsat Bul porównuje ogłoszenie z podobnymi ogłoszeniami w tej samej dzielnicy, szacuje wartość rynkową i układa dla ciebie ogłoszenia poniżej ceny rynkowej.",
+    "steps": [
+      [
+        "Wybierz kryteria.",
+        "Dzielnica, pokoje, budżet, wiek budynku, akt własności i zdolność kredytowa nieruchomości."
+      ],
+      [
+        "Porównaj.",
+        "Szacowana wartość rynkowa na podstawie mediany ceny za m² podobnych ogłoszeń."
+      ],
+      [
+        "Złap okazję.",
+        "Różnica poniżej rynku i wynik okazji w skali do 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Ekran Rynki: mieszkania poniżej ceny rynkowej"
+    ]
+  },
+  "s2": {
+    "h": "Wynik okazji dla każdego ogłoszenia.",
+    "p": "Cena ofertowa, mediana wartości porównywalnych i szacowana różnica w cenie na jednym ekranie. Zobacz, co wpływa na wynik, podobne ogłoszenia i przedział oferty; sprawdź wartość także w gramach złota i dolarach.",
+    "link": "Wypróbuj w aplikacji",
+    "alt": "Analiza okazji: cena ofertowa, mediana wartości porównywalnych i szacowana różnica w cenie"
+  },
+  "duo1": {
+    "h": "Wiele serwisów, jedna lista.",
+    "p": "Ogłoszenia zebrane z wielu serwisów nieruchomości. Jeśli to samo mieszkanie jest w kilku serwisach, widzisz je jako jedno ogłoszenie; przy każdej okazji jest poziom pewności i uzasadnienie.",
+    "alt": "Wyniki Szukaj okazji: okazje zgodne z kryteriami i ich wynik"
+  },
+  "duo2": {
+    "h": "Przesuń, polub, zapisz.",
+    "p": "Przeglądaj okazje jedna po drugiej z Kartami okazji. Odrzuć to, co ci się nie podoba, zapisz to, co ci się podoba; odrzucona karta już nie wróci.",
+    "alt": "Karty okazji: karta okazji według wyniku, z przyciskami odrzuć i polub"
+  },
+  "more": {
+    "h": "Wszystko gotowe, zanim złożysz ofertę.",
+    "p": "Od kalkulatorów po notatki do negocjacji: narzędzia inwestora w jednej aplikacji.",
+    "cards": [
+      {
+        "h": "Kredyt, koszty, rentowność najmu",
+        "p": "Rata kredytu, opłaty notarialne i podatki, budżet remontu; długoterminowa rentowność najmu i okres zwrotu według regionu.",
+        "alt": "Narzędzia inwestora: kalkulator kredytu, koszty zakupu, rentowność najmu"
+      },
+      {
+        "h": "Asystent negocjacji",
+        "p": "Pierwsza oferta, cena docelowa i górny limit na podstawie podobnych ogłoszeń, z gotową wiadomością.",
+        "alt": "Analiza ogłoszenia: koszty zakupu, lista kontrolna i budżet remontu"
+      },
+      {
+        "h": "Alert okazji",
+        "p": "Powiadamia, gdy wśród przeskanowanych ogłoszeń pojawi się nowe pasujące do twoich kryteriów dzielnicy, pokoi, budżetu i wyniku.",
+        "alt": "Ekran Odkrywaj: szukanie okazji według kryteriów, najbardziej opłacalne i karty okazji"
+      },
+      {
+        "h": "Raport ryzyka",
+        "p": "Ostrzeżenia o współwłasności, pozwoleniu na użytkowanie, zdolności kredytowej nieruchomości i nietypowej cenie.",
+        "alt": "Ekran Szukaj okazji: opcja powiadomień o nowych okazjach"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Najczęściej zadawane pytania",
+    "items": [
+      {
+        "q": "Jak obliczana jest szacowana wartość rynkowa?",
+        "a": "Na podstawie mediany ceny za m² podobnych ogłoszeń w tej samej dzielnicy. Przy każdej okazji widać, z iloma podobnymi ogłoszeniami ją porównano, czy jest też w innych serwisach i jak jest aktualna."
+      },
+      {
+        "q": "Co mam bez Pro?",
+        "a": "Wynik okazji, różnicę względem rynku i dzielnicę każdego ogłoszenia oraz 3 szczegółowe analizy dziennie. Alert okazji, narzędzia do negocjacji i oceny ryzyka oraz nielimitowane analizy są w subskrypcji Fırsat Bul Pro."
+      },
+      {
+        "q": "Czy jest wersja webowa?",
+        "a": "Nie. Fırsat Bul to aplikacja mobilna, którą pobierzesz z App Store."
+      },
+      {
+        "q": "Czy dane osobowe są przechowywane?",
+        "a": "Imiona, numery telefonów i zdjęcia ogłoszeniodawców nie są przechowywane ani wyświetlane; numery telefonów i adresy e-mail w opisach ogłoszeń są ukrywane."
+      },
+      {
+        "q": "Czy to porada inwestycyjna?",
+        "a": "Nie. Prezentowane dane to szacunki statystyczne oparte na danych z ogłoszeń, a nie porada inwestycyjna."
+      }
+    ]
+  },
+  "download": {
+    "h": "Sprawdź, zanim złożysz ofertę\nna kolejne mieszkanie.",
+    "lead": "W App Store na iPhone’a."
+  },
+  "badges": {
+    "ios_small": "Pobierz z",
+    "android_small": "POBIERZ Z",
+    "ios_aria": "Pobierz z App Store",
+    "android_aria": "Pobierz z Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · w App Store jako „Fırsat Bul: Radar mieszkań”",
+    "note": "Prezentowane dane nie są poradą inwestycyjną, lecz szacunkami statystycznymi opartymi na danych z ogłoszeń. Zrzuty ekranu przedstawiają fikcyjne przykładowe ogłoszenia.",
+    "cols": [
+      [
+        "Aplikacja",
+        [
+          "App Store",
+          "Okazje",
+          "Analiza"
+        ]
+      ],
+      [
+        "Funkcje",
+        [
+          "Szukaj okazji",
+          "Karty okazji",
+          "Narzędzia inwestora"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Pomoc"
+        ]
+      ],
+      [
+        "Informacje prawne",
+        [
+          "Polityka prywatności",
+          "Warunki korzystania"
+        ]
+      ]
+    ],
+    "rights": "Wszelkie prawa zastrzeżone."
+  }
+}

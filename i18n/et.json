@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — kodude ja kinnisvarainvesteeringute turuväärtus",
+    "description": "Fırsat Bul võrdleb kuulutust sama linnaosa sarnaste kuulutustega, hindab turuväärtust ja järjestab turuhinnast odavamad kodud. iPhone'i rakendus.",
+    "og": "Kas maksad kuulutuse eest liiga palju? Vaata hinnangulist turuväärtust enne pakkumise tegemist."
+  },
+  "ui": {
+    "nav_label": "Sait",
+    "download": "Laadi alla",
+    "platforms": "iPhone'ile",
+    "language": "Keel"
+  },
+  "nav": [
+    "Võimalused",
+    "Analüüs",
+    "Võimaluste otsing",
+    "Kaardid",
+    "Veel",
+    "KKK"
+  ],
+  "hero": {
+    "icon_alt": "Fırsat Bul rakenduse ikoon",
+    "lead": "Märka turuhinnast odavamat kodu esimesena.",
+    "cta2": "Kuidas see töötab",
+    "alts": [
+      "Avasta-vaade: esiletõstetud võimalused, soodsuse skoor ja protsent alla turuhinna",
+      "Turud-vaade: turuhinnast odavamad kodud ja esiletõstetud võimalus",
+      "Kuulutuse analüüs: kuulutuse hind, võrreldavate kuulutuste mediaan ja hinnanguline hinnavahe"
+    ]
+  },
+  "s1": {
+    "h": "Kas hind on õiglane? Vaata võrreldavate põhjal.",
+    "p": "Fırsat Bul võrdleb kuulutust sama linnaosa sarnaste kuulutustega, hindab turuväärtust ja järjestab sinu jaoks turuhinnast odavamad kuulutused.",
+    "steps": [
+      [
+        "Vali kriteeriumid.",
+        "Linnaosa, tubade arv, eelarve, hoone vanus, omandidokument ja laenukõlblikkus."
+      ],
+      [
+        "Võrdle.",
+        "Hinnanguline turuväärtus sarnaste kuulutuste m² mediaanhinna põhjal."
+      ],
+      [
+        "Haara võimalus.",
+        "Vahe turuhinnaga ja soodsuse skoor 100-st."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Turud-vaade: turuhinnast odavamad kodud"
+    ]
+  },
+  "s2": {
+    "h": "Igale kuulutusele soodsuse skoor.",
+    "p": "Kuulutuse hind, võrreldavate kuulutuste mediaan ja hinnanguline hinnavahe ühes vaates. Vaata skoori tegureid, sarnaseid kuulutusi ja pakkumise vahemikku; näe väärtust ka grammides kullas ja dollarites.",
+    "link": "Proovi rakenduses",
+    "alt": "Võimaluse analüüs: kuulutuse hind, võrreldavate kuulutuste mediaan ja hinnanguline hinnavahe"
+  },
+  "duo1": {
+    "h": "Mitu portaali, üks nimekiri.",
+    "p": "Kuulutused mitmest kuulutusportaalist. Kui sama kodu on avaldatud mitmes portaalis, näed seda ühe kuulutusena; iga võimaluse juures on usaldusväärsuse tase ja põhjendus.",
+    "alt": "Võimaluste otsingu tulemused: kriteeriumidele vastavad võimalused ja soodsuse skoor"
+  },
+  "duo2": {
+    "h": "Libista, märgi, salvesta.",
+    "p": "Sirvi võimalusi ükshaaval võimaluste kaartidega. Jäta välja, mis ei meeldi, ja salvesta, mis meeldib; väljajäetud kaart enam tagasi ei tule.",
+    "alt": "Võimaluste kaardid: skoori järgi võimaluse kaart, välja jätmise ja meeldib-nupud"
+  },
+  "more": {
+    "h": "Kõik valmis enne pakkumise tegemist.",
+    "p": "Kalkulaatoritest läbirääkimismärkmeteni: investori tööriistad ühes rakenduses.",
+    "cards": [
+      {
+        "h": "Laen, kulud, üüritootlus",
+        "p": "Laenumakse, omandi registreerimise lõiv ja maksud, remondieelarve; pikaajaline üüritootlus ja tasuvusaeg piirkonniti.",
+        "alt": "Investori tööriistad: laenukalkulaator, ostukulud, üüritootlus"
+      },
+      {
+        "h": "Läbirääkimisabi",
+        "p": "Esimene pakkumine, sihthind ja ülempiir sarnaste kuulutuste põhjal; koos valmis sõnumiga.",
+        "alt": "Kuulutuse analüüs: ostukulud, kontrollnimekiri ja remondieelarve"
+      },
+      {
+        "h": "Võimaluste märguanne",
+        "p": "Annab teada, kui skannitud kuulutuste seast leitakse uus, mis vastab linnaosa, tubade, eelarve ja skoori kriteeriumidele.",
+        "alt": "Avasta-vaade: võimaluste otsing kriteeriumide järgi, kasumlikumad ja võimaluste kaardid"
+      },
+      {
+        "h": "Riskiaruanne",
+        "p": "Hoiatused kaasomandi, kasutusloa, laenukõlblikkuse ja ebatavalise hinna kohta.",
+        "alt": "Võimaluste otsingu vaade: teavitus uutest võimalustest"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Korduma kippuvad küsimused",
+    "items": [
+      {
+        "q": "Kuidas hinnangulist turuväärtust arvutatakse?",
+        "a": "Sama linnaosa sarnaste kuulutuste m² mediaanhinna põhjal. Iga võimaluse juures on kirjas, mitme sarnase kuulutusega võrreldi, kas kuulutus on avaldatud ka teistes portaalides ja kui värske see on."
+      },
+      {
+        "q": "Mis on saadaval ilma Pro'ta?",
+        "a": "Iga kuulutuse soodsuse skoor, vahe turuhinnaga ja linnaosa; 3 üksikasjalikku analüüsi päevas. Võimaluste märguanne, läbirääkimis- ja riskitööriistad ning piiramatud analüüsid kuuluvad Fırsat Bul Pro tellimusse."
+      },
+      {
+        "q": "Kas veebiversioon on olemas?",
+        "a": "Ei. Fırsat Bul on mobiilirakendus ja see laaditakse alla App Store'ist."
+      },
+      {
+        "q": "Kas isikuandmeid säilitatakse?",
+        "a": "Kuulutajate nimesid, telefone ja fotosid ei säilitata ega näidata; kuulutuste kirjeldustes olevad telefoninumbrid ja e-posti aadressid peidetakse."
+      },
+      {
+        "q": "Kas see on investeerimisnõuanne?",
+        "a": "Ei. Esitatud andmed on kuulutuste andmetel põhinevad statistilised hinnangud, mitte investeerimisnõuanne."
+      }
+    ]
+  },
+  "download": {
+    "h": "Vaata enne, kui teed\njärgmisele kuulutusele pakkumise.",
+    "lead": "App Store'is iPhone'ile."
+  },
+  "badges": {
+    "ios_small": "Laadi alla",
+    "android_small": "HANKI SEE",
+    "ios_aria": "Laadi alla App Store'ist",
+    "android_aria": "Hanki see Google Playst"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · App Store'is nimega „Fırsat Bul: Turkey Real Estate“",
+    "note": "Esitatud andmed ei ole investeerimisnõuanne; need on kuulutuste andmetel põhinevad statistilised hinnangud. Ekraanipildid on tehtud väljamõeldud näidiskuulutustega.",
+    "cols": [
+      [
+        "Rakendus",
+        [
+          "App Store",
+          "Võimalused",
+          "Analüüs"
+        ]
+      ],
+      [
+        "Funktsioonid",
+        [
+          "Võimaluste otsing",
+          "Võimaluste kaardid",
+          "Investori tööriistad"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Tugi"
+        ]
+      ],
+      [
+        "Õiguslik teave",
+        [
+          "Privaatsuspoliitika",
+          "Kasutustingimused"
+        ]
+      ]
+    ],
+    "rights": "Kõik õigused kaitstud."
+  }
+}

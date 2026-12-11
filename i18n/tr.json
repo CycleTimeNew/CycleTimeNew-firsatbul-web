@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Ev ve Emlak Yatırımı için Piyasa Değeri",
+    "description": "Fırsat Bul, bir ilanı aynı ilçedeki benzer ilanlarla karşılaştırır, tahmini piyasa değerini hesaplar ve piyasanın altındaki evleri sıralar. iPhone uygulaması.",
+    "og": "Bir ilana fazla mı ödüyorsun? Teklif vermeden önce tahmini piyasa değerini gör."
+  },
+  "ui": {"nav_label": "Site", "download": "İndir", "platforms": "iPhone için", "language": "Dil"},
+  "nav": ["Fırsatlar", "Analiz", "Fırsat Ara", "Kartlar", "Daha fazlası", "SSS"],
+  "hero": {
+    "icon_alt": "Fırsat Bul uygulama simgesi",
+    "lead": "Piyasanın altındaki evi ilk sen gör.",
+    "cta2": "Nasıl çalışır",
+    "alts": [
+      "Keşfet ekranı: öne çıkan fırsatlar, fırsat skoru ve piyasa altı oranı",
+      "Piyasalar ekranı: piyasanın altındaki evler ve öne çıkan fırsat",
+      "İlan analizi: ilan fiyatı, emsal medyan değeri ve tahmini fiyat farkı"
+    ]
+  },
+  "s1": {
+    "h": "Fiyat adil mi? Emsallerle gör.",
+    "p": "Fırsat Bul, bir ilanı aynı ilçedeki benzer ilanlarla karşılaştırır, tahmini piyasa değerini hesaplar ve piyasanın altındaki ilanları senin için sıralar.",
+    "steps": [
+      ["Kriterini seç.", "İlçe, oda, bütçe, bina yaşı, tapu ve krediye uygunluk."],
+      ["Karşılaştır.", "Benzer ilanların ortanca m² fiyatından tahmini piyasa değeri."],
+      ["Fırsatı yakala.", "Piyasa altı farkı ve 100 üzerinden fırsat skoru."]
+    ],
+    "grade_label": "-",
+    "alts": ["Piyasalar ekranı: piyasanın altındaki evler"]
+  },
+  "s2": {
+    "h": "Her ilana bir fırsat skoru.",
+    "p": "İlan fiyatı, emsal medyan değeri ve tahmini fiyat farkı tek ekranda. Puanın etkenlerini, benzer ilanları ve teklif aralığını gör; değeri gram altın ve dolar karşılığıyla da oku.",
+    "link": "Uygulamada dene",
+    "alt": "Fırsat analizi: ilan fiyatı, emsal medyan değeri ve tahmini fiyat farkı"
+  },
+  "duo1": {
+    "h": "Birden fazla site, tek liste.",
+    "p": "Birden fazla ilan sitesinden derlenen ilanlar. Aynı ev birkaç sitede yayındaysa tek ilan olarak görünür; her fırsatın güven seviyesi ve gerekçesi yanında.",
+    "alt": "Fırsat Ara sonuçları: kritere uyan fırsatlar ve fırsat skoru"
+  },
+  "duo2": {
+    "h": "Kaydır, beğen, kaydet.",
+    "p": "Fırsat Kartları ile fırsatları tek tek gez. Beğenmediğini ele, beğendiğini kaydet; elediğin kart bir daha gelmez.",
+    "alt": "Fırsat Kartları: skor sırasına göre fırsat kartı, ele ve beğen düğmeleri"
+  },
+  "more": {
+    "h": "Teklif vermeden önce her şey hazır.",
+    "p": "Hesaplayıcılardan pazarlık notlarına, yatırımcı araçları aynı uygulamada.",
+    "cards": [
+      {"h": "Kredi, maliyet, kira getirisi", "p": "Kredi taksiti, tapu harcı ve vergi, tadilat bütçesi; bölgelere göre uzun dönem kira getirisi ve amortisman.", "alt": "Yatırımcı araçları: kredi hesaplama, alım maliyeti, kira getirisi"},
+      {"h": "Pazarlık Asistanı", "p": "Benzer ilanlara dayalı ilk teklif, hedef fiyat ve üst sınır; hazır mesajla birlikte.", "alt": "İlan analizi: alım maliyeti, inceleme listesi ve tadilat bütçesi"},
+      {"h": "Fırsat alarmı", "p": "Taranan ilanlardan ilçe, oda, bütçe ve skor kriterine uyan yeni bir ilan bulununca haber verir.", "alt": "Keşfet ekranı: kriterlerle fırsat ara, en kârlı ve fırsat kartları"},
+      {"h": "Risk raporu", "p": "Hisseli tapu, iskân, krediye uygunluk ve olağan dışı fiyat için uyarılar.", "alt": "Fırsat Ara ekranı: yeni fırsatlarda haber ver seçeneği"}
+    ]
+  },
+  "faq": {
+    "h": "Sık sorulan sorular",
+    "items": [
+      {"q": "Tahmini piyasa değeri nasıl hesaplanıyor?", "a": "Aynı ilçedeki benzer ilanların ortanca m² fiyatından. Kaç benzer ilanla karşılaştırıldığı, ilanın başka sitelerde de yayında olup olmadığı ve ne kadar güncel olduğu her fırsatın yanında yazar."},
+      {"q": "Pro olmadan neler var?", "a": "Her ilanın fırsat skoru, piyasa farkı ve ilçesi; günde 3 detaylı analiz. Fırsat alarmı, pazarlık ve risk araçları ile sınırsız analiz Fırsat Bul Pro aboneliğindedir."},
+      {"q": "Web sürümü var mı?", "a": "Hayır. Fırsat Bul bir mobil uygulamadır ve App Store'dan indirilir."},
+      {"q": "Kişisel veriler saklanıyor mu?", "a": "İlan sahiplerinin adı, telefonu ve fotoğrafı saklanmaz ve gösterilmez; ilan açıklamalarındaki telefon numaraları ve e-posta adresleri gizlenir."},
+      {"q": "Bu bir yatırım tavsiyesi mi?", "a": "Hayır. Sunulan veriler ilan verilerine dayalı istatistiksel tahminlerdir; yatırım tavsiyesi değildir."}
+    ]
+  },
+  "download": {"h": "Bir sonraki ilana\nteklif vermeden önce bak.", "lead": "iPhone için App Store'da."},
+  "badges": {"ios_small": "Şimdi indir", "android_small": "HEMEN EDİNİN", "ios_aria": "App Store'dan indir", "android_aria": "Google Play'den indir"},
+  "footer": {
+    "brand": "Fırsat Bul · App Store'da “Fırsat Bul: Ev & Emlak Yatırım” adıyla",
+    "note": "Sunulan veriler yatırım tavsiyesi değildir; ilan verilerine dayalı istatistiksel tahminlerdir. Ekran görüntüleri kurgusal örnek ilanlarla hazırlanmıştır.",
+    "cols": [
+      ["Uygulama", ["App Store", "Fırsatlar", "Analiz"]],
+      ["Özellikler", ["Fırsat Ara", "Fırsat Kartları", "Yatırımcı araçları"]],
+      ["Fırsat Bul", ["Destek"]],
+      ["Yasal", ["Gizlilik politikası", "Kullanım koşulları"]]
+    ],
+    "rights": "Tüm hakları saklıdır."
+  }
+}

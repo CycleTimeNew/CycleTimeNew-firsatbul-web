@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — valoarea de piață pentru locuințe și investiții imobiliare",
+    "description": "Fırsat Bul compară un anunț cu anunțuri similare din același district, estimează valoarea de piață și ordonează locuințele sub prețul pieței. Aplicație pentru iPhone.",
+    "og": "Plătești prea mult pe o locuință? Vezi valoarea de piață estimată înainte să faci o ofertă."
+  },
+  "ui": {
+    "nav_label": "Site",
+    "download": "Descarcă",
+    "platforms": "pentru iPhone",
+    "language": "Limbă"
+  },
+  "nav": [
+    "Oportunități",
+    "Analiză",
+    "Caută oportunități",
+    "Carduri",
+    "Mai multe",
+    "Întrebări"
+  ],
+  "hero": {
+    "icon_alt": "Pictograma aplicației Fırsat Bul",
+    "lead": "Vezi primul locuința sub prețul pieței.",
+    "cta2": "Cum funcționează",
+    "alts": [
+      "Ecranul Descoperă: oportunități recomandate, scorul de oportunitate și procentul sub piață",
+      "Ecranul Piețe: locuințe sub prețul pieței și oportunitatea recomandată",
+      "Analiza anunțului: prețul anunțului, valoarea mediană a comparabilelor și diferența de preț estimată"
+    ]
+  },
+  "s1": {
+    "h": "Prețul e corect? Verifică-l cu anunțuri comparabile.",
+    "p": "Fırsat Bul compară un anunț cu anunțuri similare din același district, estimează valoarea de piață și îți ordonează anunțurile sub prețul pieței.",
+    "steps": [
+      [
+        "Alege-ți criteriile.",
+        "District, camere, buget, vechimea clădirii, actele de proprietate și eligibilitatea pentru credit."
+      ],
+      [
+        "Compară.",
+        "Valoarea de piață estimată din prețul median pe m² al anunțurilor similare."
+      ],
+      [
+        "Prinde oportunitatea.",
+        "Diferența sub piață și un scor de oportunitate din 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Ecranul Piețe: locuințe sub prețul pieței"
+    ]
+  },
+  "s2": {
+    "h": "Un scor de oportunitate pentru fiecare anunț.",
+    "p": "Prețul anunțului, valoarea mediană a comparabilelor și diferența de preț estimată pe un singur ecran. Vezi factorii scorului, anunțurile similare și intervalul de ofertă; citește valoarea și în grame de aur și în dolari.",
+    "link": "Încearcă în aplicație",
+    "alt": "Analiza oportunității: prețul anunțului, valoarea mediană a comparabilelor și diferența de preț estimată"
+  },
+  "duo1": {
+    "h": "Mai multe site-uri, o singură listă.",
+    "p": "Anunțuri adunate de pe mai multe site-uri imobiliare. Dacă aceeași locuință apare pe mai multe site-uri, o vezi ca un singur anunț; fiecare oportunitate are alături nivelul de încredere și motivarea.",
+    "alt": "Rezultate Caută oportunități: oportunități care se potrivesc criteriilor și scorul de oportunitate"
+  },
+  "duo2": {
+    "h": "Glisează, apreciază, salvează.",
+    "p": "Cu Cardurile de oportunități parcurgi oportunitățile una câte una. Elimină ce nu-ți place, salvează ce-ți place; cardul eliminat nu mai apare.",
+    "alt": "Carduri de oportunități: card de oportunitate ordonat după scor, butoanele Elimină și Îmi place"
+  },
+  "more": {
+    "h": "Totul pregătit înainte de ofertă.",
+    "p": "De la calculatoare la notițe de negociere, instrumentele pentru investitori într-o singură aplicație.",
+    "cards": [
+      {
+        "h": "Credit, costuri, randament din chirie",
+        "p": "Rata creditului, taxele și impozitele de transfer, bugetul de renovare; randamentul pe termen lung din chirie și perioada de amortizare pe zone.",
+        "alt": "Instrumente pentru investitori: calculator de credit, cost de achiziție, randament din chirie"
+      },
+      {
+        "h": "Asistent de negociere",
+        "p": "Prima ofertă, prețul țintă și limita maximă, pe baza anunțurilor similare; cu un mesaj gata scris.",
+        "alt": "Analiza anunțului: cost de achiziție, listă de verificare și buget de renovare"
+      },
+      {
+        "h": "Alertă de oportunitate",
+        "p": "Te anunță când printre anunțurile scanate apare unul nou care se potrivește criteriilor tale de district, camere, buget și scor.",
+        "alt": "Ecranul Descoperă: caută oportunități după criterii, cele mai profitabile și Carduri de oportunități"
+      },
+      {
+        "h": "Raport de risc",
+        "p": "Avertismente pentru coproprietate, autorizație de locuire, eligibilitate pentru credit și preț neobișnuit.",
+        "alt": "Ecranul Caută oportunități: opțiunea de notificare pentru oportunități noi"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Întrebări frecvente",
+    "items": [
+      {
+        "q": "Cum se calculează valoarea de piață estimată?",
+        "a": "Din prețul median pe m² al anunțurilor similare din același district. Lângă fiecare oportunitate scrie cu câte anunțuri similare a fost comparată, dacă anunțul apare și pe alte site-uri și cât de recent este."
+      },
+      {
+        "q": "Ce primesc fără Pro?",
+        "a": "Scorul de oportunitate, diferența față de piață și districtul fiecărui anunț; 3 analize detaliate pe zi. Alerta de oportunitate, instrumentele de negociere și de risc și analizele nelimitate sunt incluse în abonamentul Fırsat Bul Pro."
+      },
+      {
+        "q": "Există o versiune web?",
+        "a": "Nu. Fırsat Bul este o aplicație mobilă și se descarcă din App Store."
+      },
+      {
+        "q": "Se stochează date personale?",
+        "a": "Numele, telefonul și fotografia celor care publică anunțurile nu sunt stocate și nu sunt afișate; numerele de telefon și adresele de e-mail din descrierile anunțurilor sunt ascunse."
+      },
+      {
+        "q": "Este un sfat de investiții?",
+        "a": "Nu. Datele prezentate sunt estimări statistice bazate pe datele din anunțuri; nu reprezintă un sfat de investiții."
+      }
+    ]
+  },
+  "download": {
+    "h": "Înainte de oferta pentru următorul anunț,\nuită-te aici.",
+    "lead": "Pentru iPhone, în App Store."
+  },
+  "badges": {
+    "ios_small": "Descarcă din",
+    "android_small": "DISPONIBIL PE",
+    "ios_aria": "Descarcă din App Store",
+    "android_aria": "Disponibil pe Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · în App Store ca „Fırsat Bul: Radar imobiliar”",
+    "note": "Datele prezentate nu reprezintă un sfat de investiții; sunt estimări statistice bazate pe datele din anunțuri. Capturile de ecran au fost realizate cu anunțuri fictive de exemplu.",
+    "cols": [
+      [
+        "Aplicația",
+        [
+          "App Store",
+          "Oportunități",
+          "Analiză"
+        ]
+      ],
+      [
+        "Funcții",
+        [
+          "Caută oportunități",
+          "Carduri de oportunități",
+          "Instrumente pentru investitori"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Asistență"
+        ]
+      ],
+      [
+        "Legal",
+        [
+          "Politica de confidențialitate",
+          "Termeni de utilizare"
+        ]
+      ]
+    ],
+    "rights": "Toate drepturile rezervate."
+  }
+}

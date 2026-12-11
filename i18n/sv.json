@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Marknadsvärde för bostäder och fastighetsinvesteringar",
+    "description": "Fırsat Bul jämför en annons med liknande annonser i samma distrikt, uppskattar marknadsvärdet och rangordnar bostäder under marknadspris. En iPhone-app.",
+    "og": "Betalar du för mycket för en bostad? Se det uppskattade marknadsvärdet innan du lägger ett bud."
+  },
+  "ui": {
+    "nav_label": "Webbplats",
+    "download": "Hämta",
+    "platforms": "för iPhone",
+    "language": "Språk"
+  },
+  "nav": [
+    "Fynd",
+    "Analys",
+    "Sök fynd",
+    "Kort",
+    "Mer",
+    "Vanliga frågor"
+  ],
+  "hero": {
+    "icon_alt": "Appikon för Fırsat Bul",
+    "lead": "Se bostäderna under marknadspris först.",
+    "cta2": "Så funkar det",
+    "alts": [
+      "Upptäck-skärmen: utvalda fynd, fyndpoäng och andel under marknadspris",
+      "Marknader-skärmen: bostäder under marknadspris och utvalt fynd",
+      "Annonsanalys: begärt pris, medianvärde för jämförbara objekt och uppskattad prisskillnad"
+    ]
+  },
+  "s1": {
+    "h": "Är priset rimligt? Jämför med liknande objekt.",
+    "p": "Fırsat Bul jämför en annons med liknande annonser i samma distrikt, uppskattar marknadsvärdet och rangordnar annonser under marknadspris åt dig.",
+    "steps": [
+      [
+        "Välj kriterier.",
+        "Distrikt, rum, budget, byggnadens ålder, lagfart och möjlighet till bolån."
+      ],
+      [
+        "Jämför.",
+        "Uppskattat marknadsvärde utifrån medianpriset per m² för liknande annonser."
+      ],
+      [
+        "Fånga fyndet.",
+        "Skillnad mot marknadspris och fyndpoäng av 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Marknader-skärmen: bostäder under marknadspris"
+    ]
+  },
+  "s2": {
+    "h": "En fyndpoäng för varje annons.",
+    "p": "Begärt pris, medianvärde för jämförbara objekt och uppskattad prisskillnad på en skärm. Se vad som påverkar poängen, liknande annonser och ett budintervall; läs värdet även i gram guld och dollar.",
+    "link": "Testa i appen",
+    "alt": "Fyndanalys: begärt pris, medianvärde för jämförbara objekt och uppskattad prisskillnad"
+  },
+  "duo1": {
+    "h": "Flera sajter, en lista.",
+    "p": "Annonser samlade från flera bostadssajter. Ligger samma bostad ute på flera sajter visas den som en enda annons; varje fynd har sin tillförlitlighetsnivå och motivering bredvid.",
+    "alt": "Resultat i Sök fynd: fynd som matchar kriterierna och deras fyndpoäng"
+  },
+  "duo2": {
+    "h": "Svep, gilla, spara.",
+    "p": "Bläddra igenom fynden ett i taget med Fyndkort. Sortera bort det du inte gillar och spara det du gillar; ett bortsorterat kort kommer aldrig tillbaka.",
+    "alt": "Fyndkort: fyndkort sorterat efter poäng, med knappar för att sortera bort och gilla"
+  },
+  "more": {
+    "h": "Allt klart innan du lägger ett bud.",
+    "p": "Från kalkylatorer till förhandlingsanteckningar: verktyg för investerare i en och samma app.",
+    "cards": [
+      {
+        "h": "Lån, kostnader, hyresavkastning",
+        "p": "Månadskostnad för lånet, lagfartsavgift och skatter, renoveringsbudget; långsiktig hyresavkastning och återbetalningstid per område.",
+        "alt": "Investerarverktyg: lånekalkyl, köpkostnader, hyresavkastning"
+      },
+      {
+        "h": "Förhandlingsassistent",
+        "p": "Första bud, målpris och maxgräns baserat på liknande annonser, med ett färdigt meddelande.",
+        "alt": "Annonsanalys: köpkostnader, besiktningslista och renoveringsbudget"
+      },
+      {
+        "h": "Fyndlarm",
+        "p": "Säger till när en ny annons bland de genomsökta matchar dina kriterier för distrikt, rum, budget och poäng.",
+        "alt": "Upptäck-skärmen: sök fynd efter kriterier, mest lönsamma och fyndkort"
+      },
+      {
+        "h": "Riskrapport",
+        "p": "Varningar för delad äganderätt, slutbesked, möjlighet till bolån och ovanliga priser.",
+        "alt": "Sök fynd-skärmen: alternativ för att få besked om nya fynd"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Vanliga frågor",
+    "items": [
+      {
+        "q": "Hur beräknas det uppskattade marknadsvärdet?",
+        "a": "Utifrån medianpriset per m² för liknande annonser i samma distrikt. Vid varje fynd står hur många liknande annonser det jämförts med, om annonsen även finns på andra sajter och hur aktuell den är."
+      },
+      {
+        "q": "Vad får jag utan Pro?",
+        "a": "Fyndpoäng, marknadsskillnad och distrikt för varje annons, plus 3 detaljerade analyser per dag. Fyndlarm, förhandlings- och riskverktyg och obegränsade analyser ingår i Fırsat Bul Pro-prenumerationen."
+      },
+      {
+        "q": "Finns det en webbversion?",
+        "a": "Nej. Fırsat Bul är en mobilapp som hämtas från App Store."
+      },
+      {
+        "q": "Sparas personuppgifter?",
+        "a": "Annonsörers namn, telefonnummer och foton sparas inte och visas inte; telefonnummer och e-postadresser i annonstexter döljs."
+      },
+      {
+        "q": "Är det här investeringsrådgivning?",
+        "a": "Nej. Uppgifterna är statistiska uppskattningar baserade på annonsdata, inte investeringsrådgivning."
+      }
+    ]
+  },
+  "download": {
+    "h": "Kolla innan du lägger\nbud på nästa bostad.",
+    "lead": "På App Store för iPhone."
+  },
+  "badges": {
+    "ios_small": "Hämta i",
+    "android_small": "LADDA NED PÅ",
+    "ios_aria": "Hämta i App Store",
+    "android_aria": "Ladda ned på Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · på App Store som ”Fırsat Bul: Bostadsradar”",
+    "note": "Uppgifterna är inte investeringsrådgivning; de är statistiska uppskattningar baserade på annonsdata. Skärmbilderna visar fiktiva exempelannonser.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Fynd",
+          "Analys"
+        ]
+      ],
+      [
+        "Funktioner",
+        [
+          "Sök fynd",
+          "Fyndkort",
+          "Investerarverktyg"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Support"
+        ]
+      ],
+      [
+        "Juridiskt",
+        [
+          "Integritetspolicy",
+          "Användarvillkor"
+        ]
+      ]
+    ],
+    "rights": "Alla rättigheter förbehållna."
+  }
+}

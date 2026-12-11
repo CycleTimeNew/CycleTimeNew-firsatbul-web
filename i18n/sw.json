@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Thamani ya Soko kwa Nyumba na Uwekezaji wa Majengo",
+    "description": "Fırsat Bul hulinganisha tangazo na matangazo yanayofanana katika wilaya ileile, hukadiria thamani yake ya soko na hupanga nyumba zinazouzwa chini ya bei ya soko. Programu ya iPhone.",
+    "og": "Unalipa zaidi kwa nyumba? Ona thamani yake ya soko inayokadiriwa kabla ya kutoa ofa."
+  },
+  "ui": {
+    "nav_label": "Tovuti",
+    "download": "Pakua",
+    "platforms": "Kwa iPhone",
+    "language": "Lugha"
+  },
+  "nav": [
+    "Fursa",
+    "Uchambuzi",
+    "Tafuta Fursa",
+    "Kadi",
+    "Zaidi",
+    "Maswali"
+  ],
+  "hero": {
+    "icon_alt": "Aikoni ya programu ya Fırsat Bul",
+    "lead": "Kuwa wa kwanza kuona nyumba chini ya bei ya soko.",
+    "cta2": "Jinsi inavyofanya kazi",
+    "alts": [
+      "Skrini ya Gundua: fursa zilizoangaziwa, alama ya fursa na asilimia chini ya soko",
+      "Skrini ya Masoko: nyumba chini ya bei ya soko na fursa iliyoangaziwa",
+      "Uchambuzi wa tangazo: bei ya tangazo, thamani ya wastani ya matangazo linganishi na tofauti ya bei inayokadiriwa"
+    ]
+  },
+  "s1": {
+    "h": "Bei ni ya haki? Linganisha na mengine.",
+    "p": "Fırsat Bul hulinganisha tangazo na matangazo yanayofanana katika wilaya ileile, hukadiria thamani yake ya soko na hukupangia matangazo yaliyo chini ya bei ya soko.",
+    "steps": [
+      [
+        "Chagua vigezo vyako.",
+        "Wilaya, vyumba, bajeti, umri wa jengo, hati miliki na ustahiki wa mkopo."
+      ],
+      [
+        "Linganisha.",
+        "Thamani ya soko inayokadiriwa kutoka bei ya wastani kwa m² ya matangazo yanayofanana."
+      ],
+      [
+        "Kamata fursa.",
+        "Tofauti chini ya soko na alama ya fursa kati ya 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Skrini ya Masoko: nyumba chini ya bei ya soko"
+    ]
+  },
+  "s2": {
+    "h": "Alama ya fursa kwa kila tangazo.",
+    "p": "Bei ya tangazo, thamani ya wastani ya matangazo linganishi na tofauti ya bei inayokadiriwa kwenye skrini moja. Ona vigezo vya alama, matangazo yanayofanana na kiwango cha ofa; soma pia thamani kwa gramu za dhahabu na dola.",
+    "link": "Jaribu kwenye programu",
+    "alt": "Uchambuzi wa fursa: bei ya tangazo, thamani ya wastani ya matangazo linganishi na tofauti ya bei inayokadiriwa"
+  },
+  "duo1": {
+    "h": "Tovuti nyingi, orodha moja.",
+    "p": "Matangazo yaliyokusanywa kutoka tovuti kadhaa za matangazo. Nyumba ileile ikitangazwa kwenye tovuti kadhaa, inaonekana kama tangazo moja; kila fursa ina kiwango cha uhakika na sababu zake kando yake.",
+    "alt": "Matokeo ya Tafuta Fursa: fursa zinazolingana na vigezo na alama zao"
+  },
+  "duo2": {
+    "h": "Telezesha, penda, hifadhi.",
+    "p": "Pitia fursa moja baada ya nyingine kwa Kadi za Fursa. Ruka usizozipenda, hifadhi unazozipenda; kadi uliyoruka haitarudi tena.",
+    "alt": "Kadi za Fursa: kadi za fursa kwa mpangilio wa alama, na vitufe vya ruka na penda"
+  },
+  "more": {
+    "h": "Kila kitu tayari kabla ya kutoa ofa.",
+    "p": "Kutoka vikokotoo hadi madokezo ya majadiliano, zana za wawekezaji katika programu moja.",
+    "cards": [
+      {
+        "h": "Mkopo, gharama, mapato ya kodi",
+        "p": "Malipo ya mkopo, ada ya hati na kodi, bajeti ya ukarabati; mapato ya kodi ya muda mrefu na muda wa kurudisha mtaji kwa kila eneo.",
+        "alt": "Zana za wawekezaji: kikokotoo cha mkopo, gharama za ununuzi, mapato ya kodi"
+      },
+      {
+        "h": "Msaidizi wa Majadiliano",
+        "p": "Ofa ya kwanza, bei lengwa na kikomo cha juu kulingana na matangazo yanayofanana; pamoja na ujumbe ulio tayari.",
+        "alt": "Uchambuzi wa tangazo: gharama za ununuzi, orodha ya ukaguzi na bajeti ya ukarabati"
+      },
+      {
+        "h": "Arifa ya fursa",
+        "p": "Hukujulisha tangazo jipya linalolingana na vigezo vyako vya wilaya, vyumba, bajeti na alama linapopatikana kati ya matangazo yaliyochanganuliwa.",
+        "alt": "Skrini ya Gundua: tafuta fursa kwa vigezo, yenye faida zaidi na kadi za fursa"
+      },
+      {
+        "h": "Ripoti ya hatari",
+        "p": "Tahadhari kuhusu hati miliki ya pamoja, kibali cha kukaa, ustahiki wa mkopo na bei zisizo za kawaida.",
+        "alt": "Skrini ya Tafuta Fursa: chaguo la kuarifiwa kuhusu fursa mpya"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Maswali yanayoulizwa mara kwa mara",
+    "items": [
+      {
+        "q": "Thamani ya soko inayokadiriwa huhesabiwaje?",
+        "a": "Kutoka bei ya wastani kwa m² ya matangazo yanayofanana katika wilaya ileile. Kando ya kila fursa imeandikwa ililinganishwa na matangazo mangapi yanayofanana, kama tangazo liko pia kwenye tovuti nyingine na lina umri gani."
+      },
+      {
+        "q": "Ninapata nini bila Pro?",
+        "a": "Alama ya fursa, tofauti na soko na wilaya ya kila tangazo; uchambuzi 3 wa kina kwa siku. Arifa za fursa, zana za majadiliano na hatari, na uchambuzi usio na kikomo ziko kwenye usajili wa Fırsat Bul Pro."
+      },
+      {
+        "q": "Je, kuna toleo la wavuti?",
+        "a": "Hapana. Fırsat Bul ni programu ya simu na hupakuliwa kutoka App Store."
+      },
+      {
+        "q": "Je, data binafsi huhifadhiwa?",
+        "a": "Majina, namba za simu na picha za wenye matangazo hazihifadhiwi wala kuonyeshwa; namba za simu na anwani za barua pepe katika maelezo ya matangazo hufichwa."
+      },
+      {
+        "q": "Je, huu ni ushauri wa uwekezaji?",
+        "a": "Hapana. Data inayotolewa ni makadirio ya kitakwimu yanayotokana na data ya matangazo; si ushauri wa uwekezaji."
+      }
+    ]
+  },
+  "download": {
+    "h": "Angalia kabla ya kutoa ofa\nkwa tangazo lijalo.",
+    "lead": "Kwenye App Store kwa iPhone."
+  },
+  "badges": {
+    "ios_small": "Pakua kwenye",
+    "android_small": "IPATE KWENYE",
+    "ios_aria": "Pakua kwenye App Store",
+    "android_aria": "Ipate kwenye Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · kwenye App Store kama “Fırsat Bul: Turkey Real Estate”",
+    "note": "Data inayotolewa si ushauri wa uwekezaji; ni makadirio ya kitakwimu yanayotokana na data ya matangazo. Picha za skrini zimetengenezwa kwa matangazo ya mfano ya kubuni.",
+    "cols": [
+      [
+        "Programu",
+        [
+          "App Store",
+          "Fursa",
+          "Uchambuzi"
+        ]
+      ],
+      [
+        "Vipengele",
+        [
+          "Tafuta Fursa",
+          "Kadi za Fursa",
+          "Zana za wawekezaji"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Usaidizi"
+        ]
+      ],
+      [
+        "Kisheria",
+        [
+          "Sera ya faragha",
+          "Masharti ya matumizi"
+        ]
+      ]
+    ],
+    "rights": "Haki zote zimehifadhiwa."
+  }
+}

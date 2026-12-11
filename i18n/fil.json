@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — Halaga sa Merkado para sa Bahay at Investment sa Real Estate",
+    "description": "Inihahambing ng Fırsat Bul ang isang listing sa mga katulad na listing sa parehong distrito, tinataya ang halaga nito sa merkado at nirarangguhan ang mga bahay na mas mura kaysa merkado. iPhone app.",
+    "og": "Sobra ba ang babayaran mo sa isang listing? Tingnan ang tinatayang halaga nito sa merkado bago ka mag-alok."
+  },
+  "ui": {
+    "nav_label": "Site",
+    "download": "Kunin",
+    "platforms": "Para sa iPhone",
+    "language": "Wika"
+  },
+  "nav": [
+    "Mga Deal",
+    "Analysis",
+    "Hanap ng Deal",
+    "Mga Card",
+    "Iba pa",
+    "FAQ"
+  ],
+  "hero": {
+    "icon_alt": "Icon ng Fırsat Bul app",
+    "lead": "Ikaw ang unang makakita ng bahay na mas mura kaysa merkado.",
+    "cta2": "Paano ito gumagana",
+    "alts": [
+      "Discover screen: mga tampok na deal, deal score at porsyentong mas mababa sa merkado",
+      "Markets screen: mga bahay na mas mura kaysa merkado at ang tampok na deal",
+      "Listing analysis: presyo ng listing, median na halaga ng mga kahambing at tinatayang agwat ng presyo"
+    ]
+  },
+  "s1": {
+    "h": "Patas ba ang presyo? Tingnan ang mga kahambing.",
+    "p": "Inihahambing ng Fırsat Bul ang isang listing sa mga katulad na listing sa parehong distrito, tinataya ang halaga nito sa merkado at nirarangguhan para sa iyo ang mga listing na mas mura kaysa merkado.",
+    "steps": [
+      [
+        "Piliin ang criteria mo.",
+        "Distrito, kuwarto, budget, edad ng gusali, titulo at kung pasok sa loan."
+      ],
+      [
+        "Ihambing.",
+        "Tinatayang halaga sa merkado mula sa median na presyo kada m² ng mga katulad na listing."
+      ],
+      [
+        "Sunggaban ang deal.",
+        "Agwat sa ilalim ng merkado at deal score mula sa 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Markets screen: mga bahay na mas mura kaysa merkado"
+    ]
+  },
+  "s2": {
+    "h": "May deal score ang bawat listing.",
+    "p": "Presyo ng listing, median na halaga ng mga kahambing at tinatayang agwat ng presyo sa iisang screen. Tingnan ang mga salik ng score, mga katulad na listing at ang range ng alok; basahin din ang halaga sa gramo ng ginto at dolyar.",
+    "link": "Subukan sa app",
+    "alt": "Deal analysis: presyo ng listing, median na halaga ng mga kahambing at tinatayang agwat ng presyo"
+  },
+  "duo1": {
+    "h": "Maraming site, iisang listahan.",
+    "p": "Mga listing na tinipon mula sa iba't ibang listing site. Kapag nakapost ang parehong bahay sa ilang site, isang listing lang ang lalabas; kasama ng bawat deal ang antas ng kumpiyansa at ang dahilan nito.",
+    "alt": "Resulta ng Hanap ng Deal: mga deal na tugma sa criteria at ang deal score nila"
+  },
+  "duo2": {
+    "h": "Mag-swipe, mag-like, mag-save.",
+    "p": "Isa-isahin ang mga deal gamit ang Deal Cards. Laktawan ang ayaw mo, i-save ang gusto mo; hindi na babalik ang card na nilaktawan mo.",
+    "alt": "Deal Cards: deal card ayon sa score, may laktaw at like na button"
+  },
+  "more": {
+    "h": "Handa na ang lahat bago ka mag-alok.",
+    "p": "Mula calculator hanggang negotiation notes, mga tool para sa investor sa iisang app.",
+    "cards": [
+      {
+        "h": "Loan, gastos, kita sa upa",
+        "p": "Hulog sa loan, bayad sa paglilipat ng titulo at buwis, budget sa renovation; pangmatagalang kita sa upa at payback period ayon sa lugar.",
+        "alt": "Mga tool para sa investor: loan calculator, gastos sa pagbili, kita sa upa"
+      },
+      {
+        "h": "Negotiation Assistant",
+        "p": "Unang alok, target na presyo at pinakamataas na limit batay sa mga katulad na listing; may handang mensahe pa.",
+        "alt": "Listing analysis: gastos sa pagbili, checklist sa inspeksyon at budget sa renovation"
+      },
+      {
+        "h": "Deal alert",
+        "p": "Aabisuhan ka kapag may bagong listing sa mga na-scan na tugma sa criteria mo sa distrito, kuwarto, budget at score.",
+        "alt": "Discover screen: maghanap ng deal ayon sa criteria, pinakamalaking tipid at deal cards"
+      },
+      {
+        "h": "Risk report",
+        "p": "Mga babala para sa hating titulo, occupancy permit, pagiging pasok sa loan at kakaibang presyo.",
+        "alt": "Hanap ng Deal screen: opsyong maabisuhan sa mga bagong deal"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Mga madalas itanong",
+    "items": [
+      {
+        "q": "Paano kinukuwenta ang tinatayang halaga sa merkado?",
+        "a": "Mula sa median na presyo kada m² ng mga katulad na listing sa parehong distrito. Nakasulat sa tabi ng bawat deal kung ilang katulad na listing ang pinaghambingan, kung nakapost din ito sa ibang site at kung gaano ito kabago."
+      },
+      {
+        "q": "Ano ang makukuha ko kahit walang Pro?",
+        "a": "Ang deal score, agwat sa merkado at distrito ng bawat listing; 3 detalyadong analysis kada araw. Nasa Fırsat Bul Pro subscription ang deal alert, mga tool sa negotiation at risk, at walang limitasyong analysis."
+      },
+      {
+        "q": "May web version ba?",
+        "a": "Wala. Ang Fırsat Bul ay mobile app na dina-download sa App Store."
+      },
+      {
+        "q": "Iniimbak ba ang personal na data?",
+        "a": "Hindi iniimbak at hindi ipinapakita ang pangalan, telepono at larawan ng mga may-ari ng listing; itinatago ang mga numero ng telepono at email address sa mga paglalarawan ng listing."
+      },
+      {
+        "q": "Investment advice ba ito?",
+        "a": "Hindi. Ang ipinapakitang data ay mga statistical na tantya batay sa data ng listing; hindi ito investment advice."
+      }
+    ]
+  },
+  "download": {
+    "h": "Tumingin muna bago mag-alok\nsa susunod mong listing.",
+    "lead": "Sa App Store para sa iPhone."
+  },
+  "badges": {
+    "ios_small": "I-download sa",
+    "android_small": "KUNIN SA",
+    "ios_aria": "I-download sa App Store",
+    "android_aria": "Kunin sa Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · sa App Store bilang “Fırsat Bul: Turkey Real Estate”",
+    "note": "Hindi investment advice ang ipinapakitang data; mga statistical na tantya ito batay sa data ng listing. Gawa-gawang sample listing ang ginamit sa mga screenshot.",
+    "cols": [
+      [
+        "App",
+        [
+          "App Store",
+          "Mga Deal",
+          "Analysis"
+        ]
+      ],
+      [
+        "Mga feature",
+        [
+          "Hanap ng Deal",
+          "Deal Cards",
+          "Mga tool para sa investor"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Suporta"
+        ]
+      ],
+      [
+        "Legal",
+        [
+          "Patakaran sa privacy",
+          "Mga tuntunin ng paggamit"
+        ]
+      ]
+    ],
+    "rights": "Nakalaan ang lahat ng karapatan."
+  }
+}

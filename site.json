@@ -1,0 +1,28 @@
+{
+  "brand": "Fırsat Bul",
+  "app_name": "Fırsat Bul",
+  "owner": "Fırsat Bul",
+  "apple_id": "6799500807",
+  "site_url": "https://firsatbul.dortkol.app",
+  "store": {
+    "ios": "https://apps.apple.com/app/id6799500807",
+    "android": ""
+  },
+  "screen_locales": ["tr", "en"],
+  "shot_size": [430, 934],
+  "nav": ["firsat", "analiz", "ara", "kartlar", "daha", "sss"],
+  "sections": {
+    "hero": ["kesfet", "piyasalar", "analiz"],
+    "s1": {"id": "firsat", "shots": ["piyasalar"], "story": ["firsat-ara", "analiz", "piyasalar"]},
+    "s2": {"id": "analiz", "shot": "analiz"},
+    "duo1": {"id": "ara", "shot": "firsat-ara"},
+    "duo2": {"id": "kartlar", "shot": "kartlar"},
+    "more": {"shots": ["araclar", "analiz", "kesfet", "firsat-ara"]}
+  },
+  "footer_cols": [
+    [["#indir", "ios"], ["#firsat", null], ["#analiz", null]],
+    [["#ara", null], ["#kartlar", null], ["#daha", null]],
+    [["https://cycletimenew.github.io/ev-firsat-bulucu-docs/support.html", null]],
+    [["https://cycletimenew.github.io/ev-firsat-bulucu-docs/privacy.html", null], ["https://cycletimenew.github.io/ev-firsat-bulucu-docs/terms.html", null]]
+  ]
+}

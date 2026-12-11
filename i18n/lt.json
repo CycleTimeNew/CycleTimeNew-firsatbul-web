@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "title": "Fırsat Bul — rinkos vertė būstui ir investicijoms į nekilnojamąjį turtą",
+    "description": "Fırsat Bul palygina skelbimą su panašiais skelbimais tame pačiame rajone, įvertina rinkos vertę ir surikiuoja būstus žemiau rinkos kainos. iPhone programėlė.",
+    "og": "Ar mokate per daug už būstą? Prieš teikdami pasiūlymą, pažiūrėkite numatomą rinkos vertę."
+  },
+  "ui": {
+    "nav_label": "Svetainė",
+    "download": "Atsisiųsti",
+    "platforms": "iPhone įrenginiams",
+    "language": "Kalba"
+  },
+  "nav": [
+    "Galimybės",
+    "Analizė",
+    "Galimybių paieška",
+    "Kortelės",
+    "Daugiau",
+    "DUK"
+  ],
+  "hero": {
+    "icon_alt": "Fırsat Bul programėlės piktograma",
+    "lead": "Pirmieji pamatykite būstą žemiau rinkos kainos.",
+    "cta2": "Kaip tai veikia",
+    "alts": [
+      "Ekranas „Atrasti“: išskirtos galimybės, galimybės balas ir dalis žemiau rinkos",
+      "Ekranas „Rinkos“: būstai žemiau rinkos kainos ir išskirta galimybė",
+      "Skelbimo analizė: skelbimo kaina, palyginamų skelbimų medianos vertė ir numatomas kainų skirtumas"
+    ]
+  },
+  "s1": {
+    "h": "Ar kaina sąžininga? Palyginkite su panašiais.",
+    "p": "Fırsat Bul palygina skelbimą su panašiais skelbimais tame pačiame rajone, įvertina rinkos vertę ir surikiuoja jums skelbimus žemiau rinkos kainos.",
+    "steps": [
+      [
+        "Pasirinkite kriterijus.",
+        "Rajonas, kambariai, biudžetas, pastato amžius, nuosavybės dokumentai ir tinkamumas paskolai."
+      ],
+      [
+        "Palyginkite.",
+        "Numatoma rinkos vertė pagal panašių skelbimų m² kainos medianą."
+      ],
+      [
+        "Pasinaudokite galimybe.",
+        "Skirtumas žemiau rinkos ir galimybės balas iš 100."
+      ]
+    ],
+    "grade_label": "-",
+    "alts": [
+      "Ekranas „Rinkos“: būstai žemiau rinkos kainos"
+    ]
+  },
+  "s2": {
+    "h": "Galimybės balas kiekvienam skelbimui.",
+    "p": "Skelbimo kaina, palyginamų skelbimų medianos vertė ir numatomas kainų skirtumas viename ekrane. Peržiūrėkite balo veiksnius, panašius skelbimus ir pasiūlymo intervalą; vertę matysite ir aukso gramais bei doleriais.",
+    "link": "Išbandykite programėlėje",
+    "alt": "Galimybės analizė: skelbimo kaina, palyginamų skelbimų medianos vertė ir numatomas kainų skirtumas"
+  },
+  "duo1": {
+    "h": "Daug svetainių, vienas sąrašas.",
+    "p": "Skelbimai, surinkti iš kelių skelbimų svetainių. Jei tas pats būstas paskelbtas keliose svetainėse, jis rodomas kaip vienas skelbimas; prie kiekvienos galimybės – patikimumo lygis ir pagrindimas.",
+    "alt": "Galimybių paieškos rezultatai: kriterijus atitinkančios galimybės ir galimybės balas"
+  },
+  "duo2": {
+    "h": "Braukite, pažymėkite, išsaugokite.",
+    "p": "Su „Galimybių kortelėmis“ peržiūrėkite galimybes po vieną. Atmeskite tai, kas nepatinka, išsaugokite tai, kas patinka; atmesta kortelė nebepasirodys.",
+    "alt": "Galimybių kortelės: galimybės kortelė pagal balą, mygtukai „Atmesti“ ir „Patinka“"
+  },
+  "more": {
+    "h": "Prieš teikiant pasiūlymą viskas paruošta.",
+    "p": "Nuo skaičiuoklių iki derybų užrašų – investuotojo įrankiai vienoje programėlėje.",
+    "cards": [
+      {
+        "h": "Paskola, išlaidos, nuomos grąža",
+        "p": "Paskolos įmoka, nuosavybės perleidimo mokesčiai, remonto biudžetas; ilgalaikė nuomos grąža ir atsipirkimas pagal rajonus.",
+        "alt": "Investuotojo įrankiai: paskolos skaičiuoklė, pirkimo išlaidos, nuomos grąža"
+      },
+      {
+        "h": "Derybų asistentas",
+        "p": "Pirmasis pasiūlymas, tikslinė kaina ir viršutinė riba pagal panašius skelbimus; kartu su paruoštu pranešimu.",
+        "alt": "Skelbimo analizė: pirkimo išlaidos, apžiūros sąrašas ir remonto biudžetas"
+      },
+      {
+        "h": "Galimybių įspėjimas",
+        "p": "Praneša, kai tarp peržiūrėtų skelbimų randamas naujas, atitinkantis jūsų rajono, kambarių, biudžeto ir balo kriterijus.",
+        "alt": "Ekranas „Atrasti“: galimybių paieška pagal kriterijus, pelningiausios ir galimybių kortelės"
+      },
+      {
+        "h": "Rizikos ataskaita",
+        "p": "Įspėjimai dėl bendrosios dalinės nuosavybės, leidimo naudoti, tinkamumo paskolai ir neįprastos kainos.",
+        "alt": "Galimybių paieškos ekranas: pranešimų apie naujas galimybes parinktis"
+      }
+    ]
+  },
+  "faq": {
+    "h": "Dažniausi klausimai",
+    "items": [
+      {
+        "q": "Kaip apskaičiuojama numatoma rinkos vertė?",
+        "a": "Pagal panašių skelbimų tame pačiame rajone m² kainos medianą. Prie kiekvienos galimybės nurodyta, su kiek panašių skelbimų ji palyginta, ar skelbimas paskelbtas ir kitose svetainėse ir kiek jis naujas."
+      },
+      {
+        "q": "Kas prieinama be Pro?",
+        "a": "Kiekvieno skelbimo galimybės balas, skirtumas nuo rinkos ir rajonas; 3 išsamios analizės per dieną. Galimybių įspėjimai, derybų ir rizikos įrankiai bei neribotos analizės įeina į Fırsat Bul Pro prenumeratą."
+      },
+      {
+        "q": "Ar yra žiniatinklio versija?",
+        "a": "Ne. Fırsat Bul yra mobilioji programėlė, ją galite atsisiųsti iš App Store."
+      },
+      {
+        "q": "Ar saugomi asmens duomenys?",
+        "a": "Skelbimų savininkų vardai, telefonai ir nuotraukos nesaugomi ir nerodomi; telefono numeriai ir el. pašto adresai skelbimų aprašymuose paslepiami."
+      },
+      {
+        "q": "Ar tai investavimo patarimas?",
+        "a": "Ne. Pateikiami duomenys yra statistiniai įverčiai, pagrįsti skelbimų duomenimis; tai nėra investavimo patarimas."
+      }
+    ]
+  },
+  "download": {
+    "h": "Prieš teikdami pasiūlymą kitam skelbimui,\npažiūrėkite čia.",
+    "lead": "iPhone įrenginiams, App Store parduotuvėje."
+  },
+  "badges": {
+    "ios_small": "Atsisiųskite iš",
+    "android_small": "GAUKITE",
+    "ios_aria": "Atsisiųskite iš App Store",
+    "android_aria": "Gaukite Google Play"
+  },
+  "footer": {
+    "brand": "Fırsat Bul · App Store parduotuvėje – „Fırsat Bul: Turkey Real Estate“",
+    "note": "Pateikiami duomenys nėra investavimo patarimas; tai statistiniai įverčiai, pagrįsti skelbimų duomenimis. Ekrano kopijos parengtos naudojant išgalvotus pavyzdinius skelbimus.",
+    "cols": [
+      [
+        "Programėlė",
+        [
+          "App Store",
+          "Galimybės",
+          "Analizė"
+        ]
+      ],
+      [
+        "Funkcijos",
+        [
+          "Galimybių paieška",
+          "Galimybių kortelės",
+          "Investuotojo įrankiai"
+        ]
+      ],
+      [
+        "Fırsat Bul",
+        [
+          "Pagalba"
+        ]
+      ],
+      [
+        "Teisinė informacija",
+        [
+          "Privatumo politika",
+          "Naudojimo sąlygos"
+        ]
+      ]
+    ],
+    "rights": "Visos teisės saugomos."
+  }
+}
