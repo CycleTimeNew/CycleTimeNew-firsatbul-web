@@ -19,3 +19,6 @@ Fırsat Bul mobil uygulamasının tanıtım sitesi. Apple tarzı tasarım (DESIG
 
 ## Yayın
 Vercel'de repoyu içe aktar (Framework: Other, build komutu yok) ya da `npx vercel --prod`.
+
+## Canlı adres
+https://firsatbul.dortkol.app (Vercel projesi `firsatbul-web`, her push otomatik yayınlanır)
