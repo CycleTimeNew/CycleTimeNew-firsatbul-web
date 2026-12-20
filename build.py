@@ -5,9 +5,12 @@
   i18n/<lang>.json all visible text for one language (tr.json is the source)
 
 Output: index.html (English, x-default; redirects to the visitor's language)
-and <lang>/index.html for every other language. Run: python3 build.py
+and <lang>/index.html for every other language, then the blog (see blog.py)
+with sitemap.xml and robots.txt. Run: python3 build.py
 """
 import html, json, os, shutil, sys
+
+import blog
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
@@ -248,7 +251,7 @@ def page(lang, t):
 <nav class="global-nav" aria-label="{esc(t["ui"]["nav_label"])}">
   <div class="gn-inner">
     <a href="#top" class="gn-brand">{esc(site["brand"])}</a>
-    {"".join(f'<a href="#{h}">{esc(lbl)}</a>' for h, lbl in zip(nav, t["nav"]))}
+    {"".join(f'<a href="#{h}">{esc(lbl)}</a>' for h, lbl in zip(nav, t["nav"]))}{f'<a href="blog/">{esc(blog.ui(lang)["blog"])}</a>' if lang in BLOG_LANGS else ""}
   </div>
 </nav>
 
@@ -342,9 +345,14 @@ def page(lang, t):
 """
 
 
+BLOG_LANGS = set()
+
+
 def main():
+    global BLOG_LANGS
+    BLOG_LANGS = blog.langs(LANGS)
     ref = load("tr")
-    built, missing = [], []
+    built, missing, texts = [], [], {}
     for lang in LANGS:
         try:
             t = load(lang)
@@ -365,6 +373,7 @@ def main():
             os.makedirs(lang, exist_ok=True)
         open(out, "w", encoding="utf-8").write(page(lang, t))
         built.append(lang)
+        texts[lang] = t
     # remove pages of languages that no longer have a text file
     for lang in LANGS:
         if lang in missing and os.path.isdir(lang):
@@ -376,6 +385,14 @@ def main():
         js = js.replace("__TZ__", json.dumps(TZ, separators=(",", ":")))
         open(dst, "w", encoding="utf-8").write(js)
     print(f"built {len(built)} languages" + (f"; missing: {', '.join(missing)}" if missing else ""))
+    blog.build({
+        "brand": site["brand"], "name": site["app_name"], "owner": site["owner"], "site_url": SITE_URL,
+        "default": DEFAULT, "langs": LANGS, "rtl": RTL,
+        "icon": "assets/app-icon-256.png", "logo": "assets/app-icon-256.png",
+        "favicon": "assets/favicon-64.png", "og_image": "assets/app-icon.png",
+        "cta": {l: t["ui"]["download"] for l, t in texts.items()}, "cta_anchor": "indir",
+        "nav_label": {l: t["ui"]["nav_label"] for l, t in texts.items()},
+    }, built)
 
 
 if __name__ == "__main__":
