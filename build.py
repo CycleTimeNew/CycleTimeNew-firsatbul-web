@@ -392,6 +392,7 @@ def main():
         "favicon": "assets/favicon-64.png", "og_image": "assets/app-icon.png",
         "cta": {l: t["ui"]["download"] for l, t in texts.items()}, "cta_anchor": "indir",
         "nav_label": {l: t["ui"]["nav_label"] for l, t in texts.items()},
+        "labels": {l: {"language": t["ui"]["language"], "rights": t["footer"]["rights"]} for l, t in texts.items()},
     }, built)
 
 

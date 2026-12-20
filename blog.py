@@ -25,13 +25,57 @@ import datetime, html, json, os, re, shutil
 
 POSTS = "posts"
 
-UI = {
-    "en": {"blog": "Blog", "home": "Home", "published": "Published", "updated": "Updated",
-           "more": "More posts", "read": "Read", "language": "Language", "empty": "No posts yet.",
-           "rights": "All rights reserved."},
-    "tr": {"blog": "Blog", "home": "Ana sayfa", "published": "Yayımlanma", "updated": "Güncelleme",
-           "more": "Diğer yazılar", "read": "Oku", "language": "Dil", "empty": "Henüz yazı yok.",
-           "rights": "Tüm hakları saklıdır."},
+# lang: (blog, more posts, updated, blog title, blog description)  {name} = the site's name
+UI49 = {
+    "en": ("Blog", "More posts", "Updated", "{name} Blog", "News, tips and guides about {name}."),
+    "tr": ("Blog", "Diğer yazılar", "Güncelleme", "{name} Blogu", "{name} hakkında haberler, ipuçları ve rehberler."),
+    "de": ("Blog", "Weitere Beiträge", "Aktualisiert", "{name} Blog", "Neuigkeiten, Tipps und Anleitungen zu {name}."),
+    "fr": ("Blog", "Autres articles", "Mis à jour", "Le blog {name}", "Actualités, conseils et guides sur {name}."),
+    "es": ("Blog", "Más artículos", "Actualizado", "Blog de {name}", "Novedades, consejos y guías sobre {name}."),
+    "it": ("Blog", "Altri articoli", "Aggiornato", "Blog di {name}", "Novità, consigli e guide su {name}."),
+    "pt": ("Blog", "Mais artigos", "Atualizado", "Blog de {name}", "Novidades, dicas e guias sobre {name}."),
+    "nl": ("Blog", "Meer artikelen", "Bijgewerkt", "Blog van {name}", "Nieuws, tips en handleidingen over {name}."),
+    "sv": ("Blogg", "Fler inlägg", "Uppdaterad", "{name} blogg", "Nyheter, tips och guider om {name}."),
+    "da": ("Blog", "Flere indlæg", "Opdateret", "Blog om {name}", "Nyheder, tips og guides om {name}."),
+    "nb": ("Blogg", "Flere innlegg", "Oppdatert", "{name}-bloggen", "Nyheter, tips og veiledninger om {name}."),
+    "fi": ("Blogi", "Lisää artikkeleita", "Päivitetty", "{name}-blogi", "Uutisia, vinkkejä ja oppaita: {name}."),
+    "pl": ("Blog", "Więcej wpisów", "Zaktualizowano", "Blog {name}", "Nowości, porady i poradniki: {name}."),
+    "cs": ("Blog", "Další články", "Aktualizováno", "Blog {name}", "Novinky, tipy a návody: {name}."),
+    "sk": ("Blog", "Ďalšie články", "Aktualizované", "Blog {name}", "Novinky, tipy a príručky: {name}."),
+    "hu": ("Blog", "További cikkek", "Frissítve", "{name} blog", "Hírek, tippek és útmutatók: {name}."),
+    "ro": ("Blog", "Alte articole", "Actualizat", "Blogul {name}", "Noutăți, sfaturi și ghiduri despre {name}."),
+    "bg": ("Блог", "Още статии", "Актуализирано", "Блогът на {name}", "Новини, съвети и ръководства за {name}."),
+    "el": ("Ιστολόγιο", "Περισσότερα άρθρα", "Ενημερώθηκε", "Ιστολόγιο {name}", "Νέα, συμβουλές και οδηγοί: {name}."),
+    "uk": ("Блог", "Інші статті", "Оновлено", "Блог {name}", "Новини, поради та посібники: {name}."),
+    "ru": ("Блог", "Другие статьи", "Обновлено", "Блог {name}", "Новости, советы и руководства: {name}."),
+    "hr": ("Blog", "Više članaka", "Ažurirano", "{name} blog", "Novosti, savjeti i vodiči: {name}."),
+    "sr": ("Блог", "Још чланака", "Ажурирано", "{name} блог", "Вести, савети и водичи: {name}."),
+    "sl": ("Blog", "Več člankov", "Posodobljeno", "Blog {name}", "Novice, nasveti in vodniki: {name}."),
+    "lt": ("Tinklaraštis", "Daugiau įrašų", "Atnaujinta", "{name} tinklaraštis", "Naujienos, patarimai ir gidai: {name}."),
+    "lv": ("Emuārs", "Citi raksti", "Atjaunināts", "{name} emuārs", "Jaunumi, padomi un ceļveži: {name}."),
+    "et": ("Blogi", "Veel postitusi", "Uuendatud", "{name} blogi", "Uudised, nõuanded ja juhendid: {name}."),
+    "ar": ("المدونة", "مقالات أخرى", "آخر تحديث", "مدونة {name}", "أخبار ونصائح وأدلة حول {name}."),
+    "he": ("בלוג", "מאמרים נוספים", "עודכן", "הבלוג של {name}", "חדשות, טיפים ומדריכים על {name}."),
+    "fa": ("وبلاگ", "نوشته‌های دیگر", "به‌روزرسانی", "وبلاگ {name}", "اخبار، نکته‌ها و راهنماهای {name}."),
+    "ur": ("بلاگ", "مزید مضامین", "تازہ کاری", "{name} بلاگ", "{name} کے بارے میں خبریں، مشورے اور رہنمائی۔"),
+    "hi": ("ब्लॉग", "और लेख", "अपडेट किया गया", "{name} ब्लॉग", "{name} से जुड़ी ख़बरें, सुझाव और गाइड।"),
+    "bn": ("ব্লগ", "আরও লেখা", "হালনাগাদ", "{name} ব্লগ", "{name} সম্পর্কে খবর, টিপস ও গাইড।"),
+    "ta": ("வலைப்பதிவு", "மேலும் கட்டுரைகள்", "புதுப்பிக்கப்பட்டது", "{name} வலைப்பதிவு", "{name} பற்றிய செய்திகள், குறிப்புகள் மற்றும் வழிகாட்டிகள்."),
+    "te": ("బ్లాగ్", "మరిన్ని వ్యాసాలు", "నవీకరించబడింది", "{name} బ్లాగ్", "{name} గురించి వార్తలు, చిట్కాలు మరియు గైడ్‌లు."),
+    "mr": ("ब्लॉग", "आणखी लेख", "अद्यतनित", "{name} ब्लॉग", "{name} विषयी बातम्या, टिपा आणि मार्गदर्शक."),
+    "th": ("บล็อก", "บทความอื่น ๆ", "อัปเดต", "บล็อก {name}", "ข่าวสาร เคล็ดลับ และคู่มือเกี่ยวกับ {name}"),
+    "vi": ("Blog", "Bài viết khác", "Cập nhật", "Blog {name}", "Tin tức, mẹo và hướng dẫn về {name}."),
+    "id": ("Blog", "Artikel lainnya", "Diperbarui", "Blog {name}", "Berita, tips, dan panduan tentang {name}."),
+    "ms": ("Blog", "Artikel lain", "Dikemas kini", "Blog {name}", "Berita, petua dan panduan tentang {name}."),
+    "fil": ("Blog", "Iba pang artikulo", "Na-update", "Blog ng {name}", "Mga balita, tip at gabay tungkol sa {name}."),
+    "zh-Hans": ("博客", "更多文章", "更新于", "{name} 博客", "关于 {name} 的新闻、技巧和指南。"),
+    "zh-Hant": ("部落格", "更多文章", "更新於", "{name} 部落格", "關於 {name} 的消息、技巧與指南。"),
+    "ja": ("ブログ", "その他の記事", "更新日", "{name} ブログ", "{name} のニュース、ヒント、ガイド。"),
+    "ko": ("블로그", "다른 글", "업데이트", "{name} 블로그", "{name} 소식, 팁, 가이드."),
+    "kk": ("Блог", "Басқа мақалалар", "Жаңартылды", "{name} блогы", "{name}: жаңалықтар, кеңестер және нұсқаулықтар."),
+    "az": ("Bloq", "Digər yazılar", "Yenilənib", "{name} bloqu", "{name} haqqında xəbərlər, məsləhətlər və bələdçilər."),
+    "uz": ("Blog", "Boshqa maqolalar", "Yangilangan", "{name} blogi", "{name} haqida yangiliklar, maslahatlar va qoʻllanmalar."),
+    "sw": ("Blogu", "Makala zaidi", "Imesasishwa", "Blogu ya {name}", "Habari, vidokezo na miongozo kuhusu {name}."),
 }
 MONTHS = {
     "en": ["January", "February", "March", "April", "May", "June", "July", "August",
@@ -45,8 +89,12 @@ def esc(s):
     return html.escape(str(s), quote=True)
 
 
-def ui(lang):
-    return UI.get(lang, UI["en"])
+def ui(lang, cfg=None):
+    """Labels for blog pages. "language" and "rights" come from the site's own texts when it passes them."""
+    b, more, updated, title, desc = UI49.get(lang, UI49["en"])
+    own = ((cfg or {}).get("labels") or {}).get(lang, {})
+    return {"blog": b, "more": more, "updated": updated, "title": title, "desc": desc,
+            "language": own.get("language", "Language"), "rights": own.get("rights", "All rights reserved.")}
 
 
 def nice_date(d, lang):
@@ -161,20 +209,20 @@ _cache = {}
 
 
 def load(langs):
-    """{lang: {"info": {...}, "posts": [post, ...] newest first}} for languages with a blog."""
+    """{lang: {"info": blog.json entry or None, "posts": [...] newest first}} for languages with posts."""
     if "blog" in _cache:
         return _cache["blog"]
     blog = {}
     info_path = os.path.join(POSTS, "blog.json")
-    if os.path.exists(info_path):
-        info = json.load(open(info_path, encoding="utf-8"))
+    if os.path.isdir(POSTS):
+        info = json.load(open(info_path, encoding="utf-8")) if os.path.exists(info_path) else {}
         today = datetime.date.today()
         for lang in langs:
-            if lang not in info:
-                continue
             posts = []
             for slug in sorted(os.listdir(POSTS)):
                 p = os.path.join(POSTS, slug, f"{lang}.md")
+                if not os.path.isdir(os.path.join(POSTS, slug)):
+                    continue
                 if not os.path.isfile(p):
                     continue
                 if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", slug):
@@ -190,7 +238,7 @@ def load(langs):
                 raise ValueError(f"{lang}: two posts have the same address")
             if posts:
                 posts.sort(key=lambda x: (x["date"], x["slug"]), reverse=True)
-                blog[lang] = {"info": info[lang], "posts": posts}
+                blog[lang] = {"info": info.get(lang), "posts": posts}
     _cache["blog"] = blog
     return blog
 
@@ -213,7 +261,7 @@ def abs_url(cfg, path):
 def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, body, ld, options, feed, kind):
     """The page around a blog index or post. depth = folders below the site root."""
     up = "../" * depth
-    u = ui(lang)
+    u = ui(lang, cfg)
     home = up + ("index.html" if lang == cfg["default"] else f"{lang}/index.html")
     blog_home = up + base(cfg, lang) + "blog/"
     cta = cfg["cta"].get(lang) or cfg["cta"].get("en")
@@ -226,7 +274,7 @@ def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, b
         lang_menu = (f'<label class="lang-select"><span class="sr-only">{esc(u["language"])}</span>'
                      '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.5 2.4 3.8 5.4 3.8 9s-1.3 6.6-3.8 9m0-18C9.5 5.4 8.2 8.4 8.2 12s1.3 6.6 3.8 9M3.5 9h17M3.5 15h17"/></svg>'
                      f'<select id="langSelect" aria-label="{esc(u["language"])}">{langs_opts}</select></label>')
-    sep = "‹" if lang in cfg["rtl"] else "›"
+    sep = "›"  # a mirrored character: the browser shows ‹ in right-to-left pages
     trail = f' <span aria-hidden="true">{sep}</span> '.join(
         f'<a href="{href}">{esc(name)}</a>' if href else f'<span aria-current="page">{esc(name)}</span>'
         for name, href in crumbs)
@@ -322,7 +370,7 @@ def crumbs_ld(items, id_):
 
 def index_page(cfg, blog, lang):
     b = blog[lang]
-    u, info, posts = ui(lang), b["info"], b["posts"]
+    u, info, posts = ui(lang, cfg), b["info"], b["posts"]
     depth = 1 if lang == cfg["default"] else 2
     path = f"{base(cfg, lang)}blog/"
     canonical = abs_url(cfg, path)
@@ -349,14 +397,14 @@ def index_page(cfg, blog, lang):
     ]
     up = "../" * depth
     options = [(l, up + f"{base(cfg, l)}blog/") for l in cfg["langs"] if l in blog]
-    return shell(cfg, lang, depth, f'{info["title"]} — {cfg["name"]}', info["description"], canonical,
+    return shell(cfg, lang, depth, info["page_title"], info["description"], canonical,
                  alternates_for(cfg, hrefs), [(cfg["name"], up + ("index.html" if lang == cfg["default"] else f"{lang}/index.html")), (u["blog"], None)],
                  body, ld, options, "feed.xml", "website")
 
 
 def post_page(cfg, blog, post):
     lang, slug = post["lang"], post["slug"]
-    u = ui(lang)
+    u = ui(lang, cfg)
     depth = 2 if lang == cfg["default"] else 3
     up = "../" * depth
     blog_url = abs_url(cfg, f"{base(cfg, lang)}blog/")
@@ -456,6 +504,15 @@ def build(cfg, home_langs, sitemap_files=True):
     blog pages it gets back: [(url, lastmod date, [(hreflang, url)])]."""
     cfg = dict(cfg, site_url=cfg["site_url"].rstrip("/"))
     blog = load(cfg["langs"])
+    for lang, b in blog.items():  # blog.json wins; otherwise the title and description come from UI49
+        own = b.get("own", b["info"]) if "own" in b else b["info"]
+        b["own"] = own
+        u = ui(lang, cfg)
+        if own:
+            b["info"] = dict(own, page_title=f'{own["title"]} — {cfg["name"]}')
+        else:
+            t, d = u["title"].format(name=cfg["name"]), u["desc"].format(name=cfg["name"])
+            b["info"] = {"title": t, "description": d, "page_title": f'{t} — {d.rstrip(".。।۔")}'}
     for lang in cfg["langs"]:  # start clean: posts that were removed disappear
         d = f"{base(cfg, lang)}blog"
         if os.path.isdir(d):
