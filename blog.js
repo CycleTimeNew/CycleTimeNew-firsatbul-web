@@ -8,3 +8,5 @@ if (langSelect) {
     location.href = opt.value;
   });
 }
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();

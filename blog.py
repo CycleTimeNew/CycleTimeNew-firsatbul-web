@@ -210,7 +210,7 @@ def abs_url(cfg, path):
     return f'{cfg["site_url"]}/{path}'
 
 
-def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, body, ld, options, feed):
+def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, body, ld, options, feed, kind):
     """The page around a blog index or post. depth = folders below the site root."""
     up = "../" * depth
     u = ui(lang)
@@ -238,11 +238,11 @@ def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, b
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{canonical}">
-{alternates}<meta property="og:type" content="{"article" if ld[0]["@type"] == "BlogPosting" else "website"}">
+{alternates}<meta property="og:type" content="{kind}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{canonical}">
-<meta property="og:locale" content="{lang.replace("-", "_")}">
+<meta property="og:locale" content="{og_locale(cfg, lang)}">
 {f'<meta property="og:image" content="{abs_url(cfg, cfg["og_image"])}">' + chr(10) if cfg.get("og_image") else ""}<link rel="alternate" type="application/rss+xml" title="{esc(cfg["brand"])} {esc(u["blog"])}" href="{feed}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -275,7 +275,7 @@ def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, b
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-bottom">
-      <p class="copyright">Copyright © {datetime.date.today().year} {esc(cfg["owner"])}. {esc(u["rights"])}</p>
+      <p class="copyright">Copyright © <span id="year"></span> {esc(cfg["owner"])}. {esc(u["rights"])}</p>
       {lang_menu}
     </div>
   </div>
@@ -286,24 +286,37 @@ def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, b
 """
 
 
-def alternates_for(cfg, hrefs):
-    """hrefs: {lang: absolute url} of the same page in each language."""
-    if len(hrefs) < 2:
-        return ""
+def og_locale(cfg, lang):
+    return cfg.get("og_locale", {}).get(lang) or {"en": "en_US", "tr": "tr_TR"}.get(lang) or lang.replace("-", "_")
+
+
+def alt_pairs(cfg, hrefs):
+    """hrefs: {lang: absolute url} of the same page in each language -> [(hreflang, url)], x-default last."""
+    hl = cfg.get("hreflang") or (lambda l: l)
     xd = hrefs.get(cfg["default"]) or next(iter(hrefs.values()))
-    return "".join(f'<link rel="alternate" hreflang="{l}" href="{h}">\n' for l, h in hrefs.items()) + \
-        f'<link rel="alternate" hreflang="x-default" href="{xd}">\n'
+    return [(hl(l), h) for l, h in hrefs.items()] + [("x-default", xd)]
 
 
-def org(cfg):
-    o = {"@type": "Organization", "@id": f'{cfg["site_url"]}/#org', "name": cfg["owner"], "url": f'{cfg["site_url"]}/'}
+def alternates_for(cfg, hrefs):
+    return "".join(f'<link rel="alternate" hreflang="{l}" href="{h}">\n' for l, h in alt_pairs(cfg, hrefs))
+
+
+def org_id(cfg):
+    return cfg.get("org_id") or f'{cfg["site_url"]}/#org'
+
+
+def org_nodes(cfg):
+    """The publisher nodes every blog page carries (a site can pass its own in cfg["graph_nodes"])."""
+    if cfg.get("graph_nodes"):
+        return list(cfg["graph_nodes"])
+    o = {"@type": "Organization", "@id": org_id(cfg), "name": cfg["owner"], "url": f'{cfg["site_url"]}/'}
     if cfg.get("logo"):
         o["logo"] = abs_url(cfg, cfg["logo"])
-    return o
+    return [o]
 
 
-def crumbs_ld(items):
-    return {"@type": "BreadcrumbList", "itemListElement": [
+def crumbs_ld(items, id_):
+    return {"@type": "BreadcrumbList", "@id": id_, "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
 
 
@@ -322,18 +335,23 @@ def index_page(cfg, blog, lang):
     body = (f'<header class="blog-head"><h1>{esc(info["title"])}</h1><p class="blog-lead">{esc(info["description"])}</p></header>'
             f'<ol class="post-list">{rows}</ol>')
     ld = [
-        {"@type": "Blog", "@id": f"{canonical}#blog", "name": info["title"], "description": info["description"],
-         "url": canonical, "inLanguage": lang, "publisher": {"@id": f'{cfg["site_url"]}/#org'},
-         "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "url": f"{canonical}{p['path']}/",
-                       "datePublished": p["date"].isoformat()} for p in posts]},
-        org(cfg),
-        crumbs_ld([(cfg["name"], home_url), (u["blog"], canonical)]),
+        {"@type": "CollectionPage", "@id": f"{canonical}#webpage", "url": canonical, "name": info["title"],
+         "description": info["description"], "inLanguage": lang, "publisher": {"@id": org_id(cfg)},
+         "breadcrumb": {"@id": f"{canonical}#breadcrumb"},
+         "mainEntity": {"@type": "Blog", "@id": f"{canonical}#blog", "name": info["title"],
+                        "description": info["description"], "url": canonical, "inLanguage": lang,
+                        "publisher": {"@id": org_id(cfg)},
+                        "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "name": p["title"],
+                                      "url": f"{canonical}{p['path']}/", "datePublished": p["date"].isoformat()}
+                                     for p in posts]}},
+        *org_nodes(cfg),
+        crumbs_ld([(cfg["name"], home_url), (u["blog"], canonical)], f"{canonical}#breadcrumb"),
     ]
     up = "../" * depth
     options = [(l, up + f"{base(cfg, l)}blog/") for l in cfg["langs"] if l in blog]
     return shell(cfg, lang, depth, f'{info["title"]} — {cfg["name"]}', info["description"], canonical,
                  alternates_for(cfg, hrefs), [(cfg["name"], up + ("index.html" if lang == cfg["default"] else f"{lang}/index.html")), (u["blog"], None)],
-                 body, ld, options, "feed.xml")
+                 body, ld, options, "feed.xml", "website")
 
 
 def post_page(cfg, blog, post):
@@ -365,20 +383,24 @@ def post_page(cfg, blog, post):
             f'<a class="pill" href="{home}#{cfg["cta_anchor"]}">{esc(cta)}</a></div>{more}')
     words = len(plain(post["body"]).split())
     article = {
-        "@type": "BlogPosting", "@id": f"{canonical}#post", "headline": post["title"],
-        "description": post["description"], "url": canonical, "mainEntityOfPage": canonical,
+        "@type": "BlogPosting", "@id": f"{canonical}#post", "headline": post["title"], "name": post["title"],
+        "description": post["description"], "url": canonical, "mainEntityOfPage": {"@id": f"{canonical}#webpage"},
         "datePublished": post["date"].isoformat(), "dateModified": post["updated"].isoformat(),
-        "inLanguage": lang, "wordCount": words, "author": {"@id": f'{cfg["site_url"]}/#org'},
-        "publisher": {"@id": f'{cfg["site_url"]}/#org'}, "isPartOf": {"@id": f"{blog_url}#blog"},
+        "inLanguage": lang, "wordCount": words, "author": cfg.get("author") or {"@id": org_id(cfg)},
+        "publisher": {"@id": org_id(cfg)},
     }
     if cfg.get("og_image"):
         article["image"] = abs_url(cfg, cfg["og_image"])
-    ld = [article, org(cfg), crumbs_ld([(cfg["name"], abs_url(cfg, base(cfg, lang))),
-                                        (u["blog"], blog_url), (post["title"], canonical)])]
+    webpage = {"@type": "WebPage", "@id": f"{canonical}#webpage", "url": canonical, "name": post["title"],
+               "description": post["description"], "inLanguage": lang,
+               "breadcrumb": {"@id": f"{canonical}#breadcrumb"}, "mainEntity": article}
+    ld = [webpage, *org_nodes(cfg), crumbs_ld([(cfg["name"], abs_url(cfg, base(cfg, lang))),
+                                               (u["blog"], blog_url), (post["title"], canonical)],
+                                              f"{canonical}#breadcrumb")]
     options = [(l, up + f"{base(cfg, l)}blog/{same[l]['path']}/") for l in cfg["langs"] if l in same]
     return shell(cfg, lang, depth, f'{post["title"]} — {cfg["name"]}', post["description"], canonical,
                  alternates_for(cfg, hrefs), [(cfg["name"], home), (u["blog"], "../"), (post["title"], None)],
-                 body, ld, options, "../feed.xml")
+                 body, ld, options, "../feed.xml", "article")
 
 
 def feed(cfg, blog, lang):
@@ -395,28 +417,27 @@ def feed(cfg, blog, lang):
             f"{items}</channel></rss>\n")
 
 
-def sitemap(cfg, blog, home_langs):
-    def home(l):
-        return abs_url(cfg, base(cfg, l))
-
-    entries = []  # (url, lastmod or None, {lang: url})
-    homes = {l: home(l) for l in cfg["langs"] if l in home_langs}
-    entries += [(u, None, homes) for u in homes.values()]
+def entries(cfg, blog):
+    """Every blog page: [(url, lastmod date, [(hreflang, url)])], for a sitemap."""
+    out = []
     idx = {l: abs_url(cfg, f"{base(cfg, l)}blog/") for l in cfg["langs"] if l in blog}
-    entries += [(idx[l], blog[l]["posts"][0]["updated"], idx) for l in idx]
+    out += [(idx[l], blog[l]["posts"][0]["updated"], alt_pairs(cfg, idx)) for l in idx]
     slugs = sorted({p["slug"] for b in blog.values() for p in b["posts"]})
     for slug in slugs:
         same = {l: p for l in cfg["langs"] if l in blog for p in blog[l]["posts"] if p["slug"] == slug}
         hrefs = {l: abs_url(cfg, f"{base(cfg, l)}blog/{p['path']}/") for l, p in same.items()}
-        entries += [(hrefs[l], same[l]["updated"], hrefs) for l in same]
+        out += [(hrefs[l], same[l]["updated"], alt_pairs(cfg, hrefs)) for l in same]
+    return out
+
+
+def sitemap(cfg, blog, home_langs):
+    homes = {l: abs_url(cfg, base(cfg, l)) for l in cfg["langs"] if l in home_langs}
+    rows = [(u, None, alt_pairs(cfg, homes)) for u in homes.values()] + entries(cfg, blog)
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for url, lastmod, alts in entries:
+    for url, lastmod, alts in rows:
         out.append(f"<url><loc>{url}</loc>" + (f"<lastmod>{lastmod.isoformat()}</lastmod>" if lastmod else ""))
-        if len(alts) > 1:
-            xd = alts.get(cfg["default"]) or next(iter(alts.values()))
-            out += [f'<xhtml:link rel="alternate" hreflang="{l}" href="{h}"/>' for l, h in alts.items()]
-            out.append(f'<xhtml:link rel="alternate" hreflang="x-default" href="{xd}"/>')
+        out += [f'<xhtml:link rel="alternate" hreflang="{l}" href="{h}"/>' for l, h in alts]
         out.append("</url>")
     out.append("</urlset>")
     return "\n".join(out) + "\n"
@@ -427,9 +448,12 @@ def write(path, text):
     open(path, "w", encoding="utf-8").write(text)
 
 
-def build(cfg, home_langs):
+def build(cfg, home_langs, sitemap_files=True):
     """cfg: brand, name, owner, site_url, default, langs, rtl, icon, logo, favicon, og_image,
-    cta {lang: label}, cta_anchor, nav_label {lang: label}. home_langs: languages with a home page."""
+    cta {lang: label}, cta_anchor, nav_label {lang: label}; optional hreflang (function),
+    og_locale {lang: xx_XX}, org_id, graph_nodes, author. home_langs: languages with a home page.
+    With sitemap_files=False the site writes its own sitemap.xml and robots.txt and adds the
+    blog pages it gets back: [(url, lastmod date, [(hreflang, url)])]."""
     cfg = dict(cfg, site_url=cfg["site_url"].rstrip("/"))
     blog = load(cfg["langs"])
     for lang in cfg["langs"]:  # start clean: posts that were removed disappear
@@ -444,6 +468,8 @@ def build(cfg, home_langs):
         for post in blog[lang]["posts"]:
             write(f"{root}/{post['path']}/index.html", post_page(cfg, blog, post))
             count += 1
-    write("sitemap.xml", sitemap(cfg, blog, home_langs))
-    write("robots.txt", f"User-agent: *\nDisallow: /posts/\n\nSitemap: {cfg['site_url']}/sitemap.xml\n")
+    if sitemap_files:
+        write("sitemap.xml", sitemap(cfg, blog, home_langs))
+        write("robots.txt", f"User-agent: *\nDisallow: /posts/\n\nSitemap: {cfg['site_url']}/sitemap.xml\n")
     print(f"blog: {count} pages in {len(blog)} languages" + (f" ({', '.join(blog)})" if blog else ""))
+    return entries(cfg, blog)
