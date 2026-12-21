@@ -2548,7 +2548,7 @@
 <xhtml:link rel="alternate" hreflang="sw" href="https://firsatbul.dortkol.app/sw/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/"/>
 </url>
-<url><loc>https://firsatbul.dortkol.app/blog/</loc><lastmod>2026-12-20</lastmod>
+<url><loc>https://firsatbul.dortkol.app/blog/</loc><lastmod>2026-12-21</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/"/>
@@ -2563,7 +2563,7 @@
 <xhtml:link rel="alternate" hreflang="az" href="https://firsatbul.dortkol.app/az/blog/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/"/>
 </url>
-<url><loc>https://firsatbul.dortkol.app/tr/blog/</loc><lastmod>2026-12-20</lastmod>
+<url><loc>https://firsatbul.dortkol.app/tr/blog/</loc><lastmod>2026-12-21</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/"/>
@@ -2578,7 +2578,7 @@
 <xhtml:link rel="alternate" hreflang="az" href="https://firsatbul.dortkol.app/az/blog/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/"/>
 </url>
-<url><loc>https://firsatbul.dortkol.app/de/blog/</loc><lastmod>2026-12-20</lastmod>
+<url><loc>https://firsatbul.dortkol.app/de/blog/</loc><lastmod>2026-12-21</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/"/>
 <xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/"/>
@@ -2860,6 +2860,10 @@
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-immobilienpreise-entwicklung-verstehen/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-immobilienpreise-entwicklung-verstehen/"/>
 </url>
+<url><loc>https://firsatbul.dortkol.app/de/blog/de-kosten-nach-dem-kauf/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-kosten-nach-dem-kauf/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-kosten-nach-dem-kauf/"/>
+</url>
 <url><loc>https://firsatbul.dortkol.app/de/blog/de-maklerprovision-wer-zahlt/</loc><lastmod>2026-12-20</lastmod>
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-maklerprovision-wer-zahlt/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-maklerprovision-wer-zahlt/"/>
@@ -2867,6 +2871,10 @@
 <url><loc>https://firsatbul.dortkol.app/de/blog/de-mietpreisbremse-erklaert/</loc><lastmod>2026-12-20</lastmod>
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-mietpreisbremse-erklaert/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-mietpreisbremse-erklaert/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/de/blog/de-mietrendite-kaufpreisfaktor-amortisation/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-mietrendite-kaufpreisfaktor-amortisation/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-mietrendite-kaufpreisfaktor-amortisation/"/>
 </url>
 <url><loc>https://firsatbul.dortkol.app/de/blog/de-nebenkosten-beim-hauskauf/</loc><lastmod>2026-12-20</lastmod>
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-nebenkosten-beim-hauskauf/"/>
@@ -2876,13 +2884,57 @@
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-notartermin-beim-immobilienkauf/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-notartermin-beim-immobilienkauf/"/>
 </url>
+<url><loc>https://firsatbul.dortkol.app/de/blog/de-preisabschlag-ampelsystem/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-preisabschlag-ampelsystem/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-preisabschlag-ampelsystem/"/>
+</url>
 <url><loc>https://firsatbul.dortkol.app/de/blog/de-quadratmeterpreis-immobilienkauf-vergleichen/</loc><lastmod>2026-12-20</lastmod>
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-quadratmeterpreis-immobilienkauf-vergleichen/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-quadratmeterpreis-immobilienkauf-vergleichen/"/>
 </url>
+<url><loc>https://firsatbul.dortkol.app/de/blog/de-stadtteil-scorecard-mikrolage/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-stadtteil-scorecard-mikrolage/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-stadtteil-scorecard-mikrolage/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/de/blog/de-suchfilter-und-inserat-alarme/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-suchfilter-und-inserat-alarme/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-suchfilter-und-inserat-alarme/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/de/blog/de-verhandeln-mit-vergleichswerten/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-verhandeln-mit-vergleichswerten/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-verhandeln-mit-vergleichswerten/"/>
+</url>
 <url><loc>https://firsatbul.dortkol.app/de/blog/de-wohnung-kaufen-checkliste/</loc><lastmod>2026-12-20</lastmod>
 <xhtml:link rel="alternate" hreflang="de" href="https://firsatbul.dortkol.app/de/blog/de-wohnung-kaufen-checkliste/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/de/blog/de-wohnung-kaufen-checkliste/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/blog/en-cash-on-cash-and-payback/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/en-cash-on-cash-and-payback/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/en-cash-on-cash-and-payback/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/blog/en-days-on-market-price-cuts/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/en-days-on-market-price-cuts/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/en-days-on-market-price-cuts/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/blog/en-deal-alert-filters/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/en-deal-alert-filters/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/en-deal-alert-filters/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/blog/en-five-year-cost-of-a-cheap-house/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/en-five-year-cost-of-a-cheap-house/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/en-five-year-cost-of-a-cheap-house/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/blog/en-neighborhood-comparison-scorecard/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/en-neighborhood-comparison-scorecard/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/en-neighborhood-comparison-scorecard/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/blog/en-offer-checklist-from-comps/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/en-offer-checklist-from-comps/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/en-offer-checklist-from-comps/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/blog/en-price-per-square-meter-benchmark/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/en-price-per-square-meter-benchmark/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/en-price-per-square-meter-benchmark/"/>
 </url>
 <url><loc>https://firsatbul.dortkol.app/blog/is-a-listing-price-fair/</loc><lastmod>2026-12-20</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/is-a-listing-price-fair/"/>
@@ -3115,6 +3167,34 @@
 <url><loc>https://firsatbul.dortkol.app/blog/gb-stamp-duty-explained-for-home-buyers/</loc><lastmod>2026-12-20</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/gb-stamp-duty-explained-for-home-buyers/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/blog/gb-stamp-duty-explained-for-home-buyers/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/tr/blog/tr-deger-alti-ilan-bayraklari/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/tr-deger-alti-ilan-bayraklari/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/tr/blog/tr-deger-alti-ilan-bayraklari/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/tr/blog/tr-emsal-ile-pazarlik-listesi/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/tr-emsal-ile-pazarlik-listesi/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/tr/blog/tr-emsal-ile-pazarlik-listesi/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/tr/blog/tr-firsat-alarmi-filtreleri/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/tr-firsat-alarmi-filtreleri/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/tr/blog/tr-firsat-alarmi-filtreleri/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/tr/blog/tr-gizli-ev-alma-maliyetleri/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/tr-gizli-ev-alma-maliyetleri/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/tr/blog/tr-gizli-ev-alma-maliyetleri/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/tr/blog/tr-kira-getirisi-amortisman-suresi/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/tr-kira-getirisi-amortisman-suresi/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/tr/blog/tr-kira-getirisi-amortisman-suresi/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/tr/blog/tr-mahalle-karsilastirma-karti/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/tr-mahalle-karsilastirma-karti/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/tr/blog/tr-mahalle-karsilastirma-karti/"/>
+</url>
+<url><loc>https://firsatbul.dortkol.app/tr/blog/tr-metrekare-birim-fiyat-kiyaslama/</loc><lastmod>2026-12-21</lastmod>
+<xhtml:link rel="alternate" hreflang="tr" href="https://firsatbul.dortkol.app/tr/blog/tr-metrekare-birim-fiyat-kiyaslama/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://firsatbul.dortkol.app/tr/blog/tr-metrekare-birim-fiyat-kiyaslama/"/>
 </url>
 <url><loc>https://firsatbul.dortkol.app/blog/us-closing-costs-explained-for-buyers/</loc><lastmod>2026-12-20</lastmod>
 <xhtml:link rel="alternate" hreflang="en" href="https://firsatbul.dortkol.app/blog/us-closing-costs-explained-for-buyers/"/>
