@@ -140,10 +140,14 @@ def check(t, ref, lang):
 
 
 def url_for(lang, from_lang):
-    """Relative link from the page of from_lang to the page of lang."""
+    """Relative link from the page of from_lang to the page of lang.
+
+    Trailing-slash directory URLs (`./`, `tr/`, `../de/`). Never index.html:
+    that path is a second address for the same page.
+    """
     up = "" if from_lang == DEFAULT else "../"
-    # explicit index.html so links work on any static host (Vercel serves /tr/ too)
-    return up + ("index.html" if lang == DEFAULT else f"{lang}/index.html")
+    href = up + ("" if lang == DEFAULT else f"{lang}/")
+    return href or "./"
 
 
 def screens_for(lang):
@@ -171,7 +175,8 @@ def page(lang, t):
 
     alternates = ""
     if SITE_URL:
-        alternates = "".join(
+        canon = f"{SITE_URL}/" if lang == DEFAULT else f"{SITE_URL}/{lang}/"
+        alternates = f'<link rel="canonical" href="{canon}">\n' + "".join(
             f'<link rel="alternate" hreflang="{l}" href="{SITE_URL}/{"" if l == DEFAULT else l + "/"}">\n'
             for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/">\n'
 

@@ -42,5 +42,5 @@
     if (!pick && ok(spoken[0])) pick = spoken[0];
     for (var j = 0; j < browser.length && !pick; j++) if (ok(browser[j])) pick = browser[j];
   }
-  if (pick && pick !== "en") location.replace(pick + "/index.html" + location.hash);
+  if (pick && pick !== "en") location.replace(pick + "/" + location.hash);
 })();
