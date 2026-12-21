@@ -194,6 +194,8 @@ def plain(text):
 _FAQ_TITLES = {
     "frequently asked questions",
     "häufig gestellte fragen",
+    "sıkça sorulan sorular",
+    "sık sorulan sorular",
     "faq",
 }
 
