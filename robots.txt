@@ -2,3 +2,4 @@ User-agent: *
 Disallow: /posts/
 
 Sitemap: https://firsatbul.dortkol.app/sitemap.xml
+Sitemap: https://firsatbul.dortkol.app/video-sitemap.xml

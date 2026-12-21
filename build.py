@@ -11,6 +11,7 @@ with sitemap.xml and robots.txt. Run: python3 build.py
 import html, json, os, shutil, sys
 
 import blog
+import seo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
@@ -247,8 +248,7 @@ def page(lang, t):
 <link rel="icon" type="image/png" href="{a}assets/favicon-64.png">
 <link rel="apple-touch-icon" href="{a}assets/apple-touch-icon.png">
 <meta name="apple-itunes-app" content="app-id={site["apple_id"]}">
-<meta property="og:image" content="{a}assets/app-icon.png">
-{'<script src="lang.js"></script>' if lang == DEFAULT else ""}
+{seo.head_meta(site, SITE_URL, lang, "" if lang == DEFAULT else f"{lang}/", t)}{seo.home_ld(site, SITE_URL, lang, "" if lang == DEFAULT else f"{lang}/", t, LANGS, [f"assets/screens/{sl}/{n}.webp" for n in S["hero"]])}{'<script src="lang.js"></script>' if lang == DEFAULT else ""}
 </head>
 <body>
 <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
@@ -328,7 +328,7 @@ def page(lang, t):
     <p class="legal-note">{esc(f["note"])}</p>
     <div class="footer-cols">{footer_cols}</div>
     <div class="footer-bottom">
-      <p class="copyright">Copyright © <span id="year"></span> {esc(site["owner"])}. {esc(f["rights"])}{f' · <a href="blog/">{esc(blog.ui(lang)["blog"])}</a>' if lang in BLOG_LANGS else ""}</p>
+      <p class="copyright">Copyright © <span id="year"></span> {esc(site["owner"])}. {esc(f["rights"])}{f' · <a href="blog/">{esc(blog.ui(lang)["blog"])}</a>' if lang in BLOG_LANGS else ""}{f' · <a href="videos/">{esc(seo.ui(lang)["videos"])}</a>' if lang in VIDEO_LANGS else ""}</p>
       <label class="lang-select"><span class="sr-only">{esc(t["ui"]["language"])}</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.5 2.4 3.8 5.4 3.8 9s-1.3 6.6-3.8 9m0-18C9.5 5.4 8.2 8.4 8.2 12s1.3 6.6 3.8 9M3.5 9h17M3.5 15h17"/></svg>
         <select id="langSelect" aria-label="{esc(t["ui"]["language"])}">{langs_opts}</select>
@@ -351,11 +351,13 @@ def page(lang, t):
 
 
 BLOG_LANGS = set()
+VIDEO_LANGS = set()
 
 
 def main():
-    global BLOG_LANGS
+    global BLOG_LANGS, VIDEO_LANGS
     BLOG_LANGS = blog.langs(LANGS)
+    VIDEO_LANGS = seo.video_langs(LANGS)
     ref = load("tr")
     built, missing, texts = [], [], {}
     for lang in LANGS:
@@ -390,7 +392,7 @@ def main():
         js = js.replace("__TZ__", json.dumps(TZ, separators=(",", ":")))
         open(dst, "w", encoding="utf-8").write(js)
     print(f"built {len(built)} languages" + (f"; missing: {', '.join(missing)}" if missing else ""))
-    blog.build({
+    cfg = {
         "brand": site["brand"], "name": site["app_name"], "owner": site["owner"], "site_url": SITE_URL,
         "default": DEFAULT, "langs": LANGS, "rtl": RTL,
         "icon": "assets/app-icon-256.png", "logo": "assets/app-icon-256.png",
@@ -398,7 +400,10 @@ def main():
         "cta": {l: t["ui"]["download"] for l, t in texts.items()}, "cta_anchor": "indir",
         "nav_label": {l: t["ui"]["nav_label"] for l, t in texts.items()},
         "labels": {l: {"language": t["ui"]["language"], "rights": t["footer"]["rights"]} for l, t in texts.items()},
-    }, built)
+        "graph_nodes": [seo.org_node(site, SITE_URL)],
+    }
+    blog.build(cfg, built)
+    seo.build_videos(cfg, built)
 
 
 if __name__ == "__main__":

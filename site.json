@@ -24,5 +24,14 @@
     [["#ara", null], ["#kartlar", null], ["#daha", null]],
     [["https://cycletimenew.github.io/ev-firsat-bulucu-docs/support.html", null]],
     [["https://cycletimenew.github.io/ev-firsat-bulucu-docs/privacy.html", null], ["https://cycletimenew.github.io/ev-firsat-bulucu-docs/terms.html", null]]
-  ]
+  ],
+  "seo": {
+    "category": "LifestyleApplication",
+    "os": "iOS 16.4",
+    "youtube_channel": "UCKL9y99YGDhUttFAXqug6uA",
+    "same_as": [
+      "https://www.instagram.com/firsatbulapp/",
+      "https://www.youtube.com/channel/UCKL9y99YGDhUttFAXqug6uA"
+    ]
+  }
 }
