@@ -13,13 +13,15 @@
                              ---
                            then the text in Markdown (## and ### headings,
                            paragraphs, - and 1. lists, > quotes, **bold**,
-                           *italic*, [links](https://...), `code`).
+                           *italic*, [links](https://...), `code`, ---).
 
 Output, made by build.py: blog/ (English) and <lang>/blog/ with an index page,
 one folder per post and feed.xml (RSS), plus sitemap.xml and robots.txt for the
-whole site. A post dated in the future is published by the first build on or
-after its date. This file is the same in every Dörtkol site: change it in one
-and copy it to the others.
+whole site. Article pages carry BlogPosting and BreadcrumbList JSON-LD, and
+FAQPage JSON-LD when the post has an FAQ heading whose ### lines are questions.
+A post dated in the future is published by the first build on or after its
+date. This file is the same in every Dörtkol site: change it in one and copy
+it to the others.
 """
 import datetime, html, json, os, re, shutil
 
@@ -82,6 +84,8 @@ MONTHS = {
            "September", "October", "November", "December"],
     "tr": ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos",
            "Eylül", "Ekim", "Kasım", "Aralık"],
+    "de": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli",
+           "August", "September", "Oktober", "November", "Dezember"],
 }
 
 
@@ -99,11 +103,13 @@ def ui(lang, cfg=None):
 
 def nice_date(d, lang):
     m = MONTHS.get(lang)
+    if not m:
+        return d.isoformat()
     if lang == "en":
         return f"{m[d.month - 1]} {d.day}, {d.year}"
-    if m:
-        return f"{d.day} {m[d.month - 1]} {d.year}"
-    return d.isoformat()
+    if lang == "de":
+        return f"{d.day}. {m[d.month - 1]} {d.year}"
+    return f"{d.day} {m[d.month - 1]} {d.year}"
 
 
 # ---------- Markdown (the small subset posts use) ----------
@@ -147,6 +153,10 @@ def markdown(text):
         if not line:
             flush()
             continue
+        if line in ("---", "***", "___"):
+            flush()
+            out.append("<hr>")
+            continue
         h = re.match(r"(#{2,4})\s+(.*)", line)
         ul = re.match(r"[-*]\s+(.*)", line)
         ol = re.match(r"\d+[.)]\s+(.*)", line)
@@ -177,7 +187,58 @@ def markdown(text):
 def plain(text):
     """Markdown to plain text, for the feed and word counts."""
     t = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    t = re.sub(r"^---\s*$", "", t, flags=re.M)
     return re.sub(r"[#*`>]", "", t)
+
+
+_FAQ_TITLES = {
+    "frequently asked questions",
+    "häufig gestellte fragen",
+    "faq",
+}
+
+
+def _plain_inline(s):
+    s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
+    s = s.replace("**", "").replace("`", "")
+    s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def faq_pairs(text):
+    """(question, answer) pairs from ### lines under an FAQ heading."""
+    items, in_faq, question, buf = [], False, None, []
+
+    def flush():
+        nonlocal question, buf
+        if question and buf:
+            q, answer = _plain_inline(question), _plain_inline(" ".join(buf))
+            if q and answer:
+                items.append((q, answer))
+        question, buf = None, []
+
+    for raw in text.splitlines():
+        line = raw.strip()
+        if re.match(r"##(?!#)\s+", line):
+            flush()
+            title = re.sub(r"^##\s+", "", line).strip().casefold()
+            in_faq = title in _FAQ_TITLES
+            continue
+        if not in_faq:
+            continue
+        if line in ("---", "***", "___"):
+            flush()
+            in_faq = False
+            continue
+        h3 = re.match(r"###\s+(.*)", line)
+        if h3:
+            flush()
+            question = h3.group(1).strip()
+            continue
+        if question and line:
+            buf.append(line)
+    flush()
+    return items
 
 
 # ---------- Loading ----------
@@ -442,9 +503,18 @@ def post_page(cfg, blog, post):
     webpage = {"@type": "WebPage", "@id": f"{canonical}#webpage", "url": canonical, "name": post["title"],
                "description": post["description"], "inLanguage": lang,
                "breadcrumb": {"@id": f"{canonical}#breadcrumb"}, "mainEntity": article}
+    faqs = faq_pairs(post["body"])
+    if faqs:
+        webpage["hasPart"] = {"@id": f"{canonical}#faq"}
     ld = [webpage, *org_nodes(cfg), crumbs_ld([(cfg["name"], abs_url(cfg, base(cfg, lang))),
                                                (u["blog"], blog_url), (post["title"], canonical)],
                                               f"{canonical}#breadcrumb")]
+    if faqs:
+        ld.append({
+            "@type": "FAQPage", "@id": f"{canonical}#faq", "url": canonical, "inLanguage": lang,
+            "mainEntity": [{"@type": "Question", "name": q,
+                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs],
+        })
     options = [(l, up + f"{base(cfg, l)}blog/{same[l]['path']}/") for l in cfg["langs"] if l in same]
     return shell(cfg, lang, depth, f'{post["title"]} — {cfg["name"]}', post["description"], canonical,
                  alternates_for(cfg, hrefs), [(cfg["name"], home), (u["blog"], "../"), (post["title"], None)],
