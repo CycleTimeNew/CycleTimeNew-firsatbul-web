@@ -1,0 +1,80 @@
+---
+title: Baujahr und Erdbebensicherheit in der Türkei - was es verrät
+description: Wie sich die Erdbebenvorschriften in der Türkei verändert haben, warum das Baujahr nur ein grober Hinweis ist und wer ein Gebäude wirklich beurteilen kann.
+date: 2026-12-21
+slug: baujahr-und-erdbebensicherheit-tuerkei
+keywords: baujahr erdbebensicherheit türkei, erdbebenvorschriften türkei, wohnung kaufen türkei erdbeben, gebäude nach 2000 türkei
+section: Risiken und Prüfung
+draft: true
+---
+Das Baujahr eines Gebäudes gibt einen groben Hinweis darauf, nach welchen Erdbebenregeln es geplant worden sein könnte. Über das Verhalten des Gebäudes bei einem Erdbeben sagt es allein aber nichts Verlässliches. Zwei Häuser aus demselben Jahr können sich je nach Baugrund, Material, Ausführung, Bauaufsicht und späteren Umbauten stark unterscheiden. Den Zustand eines Gebäudes kann nur ein qualifizierter Bauingenieur oder eine dazu befugte Stelle wirklich beurteilen.
+
+Dieser Beitrag gibt einen allgemeinen Überblick über die Erdbebenvorschriften in der Türkei, erklärt, warum das Baujahr so viel Aufmerksamkeit bekommt, und zeigt, was du als Käufer tun kannst, auch aus dem Ausland. Ob ein bestimmtes Gebäude sicher oder unsicher ist, bewerten wir nicht.
+
+## Warum alle nach dem Baujahr fragen
+
+Die Türkei ist ein Erdbebenland. Das Marmara-Erdbeben von 1999 und die Erdbeben von 2023 mit Zentrum in Kahramanmaraş haben die öffentliche Aufmerksamkeit für die Bauweise von Gebäuden stark erhöht. Viele Suchende beginnen deshalb mit einem Filter wie "Baujahr nach 2000".
+
+Dafür gibt es eine nachvollziehbare Grundlage: Die Erdbebenvorschriften wurden im Lauf der Zeit überarbeitet, und auch die Bauaufsicht hat sich verändert. Das Jahr der Fertigstellung zeigt aber nicht, ob diese Regeln tatsächlich eingehalten wurden.
+
+## Kurze Geschichte der türkischen Erdbebenvorschriften
+
+Regeln für Gebäude in Erdbebengebieten gibt es in der Türkei schon lange, und sie wurden mehrfach grundlegend erneuert. Grob zusammengefasst:
+
+- Eine Ende der 1990er-Jahre in Kraft getretene Vorschrift, meist "Vorschrift von 1998" genannt, brachte detailliertere Regeln für Stahlbetonbauten.
+- 2007 wurde eine neue Erdbebenvorschrift veröffentlicht.
+- Die Türkische Gebäude-Erdbebenvorschrift wurde 2018 veröffentlicht und trat Anfang 2019 in Kraft. Sie wird zusammen mit einer aktualisierten Erdbebengefährdungskarte angewendet.
+
+Anfang der 2000er-Jahre wurde außerdem die Bauaufsicht neu geregelt. Ausführliche und aktuelle Informationen findest du bei offiziellen Stellen wie dem [türkischen Ministerium für Umwelt, Urbanisierung und Klimawandel](https://www.csb.gov.tr/).
+
+## Warum das Baujahr nur ein grober Hinweis ist
+
+Das Baujahr zeigt, welche Regeln damals galten. Den heutigen Zustand eines Gebäudes bestimmen aber viele weitere Faktoren:
+
+**Baugrund.** Der Boden kann selbst innerhalb eines Viertels unterschiedlich sein und beeinflusst stark, wie sich ein Gebäude bei einem Erdbeben verhält.
+
+**Ausführung und Material.** Ein Entwurf, der auf dem Papier den Regeln entsprach, heißt nicht, dass auch so gebaut wurde. Betonqualität und Bewehrung spielen eine große Rolle.
+
+**Spätere Umbauten.** Eingriffe in Stützen oder tragende Wände, aufgesetzte Stockwerke oder Umbauten in Ladenlokalen im Erdgeschoss können die Tragkonstruktion beeinflussen.
+
+**Instandhaltung.** Undichtigkeiten und Feuchtigkeit können mit der Zeit zu Korrosion der Bewehrung führen.
+
+Man kann also nicht sagen, dass ein neueres Gebäude immer besser und ein älteres immer schlechter ist. Das Baujahr ist der Anfang deiner Fragen, nicht das Ende.
+
+## Was du als Käufer tun kannst
+
+Wenn du eine Wohnung ernsthaft in Betracht ziehst, kannst du einiges tun, um mehr über das Gebäude zu erfahren.
+
+Frag Verkäufer oder Hausverwaltung nach Baugenehmigung, genehmigtem Bauplan und Nutzungsgenehmigung. Frag, ob es schon eine statische Untersuchung oder eine offizielle Risikobewertung gab. Achte auf den sichtbaren Zustand von Stützen und Trägern in Gemeinschaftsflächen, Tiefgarage und Keller, aber verwechsle deinen Eindruck nicht mit einer Bewertung.
+
+Der verlässlichste Schritt ist die Einschätzung eines unabhängigen, qualifizierten Bauingenieurs. Ist eine offizielle Risikobewertung nötig, wird sie von Einrichtungen durchgeführt, die das Ministerium dafür lizenziert hat; angestoßen wird sie in der Regel von den Eigentümern. Kaufst du aus dem Ausland, organisiere das über eine Vertrauensperson vor Ort oder deinen Anwalt, statt dich auf die Aussage des Verkäufers zu verlassen.
+
+Allgemeine Informationen zur Erdbebengefährdung einer Region bietet die Gefährdungskarte der türkischen Katastrophenschutzbehörde [AFAD](https://www.afad.gov.tr/). Sie zeigt die regionale Gefährdung, nicht den Zustand einzelner Gebäude.
+
+## Kurz zur Stadterneuerung
+
+2012 trat ein Gesetz zur Umgestaltung von Gebieten und Gebäuden mit Katastrophenrisiko in Kraft; in der Türkei ist das als *kentsel dönüşüm*, Stadterneuerung, bekannt. Eine Wohnung in einem Gebäude zu kaufen, das als riskant eingestuft wurde oder sich in diesem Prozess befindet, kann besondere rechtliche und finanzielle Folgen haben. Lass dich vor der Entscheidung von einem Anwalt und der zuständigen Gemeinde beraten. Dieser Beitrag ist keine Rechtsberatung.
+
+## Der Filter für das Gebäudealter in Fırsat Bul
+
+In Fırsat Bul gehört neben Bezirk, Zimmern und Budget auch das Gebäudealter zu deinen Suchkriterien. So kannst du die Suche auf einen bestimmten Bauzeitraum eingrenzen. Der geschätzte Marktwert ergibt sich aus dem Median-Preis pro m² ähnlicher Inserate im selben Bezirk; wie du ihn liest, steht in [Ist der Preis eines Wohnungsinserats fair](../ist-der-inseratspreis-fair/).
+
+Über das Verhalten eines Gebäudes bei einem Erdbeben trifft die App keinerlei Aussage. Das Gebäudealter stammt aus dem Inserat und hängt von den Angaben des Verkäufers ab. Die Daten sind statistische Schätzungen auf Basis von Inseratsdaten und keine Anlageberatung. Weitere Fragen für die Besichtigung findest du in der [Checkliste Wohnungskauf](../checkliste-wohnungskauf/), zur Nutzungsgenehmigung im Beitrag [iskan-Nutzungsgenehmigung](../iskan-nutzungsgenehmigung-tuerkei/).
+
+## Häufige Fragen
+
+### Sind Gebäude in der Türkei, die nach 2000 gebaut wurden, erdbebensicher?
+
+Das Baujahr allein sagt das nicht. Gebäude nach 2000 können unter neueren Regeln entstanden sein, aber Baugrund, Ausführung, Bauaufsicht und spätere Umbauten sind ebenso entscheidend. Frag zu einem konkreten Gebäude einen qualifizierten Bauingenieur.
+
+### Wann haben sich die Erdbebenvorschriften in der Türkei geändert?
+
+Grob gesagt wurden Ende der 1990er-Jahre, 2007 und zuletzt 2018 neue Vorschriften veröffentlicht. Die Türkische Gebäude-Erdbebenvorschrift trat Anfang 2019 in Kraft. Aktuelle Details findest du bei offiziellen Stellen.
+
+### Wie erfahre ich, ob ein Gebäude als riskant eingestuft ist?
+
+Offizielle Risikobewertungen führen vom Ministerium lizenzierte Einrichtungen durch. Frag Verkäufer, Hausverwaltung und Gemeinde, ob es eine Bewertung gibt, und hol die Einschätzung eines unabhängigen Bauingenieurs ein.
+
+### Zeigt Fırsat Bul, ob ein Gebäude erdbebensicher ist?
+
+Nein. In Fırsat Bul kannst du nach Gebäudealter filtern, aber die App bewertet nicht, wie sich ein Gebäude bei einem Erdbeben verhält.
