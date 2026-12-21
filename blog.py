@@ -319,11 +319,22 @@ def abs_url(cfg, path):
     return f'{cfg["site_url"]}/{path}'
 
 
+def home_rel(cfg, lang, up):
+    """Relative homepage link. `up` is '../' repeated for the current depth.
+
+    English at the site root is './'. Every other link is a trailing-slash
+    directory (`../`, `../../de/`), never index.html.
+    """
+    if lang == cfg["default"]:
+        return up or "./"
+    return f"{up}{lang}/"
+
+
 def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, body, ld, options, feed, kind):
     """The page around a blog index or post. depth = folders below the site root."""
     up = "../" * depth
     u = ui(lang, cfg)
-    home = up + ("index.html" if lang == cfg["default"] else f"{lang}/index.html")
+    home = home_rel(cfg, lang, up)
     blog_home = up + base(cfg, lang) + "blog/"
     cta = cfg["cta"].get(lang) or cfg["cta"].get("en")
     icon = f'<img src="{up}{cfg["icon"]}" width="28" height="28" alt="" class="sn-icon">' if cfg.get("icon") else ""
@@ -459,7 +470,7 @@ def index_page(cfg, blog, lang):
     up = "../" * depth
     options = [(l, up + f"{base(cfg, l)}blog/") for l in cfg["langs"] if l in blog]
     return shell(cfg, lang, depth, info["page_title"], info["description"], canonical,
-                 alternates_for(cfg, hrefs), [(cfg["name"], up + ("index.html" if lang == cfg["default"] else f"{lang}/index.html")), (u["blog"], None)],
+                 alternates_for(cfg, hrefs), [(cfg["name"], home_rel(cfg, lang, up)), (u["blog"], None)],
                  body, ld, options, "feed.xml", "website")
 
 
@@ -483,7 +494,7 @@ def post_page(cfg, blog, post):
     if post["updated"] > post["date"]:
         when += f' · {esc(u["updated"])}: <time datetime="{post["updated"].isoformat()}">{nice_date(post["updated"], lang)}</time>'
     cta = cfg["cta"].get(lang) or cfg["cta"].get("en")
-    home = up + ("index.html" if lang == cfg["default"] else f"{lang}/index.html")
+    home = home_rel(cfg, lang, up)
     icon = f'<img src="{up}{cfg["icon"]}" width="56" height="56" alt="">' if cfg.get("icon") else ""
     body = (f'<article class="post"><header class="post-head"><p class="post-date">{when}</p>'
             f'<h1>{esc(post["title"])}</h1><p class="post-lead">{esc(post["description"])}</p></header>'
