@@ -378,7 +378,7 @@ def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, b
 <nav class="global-nav" aria-label="{esc(cfg["nav_label"].get(lang) or cfg["nav_label"]["en"])}">
   <div class="gn-inner">
     <a href="{home}" class="gn-brand">{esc(cfg["brand"])}</a>
-    <a href="{blog_home}">{esc(u["blog"])}</a>
+    <a href="{blog_home}" class="gn-blog">{esc(u["blog"])}</a>
   </div>
 </nav>
 
