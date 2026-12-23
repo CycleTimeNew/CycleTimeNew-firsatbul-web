@@ -170,8 +170,9 @@ details p { padding: 0 40px 24px 0; color: var(--ink-80); }
   .card-grid { grid-template-columns: repeat(2, 1fr); max-width: 640px; }
 }
 @media (max-width: 833px) {
-  .global-nav a:not(.gn-brand) { display: none; }
+  .global-nav a:not(.gn-brand):not(.gn-blog) { display: none; }
   .gn-inner { justify-content: center; }
+  .global-nav .gn-blog { margin-inline-start: auto; }   /* phones: brand left, Blog right */
   .split { grid-template-columns: 1fr; gap: 48px; text-align: center; }
   .split > * { max-width: 560px; justify-self: center !important; }
   .split.reverse .split-copy { order: 0; }

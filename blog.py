@@ -17,12 +17,8 @@
 
 Output, made by build.py: blog/ (English) and <lang>/blog/ with an index page,
 one folder per post and feed.xml (RSS), plus sitemap.xml and robots.txt for the
-whole site. Every URL in JSON-LD, canonicals and the sitemap is a trailing-slash
-path (never index.html). Index pages carry CollectionPage, ItemList, Blog,
-Organization, WebSite and BreadcrumbList JSON-LD. Article pages carry
-BlogPosting (Google Article fields), WebPage, Organization, WebSite and
-BreadcrumbList, plus FAQPage when the post has an FAQ heading whose ### lines
-are questions.
+whole site. Article pages carry BlogPosting and BreadcrumbList JSON-LD, and
+FAQPage JSON-LD when the post has an FAQ heading whose ### lines are questions.
 A post dated in the future is published by the first build on or after its
 date. This file is the same in every Dörtkol site: change it in one and copy
 it to the others.
@@ -268,6 +264,8 @@ def front(path):
     meta["slug_url"] = meta.pop("slug", "")
     if meta["slug_url"] and not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", meta["slug_url"]):
         raise ValueError(f"{path}: slug may use only a-z, 0-9 and -")
+    meta["keywords"] = [k.strip() for k in meta.get("keywords", "").split(",") if k.strip()]
+    meta["section"] = meta.get("section", "")
     meta["body"] = m.group(2).strip()
     return meta
 
@@ -299,6 +297,8 @@ def load(langs):
                     continue
                 post["slug"], post["lang"] = slug, lang  # slug: the folder, same in every language
                 post["path"] = post.get("slug_url") or slug   # address in this language
+                cover = f"assets/blog/{slug}-{lang}.png"   # made by make_blog_images.py, if at all
+                post["image"] = cover if os.path.isfile(cover) else ""
                 posts.append(post)
             paths = [p["path"] for p in posts]
             if len(paths) != len(set(paths)):
@@ -336,7 +336,7 @@ def home_rel(cfg, lang, up):
     return f"{up}{lang}/"
 
 
-def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, body, ld, options, feed, kind):
+def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, body, ld, options, feed, kind, image=""):
     """The page around a blog index or post. depth = folders below the site root."""
     up = "../" * depth
     u = ui(lang, cfg)
@@ -352,8 +352,6 @@ def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, b
         lang_menu = (f'<label class="lang-select"><span class="sr-only">{esc(u["language"])}</span>'
                      '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.5 2.4 3.8 5.4 3.8 9s-1.3 6.6-3.8 9m0-18C9.5 5.4 8.2 8.4 8.2 12s1.3 6.6 3.8 9M3.5 9h17M3.5 15h17"/></svg>'
                      f'<select id="langSelect" aria-label="{esc(u["language"])}">{langs_opts}</select></label>')
-    og_path = asset_path(cfg.get("og_image"))
-    og_meta = f'<meta property="og:image" content="{abs_url(cfg, og_path)}">\n' if og_path else ""
     sep = "›"  # a mirrored character: the browser shows ‹ in right-to-left pages
     trail = f' <span aria-hidden="true">{sep}</span> '.join(
         f'<a href="{href}">{esc(name)}</a>' if href else f'<span aria-current="page">{esc(name)}</span>'
@@ -371,20 +369,20 @@ def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, b
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:locale" content="{og_locale(cfg, lang)}">
-{og_meta}<link rel="alternate" type="application/rss+xml" title="{esc(cfg["brand"])} {esc(u["blog"])}" href="{feed}">
+{og_image_tags(cfg, image)}<link rel="alternate" type="application/rss+xml" title="{esc(cfg["brand"])} {esc(u["blog"])}" href="{feed}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{up}styles.css">
 <link rel="stylesheet" href="{up}blog.css">
 <link rel="icon" href="{up}{cfg["favicon"]}">
-<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False).replace("<", "\\u003c")}</script>
+<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False)}</script>
 </head>
 <body class="blog-page">
 <nav class="global-nav" aria-label="{esc(cfg["nav_label"].get(lang) or cfg["nav_label"]["en"])}">
   <div class="gn-inner">
     <a href="{home}" class="gn-brand">{esc(cfg["brand"])}</a>
-    <a href="{blog_home}">{esc(u["blog"])}</a>
+    <a href="{blog_home}" class="gn-blog">{esc(u["blog"])}</a>
   </div>
 </nav>
 
@@ -414,87 +412,12 @@ def shell(cfg, lang, depth, title, description, canonical, alternates, crumbs, b
 """
 
 
-def asset_path(value):
-    """A site asset given as a path string or {url/path, width, height}."""
-    if isinstance(value, dict):
-        return value.get("url") or value.get("path") or ""
-    return value or ""
-
-
-def media_node(cfg, value, id_=None):
-    """ImageObject for a real file in the repo. Width and height are included only when known."""
-    if not value:
-        return None
-    if isinstance(value, str):
-        path, width, height = value, None, None
-    else:
-        path = asset_path(value)
-        width, height = value.get("width"), value.get("height")
-    if not path:
-        return None
-    url = path if path.startswith("http") else abs_url(cfg, path)
-    node = {"@type": "ImageObject", "url": url, "contentUrl": url}
-    if width:
-        node["width"] = int(width)
-    if height:
-        node["height"] = int(height)
-    if id_:
-        node["@id"] = id_
-    return node
-
-
-def person_node(raw):
-    """A Person. None when the site did not name one — never a placeholder."""
-    if not raw:
-        return None
-    if isinstance(raw, str):
-        return {"@type": "Person", "name": raw}
-    if not raw.get("name"):
-        return None
-    node = {"@type": "Person", "name": raw["name"]}
-    if raw.get("@id"):
-        node["@id"] = raw["@id"]
-    if raw.get("url"):
-        node["url"] = raw["url"]
-    return node
-
-
-def author_node(cfg):
-    return person_node(cfg.get("author") or cfg.get("founder")) or {"@id": org_id(cfg)}
-
-
-def logo_node(cfg):
-    return media_node(cfg, cfg.get("logo"), f'{cfg["site_url"]}/#logo')
-
-
-def publisher_node(cfg):
-    """Organization with the logo inline, as Article rich results read it."""
-    node = {
-        "@type": "Organization",
-        "@id": org_id(cfg),
-        "name": cfg.get("org_name") or cfg.get("brand") or cfg["owner"],
-        "url": f'{cfg["site_url"]}/',
-    }
-    logo = logo_node(cfg)
-    if logo:
-        node["logo"] = logo
-    return node
-
-
-def website_node(cfg, lang, description=""):
-    home = abs_url(cfg, base(cfg, lang))
-    desc = description or (cfg.get("descriptions") or {}).get(lang) or ""
-    node = {
-        "@type": "WebSite",
-        "@id": f"{home}#website",
-        "name": cfg["name"],
-        "url": home,
-        "inLanguage": lang,
-        "publisher": {"@id": org_id(cfg)},
-    }
-    if desc:
-        node["description"] = desc
-    return node
+def og_image_tags(cfg, image):
+    if image:
+        return (f'<meta property="og:image" content="{abs_url(cfg, image)}">\n'
+                '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+                '<meta name="twitter:card" content="summary_large_image">\n')
+    return f'<meta property="og:image" content="{abs_url(cfg, cfg["og_image"])}">\n' if cfg.get("og_image") else ""
 
 
 def og_locale(cfg, lang):
@@ -520,11 +443,46 @@ def org_nodes(cfg):
     """The publisher nodes every blog page carries (a site can pass its own in cfg["graph_nodes"])."""
     if cfg.get("graph_nodes"):
         return list(cfg["graph_nodes"])
-    org = publisher_node(cfg)
-    founder = person_node(cfg.get("founder"))
-    if founder:
-        org["founder"] = founder
-    return [org]
+    o = {"@type": "Organization", "@id": org_id(cfg), "name": cfg.get("brand") or cfg["owner"], "url": f'{cfg["site_url"]}/'}
+    if cfg.get("logo"):
+        o["logo"] = abs_url(cfg, cfg["logo"])
+    return [o]
+
+
+def website_node(cfg):
+    """Same WebSite @id and fields as the homepage graph, so pages do not disagree."""
+    url = cfg["site_url"]
+    node = {"@type": "WebSite", "@id": f"{url}/#website", "name": cfg.get("brand") or cfg["name"],
+            "url": f"{url}/", "inLanguage": list(cfg["langs"]), "publisher": {"@id": org_id(cfg)}}
+    if cfg.get("site_description"):
+        node["description"] = cfg["site_description"]
+    return node
+
+
+def author_node(cfg):
+    for node in cfg.get("graph_nodes") or []:
+        if isinstance(node, dict) and node.get("founder"):
+            return node["founder"]
+    return cfg.get("author") or {"@id": org_id(cfg)}
+
+
+def publisher_node(cfg):
+    """Publisher with the same @id as the Organization node, plus the fields Article markup reads."""
+    for node in cfg.get("graph_nodes") or []:
+        if isinstance(node, dict) and node.get("@id") == org_id(cfg):
+            pub = {"@type": "Organization", "@id": node["@id"], "name": node["name"], "url": node["url"]}
+            if node.get("logo"):
+                pub["logo"] = node["logo"]
+            return pub
+    return {"@id": org_id(cfg)}
+
+
+def image_node(cfg, path, width=None, height=None):
+    url = abs_url(cfg, path)
+    node = {"@type": "ImageObject", "url": url, "contentUrl": url}
+    if width and height:
+        node["width"], node["height"] = int(width), int(height)
+    return node
 
 
 def crumbs_ld(items, id_):
@@ -546,43 +504,23 @@ def index_page(cfg, blog, lang):
         for p in posts)
     body = (f'<header class="blog-head"><h1>{esc(info["title"])}</h1><p class="blog-lead">{esc(info["description"])}</p></header>'
             f'<ol class="post-list">{rows}</ol>')
-    image = media_node(cfg, cfg.get("og_image") or cfg.get("logo"))
-    website = website_node(cfg, lang)
-    if "description" not in website:
-        website["description"] = info["description"]
-    author = author_node(cfg)
-    elements = []
-    for i, p in enumerate(posts, 1):
-        post_url = f"{canonical}{p['path']}/"
-        item = {
-            "@type": "BlogPosting", "@id": f"{post_url}#post", "headline": p["title"], "name": p["title"],
-            "description": p["description"], "url": post_url, "inLanguage": lang,
-            "datePublished": p["date"].isoformat(), "dateModified": p["updated"].isoformat(),
-            "author": author, "mainEntityOfPage": post_url,
-        }
-        if image:
-            item["image"] = image["url"]
-        elements.append({"@type": "ListItem", "position": i, "name": p["title"], "url": post_url, "item": item})
-    item_list = {
-        "@type": "ItemList", "@id": f"{canonical}#itemlist", "name": info["title"],
-        "numberOfItems": len(posts), "itemListOrder": "https://schema.org/ItemListOrderDescending",
-        "itemListElement": elements,
-    }
-    blog_node = {
-        "@type": "Blog", "@id": f"{canonical}#blog", "name": info["title"], "description": info["description"],
-        "url": canonical, "inLanguage": lang, "publisher": {"@id": org_id(cfg)},
-        "blogPost": [{"@id": f"{canonical}{p['path']}/#post"} for p in posts],
-    }
-    collection = {
-        "@type": "CollectionPage", "@id": f"{canonical}#webpage", "url": canonical, "name": info["title"],
-        "description": info["description"], "inLanguage": lang, "isPartOf": {"@id": website["@id"]},
-        "publisher": {"@id": org_id(cfg)}, "breadcrumb": {"@id": f"{canonical}#breadcrumb"},
-        "mainEntity": {"@id": item_list["@id"]},
-    }
-    if image:
-        collection["primaryImageOfPage"] = image
     ld = [
-        collection, item_list, blog_node, website, *org_nodes(cfg),
+        {"@type": "CollectionPage", "@id": f"{canonical}#webpage", "url": canonical, "name": info["title"],
+         "description": info["description"], "inLanguage": lang, "isPartOf": {"@id": website_node(cfg)["@id"]},
+         "publisher": {"@id": org_id(cfg)},
+         "breadcrumb": {"@id": f"{canonical}#breadcrumb"},
+         "mainEntity": {"@type": "Blog", "@id": f"{canonical}#blog", "name": info["title"],
+                        "description": info["description"], "url": canonical, "inLanguage": lang,
+                        "publisher": {"@id": org_id(cfg)},
+                        "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "name": p["title"],
+                                      "url": f"{canonical}{p['path']}/", "datePublished": p["date"].isoformat()}
+                                     for p in posts]}},
+        {"@type": "ItemList", "@id": f"{canonical}#itemlist", "name": info["title"],
+         "numberOfItems": len(posts), "itemListOrder": "https://schema.org/ItemListOrderDescending",
+         "itemListElement": [{"@type": "ListItem", "position": i, "name": p["title"],
+                              "url": f"{canonical}{p['path']}/"} for i, p in enumerate(posts, 1)]},
+        website_node(cfg),
+        *org_nodes(cfg),
         crumbs_ld([(cfg["name"], home_url), (u["blog"], canonical)], f"{canonical}#breadcrumb"),
     ]
     up = "../" * depth
@@ -590,6 +528,13 @@ def index_page(cfg, blog, lang):
     return shell(cfg, lang, depth, info["page_title"], info["description"], canonical,
                  alternates_for(cfg, hrefs), [(cfg["name"], home_rel(cfg, lang, up)), (u["blog"], None)],
                  body, ld, options, "feed.xml", "website")
+
+
+def live_links(body, posts):
+    """A link to a sibling post that is not published (a draft, a future date) becomes plain text until it is."""
+    live = {p["path"] for p in posts}
+    return re.sub(r"\[([^\]]+)\]\(\.\./([a-z0-9-]+)/?\)",
+                  lambda m: m.group(0) if m.group(2) in live else m.group(1), body)
 
 
 def post_page(cfg, blog, post):
@@ -602,13 +547,17 @@ def post_page(cfg, blog, post):
     same = {l: next((p for p in blog[l]["posts"] if p["slug"] == slug), None) for l in blog}
     same = {l: p for l, p in same.items() if p}
     hrefs = {l: abs_url(cfg, f"{base(cfg, l)}blog/{p['path']}/") for l, p in same.items()}
-    others = [p for p in blog[lang]["posts"] if p["slug"] != slug][:3]
+    rest = [p for p in blog[lang]["posts"] if p["slug"] != slug]
+    others = ([p for p in rest if post["section"] and p["section"] == post["section"]]
+              + [p for p in rest if not (post["section"] and p["section"] == post["section"])])[:4]
     more = ""
     if others:
         more = (f'<aside class="more-posts"><h2>{esc(u["more"])}</h2><ul>' + "".join(
             f'<li><a href="../{p["path"]}/">{esc(p["title"])}</a><time datetime="{p["date"].isoformat()}">{nice_date(p["date"], lang)}</time></li>'
             for p in others) + "</ul></aside>")
     when = f'<time datetime="{post["date"].isoformat()}">{nice_date(post["date"], lang)}</time>'
+    if post["section"]:
+        when = f'<span class="post-section">{esc(post["section"])}</span> · ' + when
     if post["updated"] > post["date"]:
         when += f' · {esc(u["updated"])}: <time datetime="{post["updated"].isoformat()}">{nice_date(post["updated"], lang)}</time>'
     cta = cfg["cta"].get(lang) or cfg["cta"].get("en")
@@ -616,38 +565,40 @@ def post_page(cfg, blog, post):
     icon = f'<img src="{up}{cfg["icon"]}" width="56" height="56" alt="">' if cfg.get("icon") else ""
     body = (f'<article class="post"><header class="post-head"><p class="post-date">{when}</p>'
             f'<h1>{esc(post["title"])}</h1><p class="post-lead">{esc(post["description"])}</p></header>'
-            f'<div class="prose">{markdown(post["body"])}</div></article>'
+            f'<div class="prose">{markdown(live_links(post["body"], blog[lang]["posts"]))}</div></article>'
             f'<div class="post-cta">{icon}<p><strong>{esc(cfg["name"])}</strong></p>'
             f'<a class="pill" href="{home}#{cfg["cta_anchor"]}">{esc(cta)}</a></div>{more}')
     words = len(plain(post["body"]).split())
-    image = media_node(cfg, cfg.get("og_image") or cfg.get("logo"))
     article = {
         "@type": "BlogPosting", "@id": f"{canonical}#post", "headline": post["title"], "name": post["title"],
         "description": post["description"], "url": canonical,
         "mainEntityOfPage": {"@type": "WebPage", "@id": f"{canonical}#webpage"},
         "datePublished": post["date"].isoformat(), "dateModified": post["updated"].isoformat(),
-        "inLanguage": lang, "wordCount": words, "author": author_node(cfg), "publisher": publisher_node(cfg),
+        "inLanguage": lang, "wordCount": words, "author": author_node(cfg),
+        "publisher": publisher_node(cfg),
     }
-    if image:
-        article["image"] = [image]
-    section = (post.get("category") or "").replace("-", " ").strip()
-    if section:
-        article["articleSection"] = section
-    if post.get("trend_keyword"):
-        article["keywords"] = post["trend_keyword"]
+    if post["image"]:
+        article["image"] = image_node(cfg, post["image"], 1200, 630)
+    else:
+        logo = next((n.get("logo") for n in (cfg.get("graph_nodes") or []) if isinstance(n, dict) and n.get("logo")), None)
+        if logo:
+            article["image"] = logo
+        elif cfg.get("og_image"):
+            article["image"] = image_node(cfg, cfg["og_image"])
+    if post["section"]:
+        article["articleSection"] = post["section"]
+    if post["keywords"]:
+        article["keywords"] = ", ".join(post["keywords"])
     webpage = {"@type": "WebPage", "@id": f"{canonical}#webpage", "url": canonical, "name": post["title"],
                "description": post["description"], "inLanguage": lang,
-               "isPartOf": {"@id": f"{abs_url(cfg, base(cfg, lang))}#website"},
+               "isPartOf": {"@id": website_node(cfg)["@id"]},
                "breadcrumb": {"@id": f"{canonical}#breadcrumb"}, "mainEntity": article}
-    if image:
-        webpage["primaryImageOfPage"] = image
+    if article.get("image"):
+        webpage["primaryImageOfPage"] = article["image"]
     faqs = faq_pairs(post["body"])
     if faqs:
         webpage["hasPart"] = {"@id": f"{canonical}#faq"}
-    website = website_node(cfg, lang)
-    if "description" not in website:
-        website["description"] = blog[lang]["info"]["description"]
-    ld = [webpage, website, *org_nodes(cfg),
+    ld = [webpage, website_node(cfg), *org_nodes(cfg),
           crumbs_ld([(cfg["name"], abs_url(cfg, base(cfg, lang))),
                      (u["blog"], blog_url), (post["title"], canonical)],
                     f"{canonical}#breadcrumb")]
@@ -660,7 +611,7 @@ def post_page(cfg, blog, post):
     options = [(l, up + f"{base(cfg, l)}blog/{same[l]['path']}/") for l in cfg["langs"] if l in same]
     return shell(cfg, lang, depth, f'{post["title"]} — {cfg["name"]}', post["description"], canonical,
                  alternates_for(cfg, hrefs), [(cfg["name"], home), (u["blog"], "../"), (post["title"], None)],
-                 body, ld, options, "../feed.xml", "article")
+                 body, ld, options, "../feed.xml", "article", post["image"])
 
 
 def feed(cfg, blog, lang):
@@ -711,9 +662,7 @@ def write(path, text):
 def build(cfg, home_langs, sitemap_files=True):
     """cfg: brand, name, owner, site_url, default, langs, rtl, icon, logo, favicon, og_image,
     cta {lang: label}, cta_anchor, nav_label {lang: label}; optional hreflang (function),
-    og_locale {lang: xx_XX}, org_id, graph_nodes, author, founder, org_name,
-    descriptions {lang: text}. logo and og_image may be a path or {url, width, height}.
-    home_langs: languages with a home page.
+    og_locale {lang: xx_XX}, org_id, graph_nodes, author. home_langs: languages with a home page.
     With sitemap_files=False the site writes its own sitemap.xml and robots.txt and adds the
     blog pages it gets back: [(url, lastmod date, [(hreflang, url)])]."""
     cfg = dict(cfg, site_url=cfg["site_url"].rstrip("/"))

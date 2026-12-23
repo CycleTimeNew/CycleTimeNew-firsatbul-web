@@ -26,5 +26,9 @@ https://firsatbul.dortkol.app (Vercel projesi `firsatbul-web`, her push otomatik
 ## Blog
 - Yazılar `posts/<klasör>/<dil>.md` dosyalarındadır; her dil ayrı dosyadır. Bir yazı yalnızca dosyası olan dillerde yayımlanır.
 - Dosyanın başındaki bilgiler: `title`, `description`, `date` (YYYY-AA-GG), isteğe bağlı `updated`, `slug` (o dildeki adres; yoksa klasör adı) ve `draft: true` (yayımlanmaz). Tarihi ileride olan yazı, o tarihten sonraki ilk derlemede yayımlanır.
-- Bir dilde blog açmak için `posts/blog.json` içine o dilin başlığını ve açıklamasını ekle.
+- İsteğe bağlı iki alan daha: `keywords` (virgülle ayrılmış arama ifadeleri; yapısal verideki `keywords`) ve `section` (kategori adı; yazının üstünde görünür, yapısal verideki `articleSection`, ve "Diğer yazılar" listesinde önce aynı kategoridekiler gelir).
+- Bir dilin blogu, o dilde ilk yazı olduğunda kendiliğinden açılır. Başlığı ve açıklamayı değiştirmek istersen `posts/blog.json` içine o dili ekle.
+- Henüz yayımlanmamış bir yazıya (`draft: true` ya da ileri tarihli) verilen `../adres/` bağlantısı düz yazı olarak görünür; o yazı yayımlanınca bağlantı kendiliğinden açılır.
+- Kapak görselleri: yazı ekledikten ya da başlığını değiştirdikten sonra `python3 make_blog_images.py` çalıştır. Her yazı için `assets/blog/<klasör>-<dil>.png` (1200×630) üretir; bu görsel paylaşım önizlemesinde (og:image) ve yapısal verideki `image` alanında kullanılır. Görsel olmayan diller uygulama simgesine düşer.
+- `posts/` klasörü ve `make_blog_images.py` sitede yayımlanmaz (`.vercelignore`).
 - `python3 build.py` blog sayfalarını (`blog/`, `<dil>/blog/`), RSS (`feed.xml`), `sitemap.xml` ve `robots.txt` dosyalarını da üretir. `blog.py`, `blog.css` ve `blog.js` beş Dörtkol sitesinde aynıdır; birinde değiştirip diğerlerine kopyala.

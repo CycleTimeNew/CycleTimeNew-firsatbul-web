@@ -6,13 +6,12 @@
 
 Output: index.html (English, x-default; redirects to the visitor's language)
 and <lang>/index.html for every other language, then the blog (see blog.py)
-with sitemap.xml and robots.txt. Each homepage carries one JSON-LD @graph
-(Organization, WebSite, MobileApplication, WebPage, BreadcrumbList, FAQPage).
-Run: python3 build.py
+with sitemap.xml and robots.txt. Run: python3 build.py
 """
-import html, json, os, shutil, struct, sys
+import html, json, os, shutil, sys
 
 import blog
+import seo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
@@ -141,209 +140,6 @@ def check(t, ref, lang):
     walk(t, ref, "")
 
 
-# The only person named by the product: founder of Fırsat Bul, and the author of the site.
-FOUNDER = {
-    "@type": "Person",
-    "@id": "https://dortkol.app/#fatih-selim-dortkol",
-    "name": "Fatih Selim Dörtkol",
-    "url": "https://dortkol.app/",
-}
-
-
-def image_size(rel):
-    """Pixel size of a PNG or WebP in the repo, or (None, None) when it can't be read."""
-    path = rel if os.path.isabs(rel) else os.path.join(ROOT, rel)
-    try:
-        data = open(path, "rb").read(32)
-    except OSError:
-        return None, None
-    if data[:8] == b"\x89PNG\r\n\x1a\n" and len(data) >= 24:
-        return struct.unpack(">II", data[16:24])
-    if len(data) >= 30 and data[:4] == b"RIFF" and data[8:12] == b"WEBP":
-        if data[12:16] == b"VP8X":
-            return 1 + int.from_bytes(data[24:27], "little"), 1 + int.from_bytes(data[27:30], "little")
-        if data[12:16] == b"VP8L":
-            b0, b1, b2, b3 = data[21:25]
-            return (1 + (((b1 & 0x3F) << 8) | b0),
-                    1 + (((b3 & 0x0F) << 10) | (b2 << 2) | ((b1 & 0xC0) >> 6)))
-        if data[12:16] == b"VP8 ":
-            w, h = struct.unpack("<HH", data[26:30])
-            return int(w), int(h)
-    return None, None
-
-
-_image_cache = {}
-
-
-def image_node(rel, id_=None, caption=None):
-    """ImageObject pointing at a file that exists in this repo. Absolute URL, no index.html."""
-    url = f"{SITE_URL}/{rel.lstrip('/')}"
-    if rel not in _image_cache:
-        _image_cache[rel] = image_size(rel)
-    width, height = _image_cache[rel]
-    node = {"@type": "ImageObject", "url": url, "contentUrl": url}
-    if id_:
-        node["@id"] = id_
-    if width and height:
-        node["width"] = int(width)
-        node["height"] = int(height)
-    if caption:
-        node["caption"] = caption
-    return node
-
-
-def asset_meta(rel):
-    """{url, width, height} for blog.py. Dimensions come from the file, not a guess."""
-    width, height = image_size(rel)
-    meta = {"url": rel}
-    if width and height:
-        meta["width"] = int(width)
-        meta["height"] = int(height)
-    return meta
-
-
-def page_url(lang):
-    return f"{SITE_URL}/" if lang == DEFAULT else f"{SITE_URL}/{lang}/"
-
-
-def feature_list(t):
-    """Feature lines taken from the headings and paragraphs the homepage actually shows."""
-    items = [f"{title} {body}".strip() for title, body in t["s1"]["steps"]]
-    items.append(f"{t['s2']['h']} {t['s2']['p']}".strip())
-    items.append(f"{t['duo1']['h']} {t['duo1']['p']}".strip())
-    items.append(f"{t['duo2']['h']} {t['duo2']['p']}".strip())
-    items.extend(f"{card['h']}. {card['p']}".strip() for card in t["more"]["cards"])
-    return items
-
-
-def screenshot_nodes(lang, t):
-    """Screenshots the homepage actually shows, captioned with the alt text on that image."""
-    sl = screens_for(lang)
-    S = site["sections"]
-    caption = {}
-    for name, alt in zip(S["hero"], t["hero"]["alts"]):
-        caption.setdefault(name, alt)
-    for name, card in zip(S["more"]["shots"], t["more"]["cards"]):
-        caption.setdefault(name, card["alt"])
-    # Story chapters use the visible headline as the image alt.
-    story = S["s1"].get("story") or (S["s1"]["shots"] * 3)[:3]
-    for (title, _), name in zip(t["s1"]["steps"], story):
-        caption.setdefault(name, title)
-    for key in ("s2", "duo1", "duo2"):
-        caption.setdefault(S[key]["shot"], t[key]["h"])
-    nodes = []
-    for name, alt in caption.items():
-        rel = f"assets/screens/{sl}/{name}.webp"
-        if not os.path.isfile(os.path.join(ROOT, rel)):
-            continue
-        nodes.append(image_node(rel, caption=alt))
-    return nodes
-
-
-def homepage_graph(lang, t):
-    """JSON-LD @graph for one language homepage. Offers are omitted: the page states no price."""
-    url = page_url(lang)
-    org_id = f"{SITE_URL}/#org"
-    site_id = f"{url}#website"
-    app_id = f"{url}#app"
-    web_id = f"{url}#webpage"
-    crumb_id = f"{url}#breadcrumb"
-    faq_id = f"{url}#faq"
-    logo = image_node("assets/app-icon.png", id_=f"{SITE_URL}/#logo", caption=t["hero"]["icon_alt"])
-    shots = screenshot_nodes(lang, t)
-    main_name = site["sections"]["hero"][1]
-    primary = next((n for n in shots if n["url"].endswith(f"/{main_name}.webp")), shots[0] if shots else logo)
-    store = site.get("store") or {}
-    systems = []
-    if store.get("ios"):
-        systems.append("iOS")
-    if store.get("android"):
-        systems.append("Android")
-    if not systems:
-        systems.append("iOS")
-    downloads = [u for u in (store.get("ios"), store.get("android")) if isinstance(u, str) and u.startswith("http")]
-    org = {
-        "@type": "Organization",
-        "@id": org_id,
-        "name": site["brand"],
-        "url": f"{SITE_URL}/",
-        "logo": logo,
-        "founder": FOUNDER,
-    }
-    website = {
-        "@type": "WebSite",
-        "@id": site_id,
-        "name": site["app_name"],
-        "url": url,
-        "inLanguage": lang,
-        "description": t["meta"]["description"],
-        "publisher": {"@id": org_id},
-    }
-    app = {
-        "@type": ["MobileApplication", "SoftwareApplication"],
-        "@id": app_id,
-        "name": site["app_name"],
-        "description": t["meta"]["description"],
-        "url": url,
-        "inLanguage": lang,
-        "applicationCategory": "LifestyleApplication",
-        "operatingSystem": ", ".join(systems),
-        "image": logo,
-        "author": FOUNDER,
-        "publisher": {"@id": org_id},
-        "featureList": feature_list(t),
-    }
-    if shots:
-        app["screenshot"] = shots
-    if len(downloads) == 1:
-        app["downloadUrl"] = downloads[0]
-        app["installUrl"] = downloads[0]
-    elif downloads:
-        app["downloadUrl"] = downloads
-        app["installUrl"] = downloads
-    webpage = {
-        "@type": "WebPage",
-        "@id": web_id,
-        "url": url,
-        "name": t["meta"]["title"],
-        "description": t["meta"]["description"],
-        "inLanguage": lang,
-        "isPartOf": {"@id": site_id},
-        "primaryImageOfPage": primary,
-        "breadcrumb": {"@id": crumb_id},
-        "mainEntity": {"@id": app_id},
-        "publisher": {"@id": org_id},
-    }
-    crumbs = [{"@type": "ListItem", "position": 1, "name": site["app_name"], "item": f"{SITE_URL}/"}]
-    if lang != DEFAULT:
-        crumbs.append({"@type": "ListItem", "position": 2, "name": LANGS[lang], "item": url})
-    breadcrumb = {"@type": "BreadcrumbList", "@id": crumb_id, "itemListElement": crumbs}
-    graph = [org, website, app, webpage, breadcrumb]
-    if t["faq"]["items"]:
-        webpage["hasPart"] = {"@id": faq_id}
-        graph.append({
-            "@type": "FAQPage",
-            "@id": faq_id,
-            "url": url,
-            "inLanguage": lang,
-            "isPartOf": {"@id": web_id},
-            "mainEntity": [
-                {"@type": "Question", "name": item["q"],
-                 "acceptedAnswer": {"@type": "Answer", "text": item["a"]}}
-                for item in t["faq"]["items"]
-            ],
-        })
-    return graph
-
-
-def ld_script(graph):
-    if not graph or not SITE_URL:
-        return ""
-    raw = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
-    raw = raw.replace("<", "\\u003c")
-    return f'<script type="application/ld+json">{raw}</script>\n'
-
-
 def url_for(lang, from_lang):
     """Relative link from the page of from_lang to the page of lang.
 
@@ -422,7 +218,6 @@ def page(lang, t):
         for l, n in LANGS.items())
 
     f = t["footer"]
-    ld = ld_script(homepage_graph(lang, t)) if SITE_URL else ""
     cols = site["footer_cols"]   # [[ [href, data-store or null], ... ], ...] matching f["cols"]
     footer_cols = ""
     for (head, labels), links in zip(f["cols"], cols):
@@ -453,8 +248,7 @@ def page(lang, t):
 <link rel="icon" type="image/png" href="{a}assets/favicon-64.png">
 <link rel="apple-touch-icon" href="{a}assets/apple-touch-icon.png">
 <meta name="apple-itunes-app" content="app-id={site["apple_id"]}">
-<meta property="og:image" content="{a}assets/app-icon.png">
-{ld}{'<script src="lang.js"></script>' if lang == DEFAULT else ""}
+{seo.head_meta(site, SITE_URL, lang, "" if lang == DEFAULT else f"{lang}/", t)}{seo.home_ld(site, SITE_URL, lang, "" if lang == DEFAULT else f"{lang}/", t, LANGS, [f"assets/screens/{sl}/{n}.webp" for n in S["hero"]])}{'<script src="lang.js"></script>' if lang == DEFAULT else ""}
 </head>
 <body>
 <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
@@ -462,7 +256,7 @@ def page(lang, t):
 <nav class="global-nav" aria-label="{esc(t["ui"]["nav_label"])}">
   <div class="gn-inner">
     <a href="#top" class="gn-brand">{esc(site["brand"])}</a>
-    {"".join(f'<a href="#{h}">{esc(lbl)}</a>' for h, lbl in zip(nav, t["nav"]))}{f'<a href="blog/">{esc(blog.ui(lang)["blog"])}</a>' if lang in BLOG_LANGS else ""}
+    {"".join(f'<a href="#{h}">{esc(lbl)}</a>' for h, lbl in zip(nav, t["nav"]))}{f'<a href="blog/" class="gn-blog">{esc(blog.ui(lang)["blog"])}</a>' if lang in BLOG_LANGS else ""}
   </div>
 </nav>
 
@@ -534,7 +328,7 @@ def page(lang, t):
     <p class="legal-note">{esc(f["note"])}</p>
     <div class="footer-cols">{footer_cols}</div>
     <div class="footer-bottom">
-      <p class="copyright">Copyright © <span id="year"></span> {esc(site["owner"])}. {esc(f["rights"])}</p>
+      <p class="copyright">Copyright © <span id="year"></span> {esc(site["owner"])}. {esc(f["rights"])}{f' · <a href="blog/">{esc(blog.ui(lang)["blog"])}</a>' if lang in BLOG_LANGS else ""}{f' · <a href="videos/">{esc(seo.ui(lang)["videos"])}</a>' if lang in VIDEO_LANGS else ""}</p>
       <label class="lang-select"><span class="sr-only">{esc(t["ui"]["language"])}</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.5 2.4 3.8 5.4 3.8 9s-1.3 6.6-3.8 9m0-18C9.5 5.4 8.2 8.4 8.2 12s1.3 6.6 3.8 9M3.5 9h17M3.5 15h17"/></svg>
         <select id="langSelect" aria-label="{esc(t["ui"]["language"])}">{langs_opts}</select>
@@ -557,11 +351,13 @@ def page(lang, t):
 
 
 BLOG_LANGS = set()
+VIDEO_LANGS = set()
 
 
 def main():
-    global BLOG_LANGS
+    global BLOG_LANGS, VIDEO_LANGS
     BLOG_LANGS = blog.langs(LANGS)
+    VIDEO_LANGS = seo.video_langs(LANGS)
     ref = load("tr")
     built, missing, texts = [], [], {}
     for lang in LANGS:
@@ -596,17 +392,19 @@ def main():
         js = js.replace("__TZ__", json.dumps(TZ, separators=(",", ":")))
         open(dst, "w", encoding="utf-8").write(js)
     print(f"built {len(built)} languages" + (f"; missing: {', '.join(missing)}" if missing else ""))
-    blog.build({
+    cfg = {
         "brand": site["brand"], "name": site["app_name"], "owner": site["owner"], "site_url": SITE_URL,
         "default": DEFAULT, "langs": LANGS, "rtl": RTL,
-        "icon": "assets/app-icon-256.png", "logo": asset_meta("assets/app-icon.png"),
-        "favicon": "assets/favicon-64.png", "og_image": asset_meta("assets/app-icon.png"),
-        "org_name": site["brand"], "founder": FOUNDER, "author": FOUNDER,
-        "descriptions": {l: tx["meta"]["description"] for l, tx in texts.items()},
+        "icon": "assets/app-icon-256.png", "logo": "assets/app-icon-256.png",
+        "favicon": "assets/favicon-64.png", "og_image": "assets/app-icon.png",
         "cta": {l: t["ui"]["download"] for l, t in texts.items()}, "cta_anchor": "indir",
         "nav_label": {l: t["ui"]["nav_label"] for l, t in texts.items()},
         "labels": {l: {"language": t["ui"]["language"], "rights": t["footer"]["rights"]} for l, t in texts.items()},
-    }, built)
+        "graph_nodes": [seo.org_node(site, SITE_URL)],
+        "site_description": (texts.get(DEFAULT) or {}).get("meta", {}).get("description", ""),
+    }
+    blog.build(cfg, built)
+    seo.build_videos(cfg, built)
 
 
 if __name__ == "__main__":
