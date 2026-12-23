@@ -443,10 +443,46 @@ def org_nodes(cfg):
     """The publisher nodes every blog page carries (a site can pass its own in cfg["graph_nodes"])."""
     if cfg.get("graph_nodes"):
         return list(cfg["graph_nodes"])
-    o = {"@type": "Organization", "@id": org_id(cfg), "name": cfg["owner"], "url": f'{cfg["site_url"]}/'}
+    o = {"@type": "Organization", "@id": org_id(cfg), "name": cfg.get("brand") or cfg["owner"], "url": f'{cfg["site_url"]}/'}
     if cfg.get("logo"):
         o["logo"] = abs_url(cfg, cfg["logo"])
     return [o]
+
+
+def website_node(cfg):
+    """Same WebSite @id and fields as the homepage graph, so pages do not disagree."""
+    url = cfg["site_url"]
+    node = {"@type": "WebSite", "@id": f"{url}/#website", "name": cfg.get("brand") or cfg["name"],
+            "url": f"{url}/", "inLanguage": list(cfg["langs"]), "publisher": {"@id": org_id(cfg)}}
+    if cfg.get("site_description"):
+        node["description"] = cfg["site_description"]
+    return node
+
+
+def author_node(cfg):
+    for node in cfg.get("graph_nodes") or []:
+        if isinstance(node, dict) and node.get("founder"):
+            return node["founder"]
+    return cfg.get("author") or {"@id": org_id(cfg)}
+
+
+def publisher_node(cfg):
+    """Publisher with the same @id as the Organization node, plus the fields Article markup reads."""
+    for node in cfg.get("graph_nodes") or []:
+        if isinstance(node, dict) and node.get("@id") == org_id(cfg):
+            pub = {"@type": "Organization", "@id": node["@id"], "name": node["name"], "url": node["url"]}
+            if node.get("logo"):
+                pub["logo"] = node["logo"]
+            return pub
+    return {"@id": org_id(cfg)}
+
+
+def image_node(cfg, path, width=None, height=None):
+    url = abs_url(cfg, path)
+    node = {"@type": "ImageObject", "url": url, "contentUrl": url}
+    if width and height:
+        node["width"], node["height"] = int(width), int(height)
+    return node
 
 
 def crumbs_ld(items, id_):
@@ -470,7 +506,8 @@ def index_page(cfg, blog, lang):
             f'<ol class="post-list">{rows}</ol>')
     ld = [
         {"@type": "CollectionPage", "@id": f"{canonical}#webpage", "url": canonical, "name": info["title"],
-         "description": info["description"], "inLanguage": lang, "publisher": {"@id": org_id(cfg)},
+         "description": info["description"], "inLanguage": lang, "isPartOf": {"@id": website_node(cfg)["@id"]},
+         "publisher": {"@id": org_id(cfg)},
          "breadcrumb": {"@id": f"{canonical}#breadcrumb"},
          "mainEntity": {"@type": "Blog", "@id": f"{canonical}#blog", "name": info["title"],
                         "description": info["description"], "url": canonical, "inLanguage": lang,
@@ -478,6 +515,11 @@ def index_page(cfg, blog, lang):
                         "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "name": p["title"],
                                       "url": f"{canonical}{p['path']}/", "datePublished": p["date"].isoformat()}
                                      for p in posts]}},
+        {"@type": "ItemList", "@id": f"{canonical}#itemlist", "name": info["title"],
+         "numberOfItems": len(posts), "itemListOrder": "https://schema.org/ItemListOrderDescending",
+         "itemListElement": [{"@type": "ListItem", "position": i, "name": p["title"],
+                              "url": f"{canonical}{p['path']}/"} for i, p in enumerate(posts, 1)]},
+        website_node(cfg),
         *org_nodes(cfg),
         crumbs_ld([(cfg["name"], home_url), (u["blog"], canonical)], f"{canonical}#breadcrumb"),
     ]
@@ -529,28 +571,37 @@ def post_page(cfg, blog, post):
     words = len(plain(post["body"]).split())
     article = {
         "@type": "BlogPosting", "@id": f"{canonical}#post", "headline": post["title"], "name": post["title"],
-        "description": post["description"], "url": canonical, "mainEntityOfPage": {"@id": f"{canonical}#webpage"},
+        "description": post["description"], "url": canonical,
+        "mainEntityOfPage": {"@type": "WebPage", "@id": f"{canonical}#webpage"},
         "datePublished": post["date"].isoformat(), "dateModified": post["updated"].isoformat(),
-        "inLanguage": lang, "wordCount": words, "author": cfg.get("author") or {"@id": org_id(cfg)},
-        "publisher": {"@id": org_id(cfg)},
+        "inLanguage": lang, "wordCount": words, "author": author_node(cfg),
+        "publisher": publisher_node(cfg),
     }
     if post["image"]:
-        article["image"] = {"@type": "ImageObject", "url": abs_url(cfg, post["image"]), "width": 1200, "height": 630}
-    elif cfg.get("og_image"):
-        article["image"] = abs_url(cfg, cfg["og_image"])
+        article["image"] = image_node(cfg, post["image"], 1200, 630)
+    else:
+        logo = next((n.get("logo") for n in (cfg.get("graph_nodes") or []) if isinstance(n, dict) and n.get("logo")), None)
+        if logo:
+            article["image"] = logo
+        elif cfg.get("og_image"):
+            article["image"] = image_node(cfg, cfg["og_image"])
     if post["section"]:
         article["articleSection"] = post["section"]
     if post["keywords"]:
         article["keywords"] = ", ".join(post["keywords"])
     webpage = {"@type": "WebPage", "@id": f"{canonical}#webpage", "url": canonical, "name": post["title"],
                "description": post["description"], "inLanguage": lang,
+               "isPartOf": {"@id": website_node(cfg)["@id"]},
                "breadcrumb": {"@id": f"{canonical}#breadcrumb"}, "mainEntity": article}
+    if article.get("image"):
+        webpage["primaryImageOfPage"] = article["image"]
     faqs = faq_pairs(post["body"])
     if faqs:
         webpage["hasPart"] = {"@id": f"{canonical}#faq"}
-    ld = [webpage, *org_nodes(cfg), crumbs_ld([(cfg["name"], abs_url(cfg, base(cfg, lang))),
-                                               (u["blog"], blog_url), (post["title"], canonical)],
-                                              f"{canonical}#breadcrumb")]
+    ld = [webpage, website_node(cfg), *org_nodes(cfg),
+          crumbs_ld([(cfg["name"], abs_url(cfg, base(cfg, lang))),
+                     (u["blog"], blog_url), (post["title"], canonical)],
+                    f"{canonical}#breadcrumb")]
     if faqs:
         ld.append({
             "@type": "FAQPage", "@id": f"{canonical}#faq", "url": canonical, "inLanguage": lang,

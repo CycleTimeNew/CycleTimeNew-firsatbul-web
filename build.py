@@ -401,6 +401,7 @@ def main():
         "nav_label": {l: t["ui"]["nav_label"] for l, t in texts.items()},
         "labels": {l: {"language": t["ui"]["language"], "rights": t["footer"]["rights"]} for l, t in texts.items()},
         "graph_nodes": [seo.org_node(site, SITE_URL)],
+        "site_description": (texts.get(DEFAULT) or {}).get("meta", {}).get("description", ""),
     }
     blog.build(cfg, built)
     seo.build_videos(cfg, built)

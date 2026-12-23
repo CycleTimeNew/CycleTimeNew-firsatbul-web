@@ -8,13 +8,16 @@ build.py calls head_meta() and home_ld() for each home page, org_node() for the 
 and build_videos() after the blog: a watch page per video in its own language, a videos page per
 language, video-sitemap.xml and its line in robots.txt.
 """
-import datetime, html, json, os, re, shutil, sys, unicodedata, urllib.request
+import datetime, html, json, os, re, shutil, struct, sys, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 
 import blog
 
 HUB = {"@type": "Organization", "@id": "https://dortkol.app/#organization", "name": "Dörtkol Apps",
        "url": "https://dortkol.app/"}
+# Named on the product site as the founder. Same Person the publisher pages already point at.
+FOUNDER = {"@type": "Person", "@id": "https://dortkol.app/#fatih-selim-dortkol",
+           "name": "Fatih Selim Dörtkol", "url": "https://dortkol.app/"}
 
 UI = {
     "tr": {"videos": "Videolar", "lead": "{name} için kısa videolar: her biri bir ipucu, bir ekran, bir karar.",
@@ -43,15 +46,56 @@ def org_id(url):
     return f"{url}/#org"
 
 
+def png_size(path):
+    """Width and height of a PNG in the repo, or (None, None)."""
+    try:
+        data = open(path, "rb").read(24)
+    except OSError:
+        return None, None
+    if data[:8] == b"\x89PNG\r\n\x1a\n" and len(data) >= 24:
+        return struct.unpack(">II", data[16:24])
+    return None, None
+
+
+def logo_node(url):
+    logo = {"@type": "ImageObject", "@id": f"{url}/#logo", "url": f"{url}/assets/app-icon.png",
+            "contentUrl": f"{url}/assets/app-icon.png"}
+    width, height = png_size("assets/app-icon.png")
+    if width and height:
+        logo["width"], logo["height"] = int(width), int(height)
+    return logo
+
+
 def org_node(site, url):
     same = list(conf(site).get("same_as", []))
     if store_url(site):
         same.append(store_url(site))
-    o = {"@type": "Organization", "@id": org_id(url), "name": site["owner"], "url": f"{url}/",
-         "logo": {"@type": "ImageObject", "url": f"{url}/assets/app-icon.png"}, "parentOrganization": HUB}
+    o = {"@type": "Organization", "@id": org_id(url), "name": site["brand"], "url": f"{url}/",
+         "logo": logo_node(url), "founder": FOUNDER, "parentOrganization": HUB}
     if same:
         o["sameAs"] = same
     return o
+
+
+def website_node(site, url, langs):
+    """The one WebSite entity every page points at. Same @id and fields on every page."""
+    node = {"@type": "WebSite", "@id": f"{url}/#website", "name": site["brand"], "url": f"{url}/",
+            "inLanguage": list(langs), "publisher": {"@id": org_id(url)}}
+    try:
+        node["description"] = json.load(open("i18n/en.json", encoding="utf-8"))["meta"]["description"]
+    except (OSError, KeyError, json.JSONDecodeError):
+        pass
+    return node
+
+
+def feature_list(t):
+    """Feature lines from the headings and paragraphs the homepage shows."""
+    items = [f"{title} {body}".strip() for title, body in t["s1"]["steps"]]
+    items.append(f"{t['s2']['h']} {t['s2']['p']}".strip())
+    items.append(f"{t['duo1']['h']} {t['duo1']['p']}".strip())
+    items.append(f"{t['duo2']['h']} {t['duo2']['p']}".strip())
+    items.extend(f"{card['h']}. {card['p']}".strip() for card in t["more"]["cards"])
+    return items
 
 
 def head_meta(site, url, lang, path, t):
@@ -64,27 +108,50 @@ def head_meta(site, url, lang, path, t):
 
 
 def home_ld(site, url, lang, path, t, langs, shots):
-    """JSON-LD for a home page: organization, website, page and the app (no FAQPage: retired May 2026)."""
+    """JSON-LD for a home page. Extends the existing graph; does not add a second script.
+
+    No Offer: the homepage never states a download price or currency.
+    """
     page = f"{url}/{path}"
     s = conf(site)
-    app = {"@type": "MobileApplication", "@id": f"{page}#app", "name": site["app_name"],
-           "description": t["meta"]["description"], "url": page, "image": f"{url}/assets/app-icon.png",
-           "screenshot": [f"{url}/{p}" for p in shots], "applicationCategory": s.get("category", "LifestyleApplication"),
-           "operatingSystem": s.get("os", "iOS"), "author": {"@id": org_id(url)}, "publisher": {"@id": org_id(url)}}
+    shots = list(shots)
+    locale = shots[0].split("/")[2] if shots and shots[0].startswith("assets/screens/") else ""
+    for name in (site.get("sections", {}).get("more", {}).get("shots") or [])[:1] + [
+            site.get("sections", {}).get("duo1", {}).get("shot"),
+            site.get("sections", {}).get("duo2", {}).get("shot")]:
+        rel = f"assets/screens/{locale}/{name}.webp" if locale and name else ""
+        if rel and rel not in shots and os.path.isfile(rel):
+            shots.append(rel)
+    app = {"@type": ["MobileApplication", "SoftwareApplication"], "@id": f"{page}#app", "name": site["app_name"],
+           "description": t["meta"]["description"], "url": page, "inLanguage": lang,
+           "image": logo_node(url), "screenshot": [f"{url}/{p}" for p in shots],
+           "applicationCategory": s.get("category", "LifestyleApplication"),
+           "operatingSystem": s.get("os", "iOS"), "author": FOUNDER, "publisher": {"@id": org_id(url)},
+           "featureList": feature_list(t)}
     if store_url(site):
-        app.update(downloadUrl=store_url(site), installUrl=store_url(site), sameAs=store_url(site),
-                   offers={"@type": "Offer", "price": "0", "priceCurrency": "TRY", "category": "free",
-                           "url": store_url(site)})
+        app.update(downloadUrl=store_url(site), installUrl=store_url(site), sameAs=store_url(site))
+    webpage = {"@type": "WebPage", "@id": f"{page}#webpage", "url": page, "name": t["meta"]["title"],
+               "description": t["meta"]["description"], "inLanguage": lang, "isPartOf": {"@id": f"{url}/#website"},
+               "about": {"@id": f"{page}#app"}, "mainEntity": {"@id": f"{page}#app"},
+               "breadcrumb": {"@id": f"{page}#breadcrumb"},
+               "primaryImageOfPage": {"@type": "ImageObject", "url": f"{url}/{shots[0]}"} if shots else None}
     nodes = [
         org_node(site, url),
-        {"@type": "WebSite", "@id": f"{url}/#website", "name": site["brand"], "url": f"{url}/",
-         "inLanguage": list(langs), "publisher": {"@id": org_id(url)}},
-        {"@type": "WebPage", "@id": f"{page}#webpage", "url": page, "name": t["meta"]["title"],
-         "description": t["meta"]["description"], "inLanguage": lang, "isPartOf": {"@id": f"{url}/#website"},
-         "about": {"@id": f"{page}#app"}, "mainEntity": {"@id": f"{page}#app"},
-         "primaryImageOfPage": {"@type": "ImageObject", "url": f"{url}/{shots[0]}"} if shots else None},
-        app
+        website_node(site, url, langs),
+        webpage,
+        app,
+        {"@type": "BreadcrumbList", "@id": f"{page}#breadcrumb", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": site["brand"], "item": page}]},
     ]
+    if t.get("faq", {}).get("items"):
+        webpage["hasPart"] = {"@id": f"{page}#faq"}
+        nodes.append({
+            "@type": "FAQPage", "@id": f"{page}#faq", "url": page, "inLanguage": lang,
+            "isPartOf": {"@id": f"{page}#webpage"},
+            "mainEntity": [{"@type": "Question", "name": item["q"],
+                            "acceptedAnswer": {"@type": "Answer", "text": item["a"]}}
+                           for item in t["faq"]["items"]],
+        })
     for n in nodes:
         for k in [k for k, v in n.items() if v is None]:
             del n[k]
@@ -254,11 +321,13 @@ def build_videos(cfg, langs):
         body = (f'<header class="blog-head"><h1>{esc(u["videos"])}</h1><p class="blog-lead">{esc(lead)}</p></header>'
                 f'<ol class="video-grid">{cards}</ol>')
         ld = [{"@type": "CollectionPage", "@id": f"{hub}#webpage", "url": hub, "name": f'{u["videos"]} — {cfg["name"]}',
-               "description": lead, "inLanguage": lang, "publisher": {"@id": blog.org_id(cfg)},
+               "description": lead, "inLanguage": lang, "isPartOf": {"@id": blog.website_node(cfg)["@id"]},
+               "publisher": {"@id": blog.org_id(cfg)},
                "breadcrumb": {"@id": f"{hub}#breadcrumb"},
-               "mainEntity": {"@type": "ItemList", "itemListElement": [
+               "mainEntity": {"@type": "ItemList", "@id": f"{hub}#itemlist", "itemListElement": [
                    {"@type": "ListItem", "position": i + 1, "url": f'{hub}{v["slug"]}/', "name": clean_title(v["title"])}
                    for i, v in enumerate(vs)]}},
+              blog.website_node(cfg),
               *blog.org_nodes(cfg),
               blog.crumbs_ld([(cfg["name"], f"{url}/{b}"), (u["videos"], hub)], f"{hub}#breadcrumb")]
         blog.write(f"{b}videos/index.html", blog.shell(
@@ -295,7 +364,9 @@ def build_videos(cfg, langs):
             ld = [{"@type": "WebPage", "@id": f"{page}#webpage", "url": page, "name": title, "description": summary(v),
                    "inLanguage": lang, "isPartOf": {"@id": f"{hub}#webpage"}, "breadcrumb": {"@id": f"{page}#breadcrumb"},
                    "mainEntity": {"@id": f"{page}#video"}, "primaryImageOfPage": {"@type": "ImageObject", "url": thumb(v)}},
-                  vo, *blog.org_nodes(cfg),
+                  {"@type": "CollectionPage", "@id": f"{hub}#webpage", "url": hub,
+                   "name": f'{u["videos"]} — {cfg["name"]}', "inLanguage": lang},
+                  vo, blog.website_node(cfg), *blog.org_nodes(cfg),
                   blog.crumbs_ld([(cfg["name"], f"{url}/{b}"), (u["videos"], hub), (title, page)], f"{page}#breadcrumb")]
             blog.write(f'{b}videos/{v["slug"]}/index.html', blog.shell(
                 cfg, lang, vdepth, f'{title} — {cfg["name"]}', summary(v), page,
