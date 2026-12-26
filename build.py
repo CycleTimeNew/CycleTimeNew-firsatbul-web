@@ -318,6 +318,7 @@ def page(lang, t):
   <h2 class="hero-size" data-reveal>{rich(t["download"]["h"])}</h2>
   <p class="lead">{esc(t["download"]["lead"])}</p>
   {apple}
+  <p class="free-download">{esc(t["download"]["free"])}</p>
 </section>
 
 </main>

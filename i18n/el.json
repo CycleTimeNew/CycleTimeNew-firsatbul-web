@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Πριν κάνετε προσφορά στην επόμενη αγγελία,\nρίξτε μια ματιά εδώ.",
-    "lead": "Για iPhone στο App Store."
+    "lead": "Για iPhone στο App Store.",
+    "free": "Δωρεάν λήψη από το App Store"
   },
   "badges": {
     "ios_small": "Λήψη από το",

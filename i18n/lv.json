@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Paskaties, pirms izsaki\npiedāvājumu nākamajam sludinājumam.",
-    "lead": "App Store veikalā iPhone ierīcēm."
+    "lead": "App Store veikalā iPhone ierīcēm.",
+    "free": "Bezmaksas lejupielāde App Store veikalā"
   },
   "badges": {
     "ios_small": "Lejupielādējiet",

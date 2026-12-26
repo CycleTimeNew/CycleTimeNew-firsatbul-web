@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "다음 매물에 가격을 제시하기 전에\n먼저 확인하세요.",
-    "lead": "iPhone용, App Store에서."
+    "lead": "iPhone용, App Store에서.",
+    "free": "App Store에서 무료 다운로드"
   },
   "badges": {
     "ios_small": "다운로드하기",

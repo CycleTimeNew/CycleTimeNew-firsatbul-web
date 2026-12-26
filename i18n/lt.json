@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Prieš teikdami pasiūlymą kitam skelbimui,\npažiūrėkite čia.",
-    "lead": "iPhone įrenginiams, App Store parduotuvėje."
+    "lead": "iPhone įrenginiams, App Store parduotuvėje.",
+    "free": "Nemokamas atsisiuntimas iš App Store"
   },
   "badges": {
     "ios_small": "Atsisiųskite iš",

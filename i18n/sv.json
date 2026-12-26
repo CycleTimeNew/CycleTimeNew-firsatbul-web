@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Kolla innan du lägger\nbud på nästa bostad.",
-    "lead": "På App Store för iPhone."
+    "lead": "På App Store för iPhone.",
+    "free": "Gratis nedladdning i App Store"
   },
   "badges": {
     "ios_small": "Hämta i",

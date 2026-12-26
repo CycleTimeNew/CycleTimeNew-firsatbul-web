@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Vaata enne, kui teed\njärgmisele kuulutusele pakkumise.",
-    "lead": "App Store'is iPhone'ile."
+    "lead": "App Store'is iPhone'ile.",
+    "free": "Tasuta allalaadimine App Store’ist"
   },
   "badges": {
     "ios_small": "Laadi alla",

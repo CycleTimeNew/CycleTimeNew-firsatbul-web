@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Tjek, før du giver bud\npå den næste bolig.",
-    "lead": "I App Store til iPhone."
+    "lead": "I App Store til iPhone.",
+    "free": "Gratis download i App Store"
   },
   "badges": {
     "ios_small": "Hent i",

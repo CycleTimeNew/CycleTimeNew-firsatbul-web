@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Пре понуде за следећи оглас\nпогледајте овде.",
-    "lead": "За iPhone у продавници App Store."
+    "lead": "За iPhone у продавници App Store.",
+    "free": "Бесплатно преузимање са App Store-а"
   },
   "badges": {
     "ios_small": "Преузмите на",

@@ -141,6 +141,7 @@ details p { padding: 0 40px 24px 0; color: var(--ink-80); }
 .tile-black { padding: 112px 22px; }
 .tile-black .lead { color: var(--body-muted); margin-top: 16px; }
 .badges { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 40px; }
+.free-download { margin-top: 20px; font-size: 17px; line-height: 1.47; letter-spacing: -0.374px; color: var(--body-muted); }
 .store-badge {
   display: inline-flex; align-items: center; gap: 10px; min-height: 56px; padding: 8px 20px 8px 16px;
   background: #fff; color: var(--ink); border-radius: 11px; transition: transform .15s ease;

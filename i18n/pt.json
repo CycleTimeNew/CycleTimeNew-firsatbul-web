@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Antes da sua próxima oferta,\ndê uma olhada.",
-    "lead": "Na App Store para iPhone."
+    "lead": "Na App Store para iPhone.",
+    "free": "Download gratuito na App Store"
   },
   "badges": {
     "ios_small": "Baixar na",

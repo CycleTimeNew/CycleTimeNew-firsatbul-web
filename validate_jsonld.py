@@ -2,8 +2,9 @@
 """Check JSON-LD on every URL in sitemap.xml and video-sitemap.xml.
 
 Run after python3 build.py. Fails on invalid JSON-LD, missing coverage, duplicate
-or contradictory @id values, unresolved references, invented offers or ratings,
-a publisher name other than this site's brand, and any index.html URL.
+or contradictory @id values, unresolved references, a missing or altered free-download
+Offer, invented ratings or reviews, a publisher name other than this site's brand,
+and any index.html URL.
 """
 import html, json, os, re, sys
 
@@ -17,6 +18,8 @@ ORG = f"{SITE}/#org"
 WEBSITE = f"{SITE}/#website"
 BRAND = build.site["brand"]
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})?)?$")
+STORE = (build.site.get("store") or {}).get("ios") or ""
+FREE_OFFER = {"@type": "Offer", "price": "0", "priceCurrency": "TRY", "url": STORE}
 errors = []
 
 
@@ -84,6 +87,11 @@ def defined_ids(graph):
     return found
 
 
+def is_home(rel):
+    return rel == "index.html" or (rel.count("/") == 1 and rel.endswith("/index.html")
+                                   and not rel.startswith("blog/") and not rel.startswith("videos/"))
+
+
 def check_refs(rel, graph):
     defined = defined_ids(graph)
 
@@ -91,6 +99,9 @@ def check_refs(rel, graph):
         if isinstance(node, dict) and node.get("@id") and not node.get("@type"):
             if node["@id"] not in defined:
                 fail(f"{rel}: unresolved @id {node['@id']}")
+        if isinstance(node, dict) and (node.get("aggregateRating") or node.get("review")
+                                       or node.get("reviews")):
+            fail(f"{rel}: invented rating or review")
         if isinstance(node, str) and "index.html" in node:
             fail(f"{rel}: JSON-LD contains index.html")
         if isinstance(node, str) and "Lora" in node:
@@ -114,8 +125,14 @@ def check_refs(rel, graph):
     for site in sites:
         if site.get("@id") != WEBSITE or site.get("name") != BRAND:
             fail(f"{rel}: WebSite @id/name is not the site entity")
-    if nodes_of(graph, "AggregateRating") or nodes_of(graph, "Review") or nodes_of(graph, "Offer"):
-        fail(f"{rel}: invented rating, review, or offer")
+    if nodes_of(graph, "AggregateRating") or nodes_of(graph, "Review"):
+        fail(f"{rel}: invented rating or review")
+    offers = nodes_of(graph, "Offer")
+    if is_home(rel):
+        if offers != [FREE_OFFER]:
+            fail(f"{rel}: homepage Offer is not the free App Store download")
+    elif offers:
+        fail(f"{rel}: invented offer")
 
 
 def load_graph(rel, text):
@@ -168,6 +185,10 @@ def check_home(rel, text, graph, lang):
     store = (build.site.get("store") or {}).get("ios")
     if store and (app.get("downloadUrl") != store or app.get("installUrl") != store):
         fail(f"{rel}: store links do not match site.json")
+    if app.get("offers") != FREE_OFFER:
+        fail(f"{rel}: app Offer is not the free App Store download")
+    if app.get("aggregateRating") or app.get("review") or app.get("reviews"):
+        fail(f"{rel}: app has an unverified rating or review")
     faqs = [(q.get("name"), (q.get("acceptedAnswer") or {}).get("text"))
             for faq in nodes_of(graph, "FAQPage") for q in faq.get("mainEntity") or []]
     if faqs != [(i["q"], i["a"]) for i in t["faq"]["items"]]:
@@ -176,6 +197,11 @@ def check_home(rel, text, graph, lang):
     for q, a in faqs:
         if q not in shown or a not in shown:
             fail(f"{rel}: FAQ text is not visible")
+    free = t["download"]["free"]
+    if free not in shown:
+        fail(f"{rel}: free-download line is not visible")
+    if 'class="free-download"' not in text:
+        fail(f"{rel}: free-download line is missing from the download section")
 
 
 def check_post(rel, text, graph, post):
@@ -259,8 +285,7 @@ def main():
         if not graph:
             continue
         seen += 1
-        if rel == "index.html" or (rel.count("/") == 1 and rel.endswith("/index.html")
-                                   and not rel.startswith("blog/") and not rel.startswith("videos/")):
+        if is_home(rel):
             lang = "en" if rel == "index.html" else rel.split("/")[0]
             check_home(rel, text, graph, lang)
         elif url in posts:
