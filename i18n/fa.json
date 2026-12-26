@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "پیش از پیشنهاد قیمت برای آگهی بعدی،\nنگاهی بینداز.",
-    "lead": "در App Store برای iPhone."
+    "lead": "در App Store برای iPhone.",
+    "free": "دانلود رایگان از App Store"
   },
   "badges": {
     "ios_small": "دانلود از",

@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Келесі хабарландыруға баға ұсынбас бұрын\nқарап шығыңыз.",
-    "lead": "iPhone үшін App Store-да."
+    "lead": "iPhone үшін App Store-да.",
+    "free": "App Store-дан тегін жүктеу"
   },
   "badges": {
     "ios_small": "Жүктеп алыңыз",

@@ -110,7 +110,8 @@ def head_meta(site, url, lang, path, t):
 def home_ld(site, url, lang, path, t, langs, shots):
     """JSON-LD for a home page. Extends the existing graph; does not add a second script.
 
-    No Offer: the homepage never states a download price or currency.
+    The homepage states that the App Store download is free, so the app node
+    carries a matching Offer at price 0. No ratings or reviews.
     """
     page = f"{url}/{path}"
     s = conf(site)
@@ -129,7 +130,10 @@ def home_ld(site, url, lang, path, t, langs, shots):
            "operatingSystem": s.get("os", "iOS"), "author": FOUNDER, "publisher": {"@id": org_id(url)},
            "featureList": feature_list(t)}
     if store_url(site):
-        app.update(downloadUrl=store_url(site), installUrl=store_url(site), sameAs=store_url(site))
+        # Free download in every storefront. Rich Results Test flags a missing priceCurrency even at
+        # price 0, so the currency of the developer's home storefront (TR) is given.
+        app.update(downloadUrl=store_url(site), installUrl=store_url(site), sameAs=store_url(site),
+                   offers={"@type": "Offer", "price": "0", "priceCurrency": "TRY", "url": store_url(site)})
     webpage = {"@type": "WebPage", "@id": f"{page}#webpage", "url": page, "name": t["meta"]["title"],
                "description": t["meta"]["description"], "inLanguage": lang, "isPartOf": {"@id": f"{url}/#website"},
                "about": {"@id": f"{page}#app"}, "mainEntity": {"@id": f"{page}#app"},

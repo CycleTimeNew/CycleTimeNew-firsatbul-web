@@ -119,7 +119,8 @@
   },
   "download": {
     "h": "Check before you make an offer\non your next listing.",
-    "lead": "On the App Store for iPhone."
+    "lead": "On the App Store for iPhone.",
+    "free": "Free download on the App Store"
   },
   "badges": {
     "ios_small": "Download on the",

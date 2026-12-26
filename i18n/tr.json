@@ -63,7 +63,7 @@
       {"q": "Bu bir yatırım tavsiyesi mi?", "a": "Hayır. Sunulan veriler ilan verilerine dayalı istatistiksel tahminlerdir; yatırım tavsiyesi değildir."}
     ]
   },
-  "download": {"h": "Bir sonraki ilana\nteklif vermeden önce bak.", "lead": "iPhone için App Store'da."},
+  "download": {"h": "Bir sonraki ilana\nteklif vermeden önce bak.", "lead": "iPhone için App Store'da.", "free": "App Store'dan ücretsiz indirin"},
   "badges": {"ios_small": "Şimdi indir", "android_small": "HEMEN EDİNİN", "ios_aria": "App Store'dan indir", "android_aria": "Google Play'den indir"},
   "footer": {
     "brand": "Fırsat Bul · App Store'da “Fırsat Bul: Ev & Emlak Yatırım” adıyla",
