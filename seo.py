@@ -16,8 +16,8 @@ import blog
 HUB = {"@type": "Organization", "@id": "https://dortkol.app/#organization", "name": "Dörtkol Apps",
        "url": "https://dortkol.app/"}
 # Named on the product site as the founder. Same Person the publisher pages already point at.
-FOUNDER = {"@type": "Person", "@id": "https://dortkol.app/#fatih-selim-dortkol",
-           "name": "Fatih Selim Dörtkol", "url": "https://dortkol.app/"}
+FOUNDER = {"@type": "Person", "@id": "https://dortkol.app/#person",
+           "name": "Fatih Selim Dörtkol", "url": "https://dortkol.app/about/"}
 
 UI = {
     "tr": {"videos": "Videolar", "lead": "{name} için kısa videolar: her biri bir ipucu, bir ekran, bir karar.",
@@ -137,15 +137,13 @@ def home_ld(site, url, lang, path, t, langs, shots):
     webpage = {"@type": "WebPage", "@id": f"{page}#webpage", "url": page, "name": t["meta"]["title"],
                "description": t["meta"]["description"], "inLanguage": lang, "isPartOf": {"@id": f"{url}/#website"},
                "about": {"@id": f"{page}#app"}, "mainEntity": {"@id": f"{page}#app"},
-               "breadcrumb": {"@id": f"{page}#breadcrumb"},
                "primaryImageOfPage": {"@type": "ImageObject", "url": f"{url}/{shots[0]}"} if shots else None}
     nodes = [
         org_node(site, url),
         website_node(site, url, langs),
         webpage,
         app,
-        {"@type": "BreadcrumbList", "@id": f"{page}#breadcrumb", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": site["brand"], "item": page}]},
+        # No BreadcrumbList: a home page is a root, and Google asks for at least two items.
     ]
     if t.get("faq", {}).get("items"):
         webpage["hasPart"] = {"@id": f"{page}#faq"}
@@ -296,7 +294,8 @@ def video_obj(cfg, v, url):
             "description": plain_desc(v["description"]) or clean_title(v["title"]),
             "thumbnailUrl": [thumb(v)], "uploadDate": v["published"], "embedUrl": f"https://www.youtube.com/embed/{v['id']}",
             "url": url, "inLanguage": v["lang"], "publisher": {"@id": blog.org_id(cfg)},
-            "sameAs": f"https://www.youtube.com/{'shorts/' if v.get('short') else 'watch?v='}{v['id']}"}
+            "sameAs": f"https://www.youtube.com/{'shorts/' if v.get('short') else 'watch?v='}{v['id']}",
+            **({"duration": v["duration"]} if v.get("duration") else {})}  # only durations read from YouTube
 
 
 def build_videos(cfg, langs):

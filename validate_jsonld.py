@@ -17,7 +17,7 @@ SITE = build.SITE_URL.rstrip("/")
 ORG = f"{SITE}/#org"
 WEBSITE = f"{SITE}/#website"
 BRAND = build.site["brand"]
-ISO = re.compile(r"^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})?)?$")
+ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$")
 STORE = (build.site.get("store") or {}).get("ios") or ""
 FREE_OFFER = {"@type": "Offer", "price": "0", "priceCurrency": "TRY", "url": STORE}
 errors = []
@@ -167,12 +167,12 @@ def visible(text):
 def check_home(rel, text, graph, lang):
     t = build.load(lang)
     for typ in ("Organization", "WebSite", "MobileApplication", "SoftwareApplication",
-                "WebPage", "BreadcrumbList", "FAQPage"):
+                "WebPage", "FAQPage"):
         if not nodes_of(graph, typ):
             fail(f"{rel}: missing {typ}")
     org = next(iter(nodes_of(graph, "Organization")), {})
     founder = org.get("founder") or {}
-    if founder.get("name") != "Fatih Selim Dörtkol" or founder.get("url") != "https://dortkol.app/":
+    if founder.get("name") != "Fatih Selim Dörtkol" or founder.get("url") != "https://dortkol.app/about/":
         fail(f"{rel}: founder is not the named person")
     logo = org.get("logo") or {}
     if logo.get("url") != f"{SITE}/assets/app-icon.png" or not logo.get("width"):
@@ -213,9 +213,9 @@ def check_post(rel, text, graph, post):
                   "publisher", "mainEntityOfPage", "inLanguage", "wordCount"):
         if not posting.get(field):
             fail(f"{rel}: BlogPosting missing {field}")
-    if posting.get("headline") != post["title"] or posting.get("datePublished") != post["date"].isoformat():
+    if posting.get("headline") != post["title"] or not str(posting.get("datePublished")).startswith(post["date"].isoformat()):
         fail(f"{rel}: BlogPosting does not match the post")
-    if posting.get("dateModified") != post["updated"].isoformat() or not ISO.match(str(posting.get("datePublished"))):
+    if not str(posting.get("dateModified")).startswith(post["updated"].isoformat()) or not ISO.match(str(posting.get("datePublished"))):
         fail(f"{rel}: BlogPosting dates are wrong")
     if posting.get("wordCount") != len(blog.plain(post["body"]).split()):
         fail(f"{rel}: wordCount does not match the post")
@@ -224,8 +224,8 @@ def check_post(rel, text, graph, post):
     if post.get("keywords") and posting.get("keywords") != ", ".join(post["keywords"]):
         fail(f"{rel}: keywords do not match the post")
     author = posting.get("author") or {}
-    if author.get("@type") != "Person" or author.get("name") != "Fatih Selim Dörtkol" or author.get("url") != "https://dortkol.app/":
-        fail(f"{rel}: author is not the named Person")
+    if author.get("@type") != "Organization" or author.get("@id") != ORG or author.get("name") not in visible(text):
+        fail(f"{rel}: author is not the publisher shown on the page")
     pub = posting.get("publisher") or {}
     if pub.get("name") != BRAND or pub.get("@id") != ORG or not isinstance(pub.get("logo"), dict):
         fail(f"{rel}: publisher is not {BRAND} with a logo")

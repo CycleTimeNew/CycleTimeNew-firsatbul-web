@@ -424,6 +424,7 @@ def main():
         "cta": {l: t["ui"]["download"] for l, t in texts.items()}, "cta_anchor": "indir",
         "nav_label": {l: t["ui"]["nav_label"] for l, t in texts.items()},
         "hreflang": hl,
+        "timezone": "+03:00",  # Europe/Istanbul; a post records a date, stamped at midnight
         "labels": {l: {"language": t["ui"]["language"], "rights": t["footer"]["rights"]} for l, t in texts.items()},
         "graph_nodes": [seo.org_node(site, SITE_URL)],
         "site_description": (texts.get(DEFAULT) or {}).get("meta", {}).get("description", ""),

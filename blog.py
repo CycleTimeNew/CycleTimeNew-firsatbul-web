@@ -435,6 +435,13 @@ def alternates_for(cfg, hrefs):
     return "".join(f'<link rel="alternate" hreflang="{l}" href="{h}">\n' for l, h in alt_pairs(cfg, hrefs))
 
 
+def iso_date(cfg, d):
+    """ISO 8601. A timezone stamps the calendar date at midnight in the site's zone, as on dortkol.app;
+    the posts themselves record a date, not a clock time."""
+    tz = cfg.get("timezone")
+    return f"{d.isoformat()}T00:00:00{tz}" if tz else d.isoformat()
+
+
 def org_id(cfg):
     return cfg.get("org_id") or f'{cfg["site_url"]}/#org'
 
@@ -460,10 +467,9 @@ def website_node(cfg):
 
 
 def author_node(cfg):
-    for node in cfg.get("graph_nodes") or []:
-        if isinstance(node, dict) and node.get("founder"):
-            return node["founder"]
-    return cfg.get("author") or {"@id": org_id(cfg)}
+    """The publishing organization: the only author the blog pages show. Name a person here only when
+    the page also shows that person as the author (Google: do not mark up what readers cannot see)."""
+    return cfg.get("author") or {k: publisher_node(cfg)[k] for k in ("@type", "@id", "name", "url")}
 
 
 def publisher_node(cfg):
@@ -513,7 +519,7 @@ def index_page(cfg, blog, lang):
                         "description": info["description"], "url": canonical, "inLanguage": lang,
                         "publisher": {"@id": org_id(cfg)},
                         "blogPost": [{"@type": "BlogPosting", "headline": p["title"], "name": p["title"],
-                                      "url": f"{canonical}{p['path']}/", "datePublished": p["date"].isoformat()}
+                                      "url": f"{canonical}{p['path']}/", "datePublished": iso_date(cfg, p["date"])}
                                      for p in posts]}},
         {"@type": "ItemList", "@id": f"{canonical}#itemlist", "name": info["title"],
          "numberOfItems": len(posts), "itemListOrder": "https://schema.org/ItemListOrderDescending",
@@ -573,7 +579,7 @@ def post_page(cfg, blog, post):
         "@type": "BlogPosting", "@id": f"{canonical}#post", "headline": post["title"], "name": post["title"],
         "description": post["description"], "url": canonical,
         "mainEntityOfPage": {"@type": "WebPage", "@id": f"{canonical}#webpage"},
-        "datePublished": post["date"].isoformat(), "dateModified": post["updated"].isoformat(),
+        "datePublished": iso_date(cfg, post["date"]), "dateModified": iso_date(cfg, post["updated"]),
         "inLanguage": lang, "wordCount": words, "author": author_node(cfg),
         "publisher": publisher_node(cfg),
     }
