@@ -159,6 +159,28 @@ def screens_for(lang):
             return cand
 
 
+# Google accepts only ISO 639-1 codes in hreflang; Filipino has none, so it is announced as Tagalog (tl),
+# as on dortkol.app. The page itself stays lang="fil".
+HREFLANG = {"fil": "tl"}
+
+
+def hl(lang):
+    return HREFLANG.get(lang, lang)
+
+
+def lang_links(lang, label):
+    """Plain links to every language home, under the language menu.
+
+    The menu is a <select> that only script can follow, so without these links no page
+    leads to the other languages: crawlers find links in <a href>, not in <option>.
+    script.js remembers the choice on click, as the menu does.
+    """
+    items = "".join(
+        f'<li><a href="{url_for(l, lang)}" lang="{l}" hreflang="{hl(l)}" data-lang="{l}"{" aria-current=" + chr(34) + "page" + chr(34) if l == lang else ""}>{esc(n)}</a></li>'
+        for l, n in LANGS.items())
+    return f'<nav class="lang-links" aria-label="{esc(label)}"><ul>{items}</ul></nav>'
+
+
 def page(lang, t):
     a = "" if lang == DEFAULT else "../"           # asset prefix
     sl = screens_for(lang)
@@ -178,7 +200,7 @@ def page(lang, t):
     if SITE_URL:
         canon = f"{SITE_URL}/" if lang == DEFAULT else f"{SITE_URL}/{lang}/"
         alternates = f'<link rel="canonical" href="{canon}">\n' + "".join(
-            f'<link rel="alternate" hreflang="{l}" href="{SITE_URL}/{"" if l == DEFAULT else l + "/"}">\n'
+            f'<link rel="alternate" hreflang="{hl(l)}" href="{SITE_URL}/{"" if l == DEFAULT else l + "/"}">\n'
             for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="{SITE_URL}/">\n'
 
     story = S["s1"].get("story") or (S["s1"]["shots"] * 3)[:3]
@@ -335,6 +357,7 @@ def page(lang, t):
         <select id="langSelect" aria-label="{esc(t["ui"]["language"])}">{langs_opts}</select>
       </label>
     </div>
+    {lang_links(lang, t["ui"]["language"])}
   </div>
 </footer>
 
@@ -400,6 +423,7 @@ def main():
         "favicon": "assets/favicon-64.png", "og_image": "assets/app-icon.png",
         "cta": {l: t["ui"]["download"] for l, t in texts.items()}, "cta_anchor": "indir",
         "nav_label": {l: t["ui"]["nav_label"] for l, t in texts.items()},
+        "hreflang": hl,
         "labels": {l: {"language": t["ui"]["language"], "rights": t["footer"]["rights"]} for l, t in texts.items()},
         "graph_nodes": [seo.org_node(site, SITE_URL)],
         "site_description": (texts.get(DEFAULT) or {}).get("meta", {}).get("description", ""),

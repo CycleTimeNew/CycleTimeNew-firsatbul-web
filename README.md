@@ -9,6 +9,8 @@ Fırsat Bul mobil uygulamasının tanıtım sitesi. Apple tarzı tasarım (DESIG
   - **Vercel'de** `middleware.js` ziyaretçinin ülkesine (IP konumu) bakar ve o ülkenin dil sayfasına yönlendirir. Ülkede birden fazla dil varsa tarayıcının istediği dil seçilir.
   - **Başka sunucularda** `lang.js` aynı kuralları saat dilimi ve tarayıcı diliyle tarayıcıda uygular.
   - Altbilgideki dil menüsünden yapılan seçim hatırlanır ve her zaman önceliklidir.
+- Menünün altındaki dil bağlantıları gerçek `<a>` bağlantılarıdır; menü (`<select>`) arama motorlarınca izlenmez, bu yüzden bağlantıları kaldırma.
+  `python3 check_links.py` sitemap'teki her sayfaya ana sayfadan bağlantıyla ulaşıldığını denetler.
 - Sağdan sola diller (ar, he, fa, ur) otomatik olarak `dir="rtl"` ile çıkar.
 
 ## Düzenleme
