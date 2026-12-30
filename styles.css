@@ -242,6 +242,10 @@ details p { padding: 0 40px 24px 0; color: var(--ink-80); }
 }
 .lang-select select:hover { text-decoration: underline; }
 .lang-select select:focus-visible { outline: 2px solid var(--primary-focus); outline-offset: 2px; border-radius: 4px; }
+.lang-links ul { display: flex; flex-wrap: wrap; gap: 0 16px; margin: 12px 0 0; padding: 0; list-style: none; }
+.lang-links a { display: inline-block; padding: 6px 0; font-size: 12px; line-height: 1.4; color: var(--ink-80); }
+.lang-links a:hover { text-decoration: underline; }
+.lang-links a[aria-current] { font-weight: 600; color: var(--ink); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* Scripts other than Latin/Cyrillic/Greek: no negative tracking, a little more line height */

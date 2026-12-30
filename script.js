@@ -49,6 +49,14 @@ if (langSelect) {
     location.href = opt.value + location.hash;
   });
 }
+// Links under the menu: remember the choice, or "/" would send the visitor back to their country's language.
+document.querySelectorAll(".lang-links a").forEach((link) => {
+  link.addEventListener("click", () => {
+    const lang = link.dataset.lang;
+    try { localStorage.setItem("lang", lang); } catch (e) {}
+    document.cookie = `lang=${lang}; path=/; max-age=31536000; samesite=lax`;
+  });
+});
 
 // ---------- Scroll story ----------
 (() => {
