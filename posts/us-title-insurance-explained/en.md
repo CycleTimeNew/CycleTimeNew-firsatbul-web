@@ -73,8 +73,8 @@ You can usually shop for title insurance separately from the mortgage. Your lend
 
 Two federal rules help, both for purchases with a federally related mortgage:
 
-1. A seller cannot make you buy title insurance from a particular company as a condition of the sale. The penalty is [three times the charges](https://www.law.cornell.edu/uscode/text/12/2608).
-2. Nobody may give or accept a [fee or kickback](https://www.law.cornell.edu/uscode/text/12/2607) for referring settlement business.
+1. A seller [cannot make you buy title insurance from a particular company](https://www.consumerfinance.gov/ask-cfpb/the-seller-told-me-i-have-to-purchase-title-insurance-from-a-particular-company-or-they-wont-sell-me-the-house-can-they-do-this-en-158/) as a condition of the sale. A seller who does is liable to the buyer for [three times the charges](https://hawleytroxell.com/2017/10/respa-section-9-title-company-selection/).
+2. Nobody may give or accept a [fee or kickback](https://www.federalreserve.gov/boarddocs/supmanual/cch/respa.pdf) for referring settlement business.
 
 Ask three companies for a written quote covering the owner's policy, the lender's policy, search, settlement and endorsements. Send each the same price and loan amount. If a company offers a basic and an extended version, ask what the extra money adds, in writing.
 

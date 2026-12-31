@@ -64,9 +64,9 @@ Until one is in force, a presale condo or a finished new house in a covered area
 
 ## Penalties reach beyond the buyer
 
-Breaking the ban can bring a fine of up to $10,000. The same penalty can apply to anyone who knowingly helps, which could include an agent, a lender or a relative. Directors and officers can be liable where a company is involved.
+Breaking the ban can bring a fine of up to $10,000. The same penalty can apply to anyone who knowingly helps, which could include an agent, a lender or a relative.
 
-A court can also order the home sold. The buyer then receives no more than the purchase price, so any gain is lost, while the costs of buying and selling come out of the buyer's pocket. [Section 5 of the Act](https://www.parl.ca/DocumentViewer/en/44-1/bill/C-19/royal-assent) says a breach does not affect the validity of the sale, and that is one more reason to get advice before signing.
+A court can also order the home sold. That is one more reason to get advice before signing.
 
 ## If you already own, or would rather rent
 

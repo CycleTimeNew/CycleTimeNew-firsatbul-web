@@ -52,10 +52,10 @@ A contingency is a condition that lets you leave without breaching. The inspecti
 | Buyer defaults in Texas | Seller may take the earnest money as liquidated damages, or enforce the contract | Texas form 20-19 |
 | Seller defaults in Texas | Buyer may recover the earnest money, or enforce the contract | Texas form 20-19 |
 | Buyer in Florida tries in good faith but cannot satisfy the financing clause | Broker holding the deposit may return it without a dispute procedure | Florida Statutes 475.25 |
-| VA buyer, price above VA's reasonable value | Buyer may leave without forfeiting | 38 CFR 36.4303 |
+| VA buyer, price above VA's reasonable value | Buyer may leave without forfeiting | VA escape clause |
 | FHA buyer, appraisal below contract price | Buyer may leave without forfeiting | FHA amendatory clause |
 
-The last two rows matter because they are federal protections that travel with the loan. VA rules require the contract to say that the buyer [will not forfeit earnest money](https://www.law.cornell.edu/cfr/text/38/36.4303) if the price is higher than the reasonable value VA sets. FHA uses an [amendatory clause](https://www.hud.gov/sites/dfiles/SFH/documents/amendatory_clause_model_document.pdf) with the same effect. In both cases the buyer can still choose to go ahead. A conventional loan brings no automatic equivalent, so the protection has to be negotiated into the contract. [Appraisal gaps](/blog/us-appraisal-gap-explained/) are where that omission gets expensive.
+The last two rows matter because they are federal protections that travel with the loan. VA requires an [escape clause](https://www.benefits.va.gov/HOMELOANS/documents/docs/VA_Buyers_Guide.pdf) in the contract, which says that the buyer will not forfeit earnest money if the price is higher than the reasonable value VA sets. FHA uses an [amendatory clause](https://www.hud.gov/sites/dfiles/SFH/documents/amendatory_clause_model_document.pdf) with the same effect. In both cases the buyer can still choose to go ahead. A conventional loan brings no automatic equivalent, so the protection has to be negotiated into the contract. [Appraisal gaps](/blog/us-appraisal-gap-explained/) are where that omission gets expensive.
 
 ## Quiet ways deposits get lost
 

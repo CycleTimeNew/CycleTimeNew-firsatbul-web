@@ -14,7 +14,7 @@ country: US
 
 ## Three exits written into federal law
 
-The Homeowners Protection Act covers single-family principal residences with loans closed on or after July 29, 1999. The CFPB [summarizes the borrower's side](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/), and the text is at [12 U.S.C. 4902](https://www.law.cornell.edu/uscode/text/12/4902).
+The Homeowners Protection Act covers single-family principal residences with loans closed on or after July 29, 1999. The CFPB [summarizes the borrower's side](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/), and the Federal Reserve's [examination handbook](https://www.federalreserve.gov/boarddocs/supmanual/cch/hpa.pdf) sets out the rules in detail.
 
 [table: How borrower-paid PMI ends under the Homeowners Protection Act, fixed-rate loan. Checked December 2026]
 | Exit | Trigger | What you must do |
@@ -23,7 +23,7 @@ The Homeowners Protection Act covers single-family principal residences with loa
 | Automatic termination | Balance is first scheduled to reach 78% of original value | Nothing, except be current on payments |
 | Final termination | The month after the loan's midpoint, year 15 of a 30-year loan | Be current |
 
-Extra payments help with the first exit only. The law defines the request date by the original schedule or by [actual payments](https://www.law.cornell.edu/uscode/text/12/4901), while the 78 percent date is fixed by the original schedule. Pay ahead and stay silent, and the insurance can keep running for years after you qualified to end it.
+Extra payments help with the first exit only. The law defines the request date by the original schedule or by [actual payments](https://www.federalreserve.gov/boarddocs/supmanual/cch/hpa.pdf), while the 78 percent date is fixed by the original schedule. Pay ahead and stay silent, and the insurance can keep running for years after you qualified to end it.
 
 After PMI ends, the servicer has 45 days to return any unearned premium. Loans that were classed as high risk when made have different thresholds.
 
@@ -45,7 +45,7 @@ High rates slow everything down, because early payments are mostly interest. The
 
 ## Using today's value instead
 
-If prices have risen or you have improved the home, the loan owner may allow removal based on current value. This is a policy, and the statute permits [earlier cancellation by agreement](https://www.law.cornell.edu/uscode/text/12/4910) without requiring it.
+If prices have risen or you have improved the home, the loan owner may allow removal based on current value. This is the loan owner's policy, not one of the federal exits above.
 
 For loans Fannie Mae owns, the [servicing guide](https://servicing-guide.fanniemae.com/svc/b-8.1-04/termination-conventional-mortgage-insurance) sets these limits for a one-unit principal residence or second home:
 
@@ -67,7 +67,7 @@ That means a typical FHA borrower with 3.5 percent down does not outgrow the pre
 
 ## Tax treatment changed for 2026
 
-The mortgage insurance deduction had expired for 2025 returns, as [IRS Publication 936](https://www.irs.gov/publications/p936) says. A 2025 law, Public Law 119-21, amended [section 163(h) of the tax code](https://www.law.cornell.edu/uscode/text/26/163). For tax years beginning after December 31, 2025, premiums for qualified mortgage insurance on a loan used to buy, build or substantially improve your home are again treated as mortgage interest. You must itemize. The amount shrinks by 10 percent for each $1,000, or part of it, of adjusted gross income above $100,000, or for each $500 above $50,000 if you are married and file separately, so it is gone at about $109,000. Insurance contracts issued before 2007 do not count. We have not seen IRS instructions for 2026 returns, so check those before relying on the deduction.
+The mortgage insurance deduction had expired for 2025 returns, as [IRS Publication 936](https://www.irs.gov/publications/p936) says. It is back for 2026. The IRS's [draft Publication 936 for 2026](https://www.irs.gov/pub/irs-dft/p936--dft.pdf) says the itemized deduction for qualified mortgage insurance premiums has been reinstated, and the [draft Schedule A instructions](https://www.irs.gov/pub/irs-dft/i1040sca--dft.pdf) limit it to insurance contracts issued after December 31, 2006. You must itemize. The amount shrinks once adjusted gross income passes $100,000, or $50,000 if you are married and file separately, and is gone above $109,000, or $54,500. Both documents are drafts, so check the final versions before you file.
 
 ## What to send
 

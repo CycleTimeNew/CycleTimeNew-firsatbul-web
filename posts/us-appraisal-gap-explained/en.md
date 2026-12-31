@@ -33,7 +33,7 @@ Thinner down payments have less room. With 5 percent down, the same buyer could 
 
 ## Read the report before you react
 
-You are entitled to it. Under [Regulation B](https://www.law.cornell.edu/cfr/text/12/1002.14), a lender must give you a copy of the appraisal promptly once it is complete, or three business days before closing if that is earlier, on a first-lien home loan. You can be charged for the appraisal but not for the copy.
+You are entitled to it. On a first-lien home loan, the [CFPB says](https://www.consumerfinance.gov/ask-cfpb/what-are-my-rights-regarding-a-home-appraisal-en-167/), the lender must send you a copy of the appraisal soon after it is delivered, and no later than three days before closing. You can be charged a reasonable fee for the appraisal but not for the copy.
 
 Check facts first, opinions second:
 
@@ -62,7 +62,7 @@ Sellers have reasons to listen. The next financed buyer may meet a similar value
 
 That depends on the loan type and on what you signed.
 
-For VA and FHA buyers, protection is built in. VA requires an [escape clause](https://www.law.cornell.edu/cfr/text/38/36.4303) that lets the buyer out without losing earnest money when the price exceeds the reasonable value VA establishes. FHA's [amendatory clause](https://www.hud.gov/sites/dfiles/SFH/documents/amendatory_clause_model_document.pdf) works the same way. Either buyer may still proceed and pay the difference.
+For VA and FHA buyers, protection is built in. VA requires an [escape clause](https://www.benefits.va.gov/HOMELOANS/documents/docs/VA_Buyers_Guide.pdf) that lets the buyer out without losing earnest money when the price exceeds the reasonable value VA establishes. FHA's [amendatory clause](https://www.hud.gov/sites/dfiles/SFH/documents/amendatory_clause_model_document.pdf) works the same way. Either buyer may still proceed and pay the difference.
 
 Conventional buyers rely on an appraisal contingency. If it was waived, or its deadline has passed, canceling can cost the deposit. The mechanics are in the [earnest money guide](/blog/us-earnest-money-deposit-explained/).
 

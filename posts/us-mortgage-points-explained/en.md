@@ -58,7 +58,7 @@ Ask whether the offer is for permanent points or a temporary buydown. A temporar
 
 ## The federal cap
 
-Under the ability-to-repay rule, a loan generally counts as a qualified mortgage only if its total [points and fees](https://www.law.cornell.edu/cfr/text/12/1026.43) stay within a limit. For 2027, the [CFPB's annual adjustment](https://public-inspection.federalregister.gov/2026-25165.pdf) sets that limit at 3 percent of the loan for amounts of $143,215 or more. On $360,000 that is $10,800 for everything the rule counts, not for discount points alone. If a lender quotes a stack of points, ask whether the loan still qualifies.
+Under the ability-to-repay rule, a loan generally counts as a qualified mortgage only if its total [points and fees](https://www.consumerfinance.gov/ask-cfpb/what-is-a-qualified-mortgage-en-1789/) stay within a limit. For 2027, the [CFPB's annual adjustment](https://public-inspection.federalregister.gov/2026-25165.pdf) sets that limit at 3 percent of the loan for amounts of $143,215 or more. On $360,000 that is $10,800 for everything the rule counts, not for discount points alone. If a lender quotes a stack of points, ask whether the loan still qualifies.
 
 ## Taxes: deductible now, later or not at all
 

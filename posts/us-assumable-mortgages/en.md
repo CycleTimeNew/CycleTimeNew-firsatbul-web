@@ -1,6 +1,6 @@
 ---
 title: Assumable Mortgages: Taking Over a Seller's Low Rate
-description: Which US home loans a buyer can assume, how to fund the gap between price and balance, what FHA, VA and USDA require, and what a VA seller gives up.
+description: Which US home loans a buyer can assume, how to fund the gap between price and balance, what FHA and VA require, and what a VA seller gives up.
 date: 2026-12-31
 slug: us-assumable-mortgages
 keywords: assumable mortgage, assumable mortgages, va loan assumption, fha loan assumption, assume a mortgage
@@ -14,27 +14,27 @@ The appeal is easy to see. The average 30-year fixed rate was [7.21 percent](htt
 
 ## Why most conventional loans do not qualify
 
-Most conventional mortgages contain a due-on-sale clause. When the home changes hands, the lender can demand the full balance, and [federal law](https://www.law.cornell.edu/uscode/text/12/1701j-3) allows it to enforce that clause.
+Most conventional mortgages contain a due-on-sale clause. When the home changes hands, the lender can demand the full balance, and a [1982 federal law](https://www.sofi.com/learn/content/due-on-sale-clause/) allows it to enforce that clause.
 
-The same statute lists transfers a lender may not use as a trigger on homes with fewer than five units. They include a transfer to a relative after a borrower's death, a spouse or child becoming an owner, a divorce settlement that gives the home to the borrower's spouse, and a move into certain living trusts. Those are family situations, not a way for an unrelated buyer to inherit a low rate.
+Some transfers generally do not set the clause off. The same explainer lists divorce, inheritance, joint tenancy and a move into a living trust. Those are family situations, not a way for an unrelated buyer to inherit a low rate.
 
 Be wary of anyone suggesting you "take over payments" without telling the lender. The loan stays in the seller's name, the lender may call it due, and both of you carry the risk.
 
-## The three government programs
+## The government programs
 
-[table: Assumption rules by US loan program, from federal regulations and agency guidance read December 2026]
-| | FHA | VA | USDA guaranteed |
-|---|---|---|---|
-| Who can assume | Creditworthy buyer who will live in the home, with limited exceptions | Creditworthy buyer, veteran or not | Buyer who meets the program's eligibility rules |
-| Who decides | The lender or servicer, by manual underwriting | The servicer, or VA in some cases | The lender, with agency approval |
-| Main program charge | Processing fee up to $1,800 | Funding fee of 0.5% of the balance, plus a processing fee | New guarantee fee |
-| Seller's liability | Released through a formal approval | Released when the assumption is approved | Seller stays personally liable |
+[table: Assumption rules by US loan program, from agency guidance read December 2026]
+| | FHA | VA |
+|---|---|---|
+| Who can assume | Creditworthy buyer who will live in the home, with limited exceptions | Creditworthy buyer, veteran or not |
+| Who decides | The lender or servicer, by manual underwriting | The servicer, or VA in some cases |
+| Main program charge | Processing fee up to $1,800 | Funding fee of 0.5% of the balance, plus a processing fee |
+| Seller's liability | Released through a formal approval | Released when the assumption is approved |
 
-**FHA.** For loans closed on or after December 15, 1989, the assuming borrower must intend to occupy the home as a principal residence or an approved secondary one. The [FHA handbook](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18-Redline.pdf) has no minimum cash investment for an occupant who assumes the full balance, and caps the processing fee at $1,800. Sellers should insist on the formal release. Without it, under [24 CFR 203.510](https://www.law.cornell.edu/cfr/text/24/203.510), liability can linger for five years.
+**FHA.** For loans closed on or after December 15, 1989, the assuming borrower must intend to occupy the home as a principal residence or an approved secondary one. The [FHA handbook](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18-Redline.pdf) has no minimum cash investment for an occupant who assumes the full balance, and caps the processing fee at $1,800. Sellers should insist on the formal release.
 
-**VA.** The buyer does not have to be a veteran. By [statute](https://www.law.cornell.edu/uscode/text/38/3714), the loan must be current and the buyer must qualify on credit and take on the full obligation. VA told servicers with automatic authority to decide within [45 calendar days](https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-23-10.pdf) of a complete application, and the buyer pays a 0.5 percent funding fee unless exempt. The basic processing fee is limited to $300, and since 2024 VA has also allowed an [additional amount based on location](https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-24-05.pdf).
+**VA.** The buyer does not have to be a veteran. VA says the loan must be current and the buyer must qualify on credit and take on full liability. It told servicers with automatic authority to decide within [45 calendar days](https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-23-10.pdf) of a complete application, and the buyer pays a 0.5 percent funding fee unless exempt. The basic processing fee is limited to $300, and since 2024 VA has also allowed an [additional amount based on location](https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-24-05.pdf).
 
-**USDA.** The [rule for guaranteed loans](https://www.law.cornell.edu/cfr/text/7/3555.256) requires the buyer to take on the whole debt and meet the program's borrower and property rules. The seller remains personally liable, a term many sellers will not accept.
+**USDA.** These loans are [typically assumable](https://www.sofi.com/learn/content/due-on-sale-clause/) too, but this guide does not cover the program's conditions. Ask the servicer in writing who must approve the buyer, what it costs and whether the seller is released from the debt.
 
 ## The gap, worked out
 

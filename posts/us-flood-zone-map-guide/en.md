@@ -23,7 +23,7 @@ Listing sites may show a flood label of their own, sometimes from a private mode
 
 ## What the letters mean
 
-FEMA groups zones by the yearly chance of flooding. The program's [regulations](https://www.law.cornell.edu/cfr/text/44/59.1) define the high-risk Special Flood Hazard Area as flood-plain land with a 1 percent or greater chance of flooding in any year, and a [companion section](https://www.law.cornell.edu/cfr/text/44/64.3) lists what each zone letter stands for. The coastal and Zone D descriptions below come from the program's [question-and-answer guide](https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-answers-to-questions-about-nfip-brochure-06-2023.pdf).
+FEMA groups zones by the yearly chance of flooding. Its [glossary](https://www.fema.gov/about/glossary/flood-zones) defines the high-risk Special Flood Hazard Area as land with a 1 percent chance of flooding in any year, and lists the zone labels. The coastal and Zone D descriptions below come from the program's [question-and-answer guide](https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-answers-to-questions-about-nfip-brochure-06-2023.pdf).
 
 [table: Main FEMA flood zones and what each means for a buyer. Definitions read December 2026]
 | Zone on the map | What it means | Flood insurance with a federally regulated mortgage |
@@ -49,7 +49,7 @@ About one in four over a 30-year loan, at the edge of the high-risk zone. Homes 
 
 ## When insurance is mandatory
 
-Federal law bars regulated lenders from making a loan on a building in a Special Flood Hazard Area, in a community that takes part in the national program, [unless it has flood insurance](https://www.law.cornell.edu/uscode/text/42/4012a). Coverage must at least equal the loan balance or the program maximum, whichever is less. The law also makes lenders accept private flood policies that meet its standard.
+Federal law bars regulated lenders from making a loan on a building in a Special Flood Hazard Area, in a community that takes part in the national program, [unless it has flood insurance](https://www.federalreserve.gov/boarddocs/supmanual/cch/flood.pdf). Coverage must at least equal the lowest of three figures: the loan balance, the program maximum, or the insurable value of the property. Private flood policies that meet certain criteria also satisfy the requirement.
 
 For homeowners, the program's limits are [$250,000 for the building and $100,000 for contents](https://agents.floodsmart.gov/sites/default/files/media/document/2025-08/fema_nfip_media-toolkit-brochure_07-2025.pdf). If rebuilding would cost $450,000, a program policy alone leaves a hole of $200,000. Ask about excess coverage.
 
@@ -59,7 +59,7 @@ Paying cash removes the requirement, not the water. The same goes for paying off
 
 New policies through the program generally have a [30-day wait](https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-answers-to-questions-about-nfip-brochure-06-2023.pdf) before they take effect. There is an exception when the policy is bought in connection with a new loan: it can start at closing if you apply and pay by then. Buyers in Zone X who want optional cover should not wait for a storm to be named.
 
-There is also a date in Washington to watch. The program needs repeated renewals from Congress, and under the stopgap funding law as amended on December 12, 2026, its current authority runs [to March 19, 2027](https://www.govinfo.gov/content/pkg/COMPS-18460/pdf/COMPS-18460.pdf) (sections 106 and 139). In a lapse, its authority to issue new policies stops, which can complicate closings in high-risk zones. The [Congressional Research Service](https://www.everycrsreport.com/files/2026-09-11_IN10835_1177d2de1e2916fd50e80100ff618a10dbb6bb04.html) explains what does and does not continue. If you are closing near a deadline, get the policy in place early and ask your lender whether it accepts private cover.
+There is also a date in Washington to watch. The program needs repeated renewals from Congress. The latest, signed on December 12, 2026, runs [to 11:59 p.m. on March 19, 2027](https://www.fema.gov/flood-insurance/rules-legislation/congressional-reauthorization). In a lapse, FEMA says it would stop selling and renewing policies, which can complicate closings in high-risk zones, but could still pay valid claims from available funds. If you are closing near a deadline, get the policy in place early and ask your lender whether it accepts private cover.
 
 ## Four things the map does not show
 
