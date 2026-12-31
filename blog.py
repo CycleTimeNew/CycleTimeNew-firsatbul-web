@@ -15,6 +15,9 @@
                            paragraphs, - and 1. lists, > quotes, **bold**,
                            *italic*, [links](https://...), `code`, ---).
 
+Tables use the usual pipes: a head row, a |---|---| row, then one row per line.
+A line `[table: What it shows]` just above gives the table its caption.
+
 Output, made by build.py: blog/ (English) and <lang>/blog/ with an index page,
 one folder per post and feed.xml (RSS), plus sitemap.xml and robots.txt for the
 whole site. Article pages carry BlogPosting and BreadcrumbList JSON-LD, and
@@ -135,18 +138,42 @@ def inline(s):
     return re.sub(r"\x00(\d+)\x00", lambda m: f"<code>{codes[int(m.group(1))]}</code>", s)
 
 
+def table(rows, caption):
+    """Rows of a Markdown table to HTML, or None if they are not a table."""
+    cells = [[c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", r.strip().strip("|"))] for r in rows]
+    if len(cells) < 3 or not all(re.fullmatch(r":?-{3,}:?", c) for c in cells[1]):
+        return None
+    width = len(cells[0])
+    if any(len(r) != width for r in cells):
+        raise ValueError(f"table rows need {width} cells each: {rows[0]}")
+    head = "".join(f'<th scope="col">{inline(c)}</th>' for c in cells[0])
+    body = "".join(
+        "<tr>" + "".join(f'<th scope="row">{inline(c)}</th>' if i == 0 else f"<td>{inline(c)}</td>"
+                         for i, c in enumerate(r)) + "</tr>" for r in cells[2:])
+    label = esc(re.sub(r"[*`]", "", caption or ", ".join(c for c in cells[0] if c)))
+    cap = f"<caption>{inline(caption)}</caption>" if caption else ""
+    return (f'<div class="table-wrap" role="region" aria-label="{label}" tabindex="0"><table>{cap}'
+            f"<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>")
+
+
 def markdown(text):
     out, para, items, kind, quote = [], [], [], None, []
+    rows, caption = [], None
 
     def flush():
-        nonlocal para, items, kind, quote
+        nonlocal para, items, kind, quote, rows, caption
         if para:
             out.append(f"<p>{inline(' '.join(para))}</p>")
         if items:
             out.append(f"<{kind}>" + "".join(f"<li>{inline(i)}</li>" for i in items) + f"</{kind}>")
         if quote:
             out.append(f"<blockquote><p>{inline(' '.join(quote))}</p></blockquote>")
+        if rows:
+            made = table(rows, caption)
+            out.append(made or f"<p>{inline(' '.join(rows))}</p>")
+            caption = None
         para, items, kind, quote = [], [], None, []
+        rows = []
 
     for raw in text.splitlines():
         line = raw.strip()
@@ -157,6 +184,18 @@ def markdown(text):
             flush()
             out.append("<hr>")
             continue
+        cap = re.fullmatch(r"\[table:\s*(.+?)\]", line)
+        if cap:
+            flush()
+            caption = cap.group(1)
+            continue
+        if line.startswith("|"):
+            if para or items or quote:
+                flush()
+            rows.append(line)
+            continue
+        if rows:
+            flush()
         h = re.match(r"(#{2,4})\s+(.*)", line)
         ul = re.match(r"[-*]\s+(.*)", line)
         ol = re.match(r"\d+[.)]\s+(.*)", line)
@@ -186,6 +225,9 @@ def markdown(text):
 
 def plain(text):
     """Markdown to plain text, for the feed and word counts."""
+    text = re.sub(r"(?m)^\s*\|[\s:|-]+\|\s*$\n?", "", text)  # the rule under a table's head
+    text = re.sub(r"(?m)^\s*\|.*$", lambda m: m.group(0).strip().strip("|").replace("|", " "), text)
+    text = re.sub(r"(?m)^\[table:\s*(.+?)\]\s*$", r"\1", text)
     t = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     t = re.sub(r"^---\s*$", "", t, flags=re.M)
     return re.sub(r"[#*`>]", "", t)
