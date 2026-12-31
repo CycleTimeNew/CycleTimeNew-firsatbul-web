@@ -48,7 +48,7 @@ Our borrower is not unusual. The federal bank regulator, OSFI, said in its [2026
 
 ## Moving to another lender
 
-A **straight switch** transfers the same balance and remaining amortization to a new lender. OSFI, the federal bank regulator, [stopped expecting the stress test](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-exempts-uninsured-mortgage-straight-switches-prescribed-mqr-implements-portfolio-lti-limits) on these moves for uninsured mortgages between federally regulated lenders on November 21, 2024. The balance may rise by up to $3,000 to cover costs.
+A **straight switch** transfers the same balance and remaining amortization to a new lender. OSFI, the federal bank regulator, [stopped expecting the stress test](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-exempts-uninsured-mortgage-straight-switches-prescribed-mqr-implements-portfolio-lti-limits) on these moves for uninsured stand-alone mortgages between federally regulated lenders on November 21, 2024. Combined loan plans that include a line of credit are not covered, and a lender can still apply its own test. The balance may rise by up to $3,000 to cover costs.
 
 The new lender will still check income, credit and the property. Borrow more, or lengthen the amortization, and the [stress test](/blog/ca-mortgage-stress-test/) comes back.
 

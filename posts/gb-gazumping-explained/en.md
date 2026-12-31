@@ -8,13 +8,13 @@ country: GB
 keywords: gazumping, what is gazumping, is gazumping legal, gazundering, lock-out agreement
 ---
 
-**Gazumping is when a seller accepts your offer and then takes a higher one from somebody else before the sale is legally binding.** It is lawful in England and Wales because nobody is bound until contracts are exchanged. You cannot rule it out, but you can shorten the risky period and limit what you lose.
+**Gazumping is when a seller accepts your offer and then takes a higher one from somebody else before the sale is legally binding.** It is lawful in England and Wales because nobody is bound until contracts are exchanged. You cannot rule it out, but you can try to reach exchange sooner and limit what you lose.
 
-The gap is long. GOV.UK says buying a home takes [about five months on average](https://www.gov.uk/buying-a-home). For most of that time the buyer is paying for searches, a survey and legal work on a property the seller remains free to sell elsewhere.
+GOV.UK says buying a home takes [about five months on average](https://www.gov.uk/buying-a-home). That figure covers the whole purchase, not only the time between offer and exchange. The government's reform roadmap separately puts the average time from an accepted offer to completion at [around 120 days](https://www.gov.uk/government/consultations/home-buying-and-selling-reform/outcome/home-buying-and-selling-reform-roadmap), and that includes the days after exchange. Neither figure tells you how long the period before exchange will last. Until exchange, the buyer may be paying for searches, a survey and legal work on a property the seller remains free to sell elsewhere.
 
 ## "Sold subject to contract" does not mean sold
 
-The legal position fits in a sentence: an offer is [not legally binding in England and Wales until you exchange contracts](https://www.gov.uk/buying-a-home/making-an-offer). A handshake, an email from the agent and an SSTC board change nothing.
+The legal position is short. In England and Wales, buyer and seller are free to walk away [right up to the exchange of contracts](https://www.gov.uk/buying-a-home/making-an-offer). A handshake, an email from the agent and an SSTC board change nothing.
 
 Agents are often blamed for reporting a late rival bid, but they have a duty to do it. Under the [Estate Agents (Undesirable Practices) Order 1991](https://www.legislation.gov.uk/uksi/1991/861/schedule/3/made), failing to forward offers to the seller promptly and in writing is an undesirable practice. The exception is any type of offer the seller has told the agent in writing not to send. That exception is useful to buyers, as we will see.
 
@@ -39,13 +39,13 @@ The 38% covers a ten-year span, so it is not the chance of being gazumped on any
 
 In Scotland, solicitors make offers in writing and negotiate through formal letters called missives. Either side can still withdraw [until the concluding missive has been signed](https://scotland.shelter.org.uk/housing_advice/housing_options/buying/offer). After that the contract is binding and pulling out is likely to carry a financial penalty.
 
-So it is wrong to say gazumping is impossible in Scotland. The window exists, but it tends to matter less because the survey information is available at the start through the [Home Report](/blog/gb-home-report-scotland/), and competing buyers are usually handled at a closing date before the seller chooses.
+So it is wrong to say gazumping is impossible in Scotland. The window exists until the missives are concluded. One difference is that survey information is available before an offer through the [Home Report](/blog/gb-home-report-scotland/).
 
 ## Steps that reduce the risk
 
 ### Before you offer
 
-Have a mortgage agreement in principle, proof of deposit and a named conveyancer ready. Sellers accept rival bids partly because the first buyer is slow. A slightly lower offer from someone who can instruct a solicitor that day may be worth more than a bigger one from a buyer who has not spoken to a lender. Our guide to [making an offer](/blog/gb-making-an-offer-on-a-house-uk/) explains how to present that position.
+Have a mortgage agreement in principle, proof of deposit and a named conveyancer ready. A seller may turn to a rival if the first buyer is slow. A slightly lower offer from someone who can instruct a solicitor that day may be worth more than a bigger one from a buyer who has not spoken to a lender. Our guide to [making an offer](/blog/gb-making-an-offer-on-a-house-uk/) explains how to present that position.
 
 ### As a condition of the offer
 
@@ -75,7 +75,7 @@ Suppose you have spent £1,200 and the rival is £10,000 higher. The £1,200 is 
 
 The government plans to require **binding conditional contracts**, under which a party that causes a needless collapse would face a penalty while legitimate reasons to withdraw would be allowed. According to its June 2026 roadmap, this will come only after upfront sales packs are established, with legislation when parliamentary time allows. The document places it in the group of actions due by the end of the Parliament. It is not expected to apply in Scotland.
 
-Until then, the rule is unchanged. A buyer in England or Wales has no claim on the home before exchange unless a separate agreement says so.
+Until then, the rule is unchanged. In England and Wales neither side is bound to the sale before exchange. A lock-out or reservation agreement adds only the obligations written into it.
 
 ---
 

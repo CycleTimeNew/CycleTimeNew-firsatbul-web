@@ -33,7 +33,7 @@ Thinner down payments have less room. With 5 percent down, the same buyer could 
 
 ## Read the report before you react
 
-You are entitled to it. On a first-lien home loan, the [CFPB says](https://www.consumerfinance.gov/ask-cfpb/what-are-my-rights-regarding-a-home-appraisal-en-167/), the lender must send you a copy of the appraisal soon after it is delivered, and no later than three days before closing. You can be charged a reasonable fee for the appraisal but not for the copy.
+You are entitled to it. On a first-lien home loan, the [CFPB says](https://www.consumerfinance.gov/ask-cfpb/what-are-my-rights-regarding-a-home-appraisal-en-167/), the lender must send you a copy promptly, with three days before closing as the latest point. The appraisal itself can cost you a reasonable fee. The copy is free.
 
 Check facts first, opinions second:
 
@@ -80,7 +80,7 @@ Set the cap from savings that remain after the down payment, closing costs and a
 
 ## One question worth asking
 
-Would you still pay this price if you were using only your own cash? If the answer is yes, because the home fits and you expect to stay for years, covering a modest gap can be reasonable. If you are counting on fast appreciation to make up the difference, an independent professional has just told you the market evidence points the other way.
+Would you still pay this price if you were using only your own cash? If the answer is yes, because the home fits and you expect to stay for years, covering a modest gap can be reasonable. If you are counting on fast appreciation to make up the difference, remember that an appraisal estimates current value. It does not forecast prices, and future growth is not assured.
 
 ---
 

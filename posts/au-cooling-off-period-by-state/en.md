@@ -33,7 +33,7 @@ The links go to the official page used for each row. The South Australian rule i
 "Five days" means little until you know when day one is.
 
 - **NSW** counts from exchange and ends at 5pm on the fifth business day after it.
-- **Queensland** counts from the day you receive a copy of the contract signed by both sides. It ends at 5pm on the fifth business day.
+- **Queensland** starts on the day you receive a copy of the contract signed by both sides, so that day counts as the first. If the copy arrives on a weekend or public holiday, the period starts on the next business day. It ends at 5pm on the fifth business day.
 - **Victoria** counts from the day *you* sign, [not the day the seller signs](https://www.consumer.vic.gov.au/housing/buying-and-selling-property/buying-property/planning-to-buy-property). If the seller takes two days to respond, part of your time is already gone.
 - **South Australia** starts from the later of signing the contract or receiving the Form 1 disclosure statement. A Form 1 with serious defects [may not start the clock](https://lawhandbook.sa.gov.au/ch23s09s01.php).
 - **ACT and Northern Territory** buyers should ask a local conveyancer when the clock starts as well as how long it runs.
@@ -46,11 +46,11 @@ Ask your conveyancer to write down the exact expiry date and time. Then work to 
 
 Auctions are the big exclusion, and the edges are wider than the auction itself.
 
-In **NSW**, the right disappears if you buy at auction or on the same day after the property is passed in. In **Victoria**, it does not apply if you buy at a public auction or within three clear business days before or after one. In **Queensland**, a registered bidder who negotiates a purchase after the auction is excluded until 5pm on the second business day afterwards. **South Australia** excludes auctions, and a sale on the same day to someone who bid at an auction that failed to sell the property. Its Act has other exceptions, including some sales by tender.
+In **NSW**, the right disappears if you buy at auction or on the same day after the property is passed in. In **Victoria**, a public auction rules it out, and so does a private purchase made close to one: the three clear business days on either side count too. In **Queensland**, a registered bidder who negotiates a purchase after the auction is excluded until 5pm on the second business day afterwards. **South Australia** excludes auctions, and a sale on the same day to someone who bid at an auction that failed to sell the property. Its Act has other exceptions, including some sales by tender.
 
 That turns the order of work around. If you plan to bid, complete the contract review, finance and [building and pest inspection](/blog/au-building-and-pest-inspection-guide/) before auction day. Our article on [property auctions](/blog/au-property-auctions-and-clearance-rates/) covers the rest of the preparation.
 
-Other exclusions apply to some rural, commercial and company purchases. In Victoria there is no cooling-off period if the property is mainly industrial or commercial, or is more than 20 hectares and mainly used for farming. The same goes if you have already signed a contract for the same property on the same terms, or if the buyer is an estate agent or a company.
+Other exclusions apply to some rural, commercial and company purchases. Victoria leaves out mainly industrial or commercial property, and farms larger than 20 hectares. The same goes if you have already signed a contract for the same property on the same terms, or if the buyer is an estate agent or a company.
 
 ## Being asked to waive it
 
@@ -69,7 +69,7 @@ If the right applies, treat it as a deadline for decisions, not a period of rest
 3. **Day three:** read the inspection report and, for a unit, the [strata report](/blog/au-strata-reports-and-levies-explained/). Get quotes for any serious repairs.
 4. **The day before expiry:** decide. Ask for an extension in writing if one answer is missing.
 
-In Victoria and South Australia there is hardly time for all of this, so do as much as you can before signing. An extension is valid only if the seller agrees to it before the period ends.
+In Victoria and South Australia there is hardly time for all of this, so do as much as you can before signing. If you need longer, ask your conveyancer whether an extension is possible, and get any agreement with the seller in writing before the period ends.
 
 ## How to withdraw properly
 

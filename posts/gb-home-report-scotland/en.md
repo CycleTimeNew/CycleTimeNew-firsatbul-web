@@ -8,7 +8,7 @@ country: GB
 keywords: home report scotland, home report, single survey, offers over, home report cost
 ---
 
-**A Home Report is the pack a seller in Scotland must have ready before most homes go on the market: a single survey with a valuation, an energy report and a property questionnaire.** The seller arranges and normally pays for it. Its information must be no more than 12 weeks old when the home is first marketed, but it has no fixed expiry date after that.
+**A Home Report is the pack a seller in Scotland must have ready before most homes go on the market: a single survey with a valuation, an energy report and a property questionnaire.** The seller arranges and normally pays for it. It has to be recent on the day the home is first marketed, with nothing in it older than 12 weeks, but it has no fixed expiry date after that.
 
 For a buyer used to England, this turns the process around. You see a surveyor's view of the property before you bid, not after your offer has been accepted.
 
@@ -27,7 +27,7 @@ Legally, the survey and energy information form one prescribed document and the 
 
 ## What the 12-week rule does and does not say
 
-Many websites say a Home Report "expires after 12 weeks". Regulation 6 says something narrower. The information must relate to a date no earlier than 12 weeks before the home is put on the market. If the home is withdrawn for up to four weeks at a time and then returns, the original marketing date still counts.
+Many websites say a Home Report "expires after 12 weeks". Regulation 6 says something narrower. Count back 12 weeks from the day the home goes on the market: nothing in the pack may be older than that. If the home is withdrawn for up to four weeks at a time and then returns, the original marketing date still counts.
 
 So a report can be six months old and still be legal if the home has been on sale throughout. It may be of little use to your lender, though. Edinburgh firm [Ralph Sayer](https://ralphsayer.com/news-and-insights/home-report-scotland) notes that lenders often ask for a refresh once the inspection is about three months old. The seller usually pays for that too, although it is worth settling the point before you offer.
 

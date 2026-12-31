@@ -14,7 +14,7 @@ The appeal is easy to see. The average 30-year fixed rate was [7.21 percent](htt
 
 ## Why most conventional loans do not qualify
 
-Most conventional mortgages contain a due-on-sale clause. When the home changes hands, the lender can demand the full balance, and a [1982 federal law](https://www.sofi.com/learn/content/due-on-sale-clause/) allows it to enforce that clause.
+Most conventional mortgages contain a due-on-sale clause. When the home changes hands, the lender can demand the full balance, and a 1982 federal law, [as one lender's explainer describes](https://www.sofi.com/learn/content/due-on-sale-clause/), allows it to enforce that clause.
 
 Some transfers generally do not set the clause off. The same explainer lists divorce, inheritance, joint tenancy and a move into a living trust. Those are family situations, not a way for an unrelated buyer to inherit a low rate.
 
@@ -30,7 +30,7 @@ Be wary of anyone suggesting you "take over payments" without telling the lender
 | Main program charge | Processing fee up to $1,800 | Funding fee of 0.5% of the balance, plus a processing fee |
 | Seller's liability | Released through a formal approval | Released when the assumption is approved |
 
-**FHA.** For loans closed on or after December 15, 1989, the assuming borrower must intend to occupy the home as a principal residence or an approved secondary one. The [FHA handbook](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18-Redline.pdf) has no minimum cash investment for an occupant who assumes the full balance, and caps the processing fee at $1,800. Sellers should insist on the formal release.
+**FHA.** If the loan closed on December 15, 1989 or later, whoever takes it over has to plan to live there, either as a main home or as a second home that FHA approves. The [FHA handbook](https://www.hud.gov/sites/default/files/Housing/documents/40001-hsgh-Update-18-Redline.pdf) has no minimum cash investment for an occupant who assumes the full balance, and caps the processing fee at $1,800. Sellers should insist on the formal release.
 
 **VA.** The buyer does not have to be a veteran. VA says the loan must be current and the buyer must qualify on credit and take on full liability. It told servicers with automatic authority to decide within [45 calendar days](https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-23-10.pdf) of a complete application, and the buyer pays a 0.5 percent funding fee unless exempt. The basic processing fee is limited to $300, and since 2024 VA has also allowed an [additional amount based on location](https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-24-05.pdf).
 
@@ -57,9 +57,9 @@ Second loans are possible but add a step. VA does not prohibit them, and its [20
 
 ## What a VA seller gives up
 
-This part gets skipped in listings that shout "assumable at 2.75 percent." When a non-veteran assumes a VA loan, the seller's entitlement stays tied to that house until the loan is paid off. That can limit the seller's ability to buy the next home with a VA loan and no down payment.
+This part gets skipped in listings that shout "assumable at 2.75 percent." When a VA loan is assumed without a substitution of entitlement, which includes every non-veteran buyer, the seller's entitlement stays tied to that house [until the loan is paid in full](https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-23-10.pdf). That can limit the seller's ability to buy the next home with a VA loan and no down payment.
 
-It can be avoided if the buyer is an eligible veteran who will live in the home and agrees to substitute their own entitlement. VA created a [form for sellers](https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-24-09.pdf) in 2024 to acknowledge the effect. A seller asked to accept this trade can reasonably ask for something in return.
+It can be avoided if the buyer is an eligible veteran who will live in the home, has enough entitlement of their own and agrees to substitute it. VA created a [form for sellers](https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-24-09.pdf) in 2024 to acknowledge the effect. A seller asked to accept this trade can reasonably ask for something in return.
 
 ## Making it work in a contract
 
@@ -70,7 +70,7 @@ It can be avoided if the buyer is an eligible veteran who will live in the home 
 5. Order an inspection and a title search. An assumption does not check either for you.
 6. For the seller: do not close without the written release of liability.
 
-Remember that mortgage insurance comes along too. An FHA loan's annual premium continues for the new owner under the original terms, and an escrow balance usually has to be settled with the seller.
+Remember that mortgage insurance comes along too. An FHA loan's annual premium continues for the new owner under the original terms, and you should ask the servicer how any escrow balance will be handled.
 
 ## When it is not worth the effort
 

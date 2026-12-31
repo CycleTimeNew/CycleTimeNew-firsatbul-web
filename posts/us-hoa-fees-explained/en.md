@@ -58,7 +58,7 @@ A special assessment is an extra charge when the regular budget cannot pay for s
 
 Rules on reserves are tightening in two places buyers should know about.
 
-**Fannie Mae condo projects.** The standard full review has looked for a budget that puts [at least 10 percent of assessment income](https://selling-guide.fanniemae.com/sel/b4-2.2-01/full-review-process) into reserves, or an acceptable reserve study. Lending rules change, so ask the lender which version applies on your application date. A building that falls short can become harder to finance, which affects your resale as much as your purchase.
+**Fannie Mae condo projects.** The standard full review has looked for a budget that puts [at least 10 percent of assessment income](https://selling-guide.fanniemae.com/sel/b4-2.2-01/full-review-process) into reserves, or an acceptable reserve study. The National Association of Realtors says this [rises to 15 percent](https://www.nar.realtor/news/washington-report/changes-in-condominium-underwriting-guidelines) for full reviews beginning in January 2027. Ask the lender which version applies to the building you want. A building that falls short can become harder to finance, which affects your resale as much as your purchase.
 
 **Florida condos.** Residential condo buildings of three or more habitable stories need a [structural integrity reserve study](http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0718/Sections/0718.112.html) at least every 10 years, covering items such as the roof and load-bearing structure. If you are buying there, ask for the study and for how the budget responds to it.
 

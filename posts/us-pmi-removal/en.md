@@ -10,7 +10,7 @@ country: US
 
 **On most conventional US home loans you can ask in writing to cancel PMI when the balance reaches 80 percent of the home's original value, and the servicer must end it when the balance is scheduled to reach 78 percent, provided you are current.** A rise in your home's value may get you there sooner, but that route follows the loan owner's rules, not the federal statute.
 
-"Original value" is the phrase that trips people up. For a purchase it means the lower of the contract price and the appraised value on the day you bought, not what the house is worth now.
+"Original value" is the phrase that trips people up. For a purchase it means the lower of the contract price and the appraised value on the day you bought, not what the house is worth now. If you have refinanced, it is [the appraised value at the time you refinanced](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/).
 
 ## Three exits written into federal law
 
@@ -61,13 +61,13 @@ Do not order your own appraisal first. The servicer usually must arrange the val
 
 ## FHA insurance is a different product
 
-FHA loans carry a mortgage insurance premium, or MIP, and the 80 and 78 percent rules above do not apply. Under HUD's [2023 premium schedule](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf), which still appears in the FHA handbook edition revised in August 2026, a loan with a term longer than 15 years and a starting loan-to-value of 90 percent or less pays annual MIP for 11 years. Above 90 percent, it lasts for the whole mortgage term.
+FHA loans carry a mortgage insurance premium, or MIP, and the 80 and 78 percent rules above do not apply. Under HUD's [2023 premium schedule](https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf), which still appears in the FHA handbook edition revised in August 2026, a loan endorsed on or after March 20, 2023, with a term longer than 15 years and a starting loan-to-value of 90 percent or less, pays annual MIP for 11 years. For an older loan, ask the servicer which schedule applies. Above 90 percent, it lasts for the whole mortgage term.
 
 That means a typical FHA borrower with 3.5 percent down does not outgrow the premium. The common way out is to refinance into a conventional loan once equity and credit allow, and that only makes sense if the new rate and closing costs do not eat the savings. The [FHA loan guide](/blog/us-fha-loan-first-time-home-buyer/) covers the front end of that choice.
 
 ## Tax treatment changed for 2026
 
-The mortgage insurance deduction had expired for 2025 returns, as [IRS Publication 936](https://www.irs.gov/publications/p936) says. It is back for 2026. The IRS's [draft Publication 936 for 2026](https://www.irs.gov/pub/irs-dft/p936--dft.pdf) says the itemized deduction for qualified mortgage insurance premiums has been reinstated, and the [draft Schedule A instructions](https://www.irs.gov/pub/irs-dft/i1040sca--dft.pdf) limit it to insurance contracts issued after December 31, 2006. You must itemize. The amount shrinks once adjusted gross income passes $100,000, or $50,000 if you are married and file separately, and is gone above $109,000, or $54,500. Both documents are drafts, so check the final versions before you file.
+The mortgage insurance deduction had expired for 2025 returns, as [IRS Publication 936](https://www.irs.gov/publications/p936) says. It is back for 2026. The IRS's [draft Publication 936 for 2026](https://www.irs.gov/pub/irs-dft/p936--dft.pdf) says the itemized deduction for qualified mortgage insurance premiums has been reinstated, and the [draft Schedule A instructions](https://www.irs.gov/pub/irs-dft/i1040sca--dft.pdf) limit it to insurance contracts issued after December 31, 2006, in connection with home acquisition debt secured by your first or second home. You must itemize. The amount shrinks once adjusted gross income passes $100,000, or $50,000 if you are married and file separately, and is gone above $109,000, or $54,500. Both documents are drafts, so check the final versions before you file.
 
 ## What to send
 

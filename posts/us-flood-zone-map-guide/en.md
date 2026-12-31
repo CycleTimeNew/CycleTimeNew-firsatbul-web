@@ -75,7 +75,7 @@ The numbers support being careful. FEMA says that from 2014 to 2024 almost [one-
 
 ## If you think the zone is wrong
 
-A Letter of Map Amendment, or LOMA, officially amends the map when a property is believed to have been placed in a high-risk zone by mistake. You may need elevation data certified by a surveyor or engineer. FEMA's [program guide](https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-answers-to-questions-about-nfip-brochure-06-2023.pdf) says one can generally be issued within 60 days of receiving the needed information.
+A Letter of Map Amendment, or LOMA, officially amends the map when a property is believed to have been placed in a high-risk zone by mistake. You may need elevation data certified by a surveyor or engineer. FEMA's [program guide](https://agents.floodsmart.gov/sites/default/files/media/document/2025-07/fema-answers-to-questions-about-nfip-brochure-06-2023.pdf) says to expect a decision within about 60 days once FEMA has everything it needs.
 
 A LOMA can remove the federal requirement. The lender may still ask for insurance as its own condition. Ask whether the seller already has a letter.
 

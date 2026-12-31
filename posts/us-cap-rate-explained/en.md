@@ -41,7 +41,7 @@ Asking price: $480,000. Each unit rents for $1,900 a month. The figures are inve
 | **Net operating income** | **$24,954** |
 | **Cap rate at $480,000** | **5.20%** |
 
-A listing for this duplex could easily advertise "9.5 percent." Divide the scheduled rent by the price and that is what you get. It is a gross yield with every expense left out, and the gap between 9.5 and 5.2 is the entire cost of owning the building.
+A listing for this duplex could easily advertise "9.5 percent." Divide the scheduled rent by the price and that is what you get. It is a gross yield with every expense left out. The gap between 9.5 and 5.2 is the vacancy allowance plus the operating costs in the table, before any loan payment or income tax.
 
 ## What belongs in the income figure
 
