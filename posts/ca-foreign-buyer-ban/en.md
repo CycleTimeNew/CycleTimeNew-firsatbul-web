@@ -7,6 +7,7 @@ slug: ca-foreign-buyer-ban
 category: buying-and-deal-analysis
 country: CA
 keywords: foreign buyer ban canada, can foreigners buy property in canada, prohibition on purchase of residential property by non-canadians, canada foreign buyer ban exemptions
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Canada's ban on home purchases by non-Canadians has been extended and is now due to end on January 1, 2029.** It covers most homes in and around cities and larger towns. There are real exemptions for certain workers, students, refugees and spouses of Canadians. An exemption for new homes has been announced but was not in force on December 30, 2026.

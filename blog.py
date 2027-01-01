@@ -629,10 +629,11 @@ def post_page(cfg, blog, post):
     cta = cfg["cta"].get(lang) or cfg["cta"].get("en")
     home = home_rel(cfg, lang, up)
     icon = f'<img src="{up}{cfg["icon"]}" width="56" height="56" alt="">' if cfg.get("icon") else ""
+    note = f'<span class="cta-note">{esc(post["cta_note"])}</span>' if post.get("cta_note") else ""
     body = (f'<article class="post"><header class="post-head"><p class="post-date">{when}</p>'
             f'<h1>{esc(post["title"])}</h1><p class="post-lead">{esc(post["description"])}</p></header>'
             f'<div class="prose">{markdown(live_links(post["body"], blog[lang]["posts"], blog_root(cfg, lang)))}</div></article>'
-            f'<div class="post-cta">{icon}<p><strong>{esc(cfg["name"])}</strong></p>'
+            f'<div class="post-cta">{icon}<p><strong>{esc(cfg["name"])}</strong>{note}</p>'
             f'<a class="pill" href="{home}#{cfg["cta_anchor"]}">{esc(cta)}</a></div>{more}')
     words = len(plain(post["body"]).split())
     article = {

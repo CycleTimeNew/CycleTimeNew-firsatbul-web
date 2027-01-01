@@ -7,6 +7,7 @@ slug: au-cooling-off-period-by-state
 category: buying-and-deal-analysis
 country: AU
 keywords: cooling off period property, cooling off period nsw, cooling off period victoria, cooling off period qld, property contract cooling off
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **The property cooling-off period is five business days in New South Wales and Queensland, three in Victoria and two in South Australia, while Western Australia has no automatic right.** The cost of withdrawing also differs: 0.25% of the price in New South Wales, up to 0.25% in Queensland, the greater of $100 or 0.2% in Victoria, and in South Australia the deposit you paid, if it was no more than $100. Each state has exceptions, and buying at auction is one in all four. Tasmania is covered below the table. The ACT and Northern Territory are not covered here, so check their rules locally.

@@ -7,6 +7,7 @@ slug: us-assumable-mortgages
 keywords: assumable mortgage, assumable mortgages, va loan assumption, fha loan assumption, assume a mortgage
 category: mortgage-and-financing
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **An assumable mortgage lets a buyer take over the seller's existing loan, with its interest rate, balance and remaining term. In the US this mainly means FHA, VA and USDA loans. The buyer must be approved, and must pay the seller the difference between the price and the loan balance.** That difference is where most attempts stop.

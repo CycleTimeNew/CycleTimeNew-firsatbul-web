@@ -7,6 +7,7 @@ slug: us-cap-rate-explained
 keywords: cap rate, capitalization rate, cap rate formula, net operating income, rental property cap rate
 category: investment-and-tax
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A cap rate is a property's yearly net operating income divided by its price or value. A building that nets $30,000 and sells for $500,000 trades at a 6 percent cap rate.** It describes the property as if it had been bought with cash, so it says nothing about your loan, your taxes or whether the price will rise.

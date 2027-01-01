@@ -6,6 +6,7 @@ slug: us-debt-to-income-ratio-mortgage
 keywords: debt to income ratio mortgage, how much house can i afford, dti ratio, maximum dti for mortgage, how much house can i afford based on salary
 category: mortgage-and-financing
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Your debt-to-income ratio, or DTI, is all your monthly debt payments, including the new mortgage, divided by your gross monthly income. Fannie Mae's published limit is 50 percent for loans its software approves and 36 to 45 percent for loans underwritten by hand. Those limits are for loans sold to Fannie Mae; FHA, VA and other loans have their own rules. What you can live with is usually lower.**

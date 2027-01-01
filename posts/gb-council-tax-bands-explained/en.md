@@ -5,6 +5,7 @@ date: 2027-01-01
 slug: gb-council-tax-bands-explained
 category: ownership-costs
 country: GB
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 keywords: council tax bands, council tax band check, challenge council tax band, council tax bands explained, council tax bands scotland
 ---
 
@@ -33,7 +34,7 @@ The [Valuation Office](https://www.gov.uk/guidance/understand-how-council-tax-ba
 
 ## What a band costs
 
-The band is one part of the bill. The other is the yearly amount for band D, which also includes charges from other local bodies. Every other band is a fixed proportion of it.
+The band is one part of the bill. The other is the yearly amount for band D. In England and Wales it also includes charges from other local bodies. Every other band is a fixed proportion of it.
 
 - **England:** the average band D bill is [£2,392 for 2026-27](https://www.gov.uk/government/statistics/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027/council-tax-levels-set-by-local-authorities-in-england-2026-to-2027), up 4.9%. The average per home is lower, at £1,868.
 - **Wales:** the average band D bill is [£2,283 for 2026-27](https://www.gov.wales/council-tax-levels-april-2026-march-2027-html), up 5.2%. It runs from £2,013 in Cardiff to £2,594 in Merthyr Tydfil.
@@ -55,7 +56,7 @@ Wales publishes its proportions in ninths, which makes the steps easy to see. Th
 
 Look at the gap between D and E: about £507 a year on these averages. A buyer deciding between two similar houses can treat that as a running cost, like a service charge.
 
-**Scotland:** we have no average to quote, but the upper bands climb more steeply than in Wales. In [Edinburgh's 2026-27 charges](https://www.edinburgh.gov.uk/council-tax/council-tax-bands), band D is £1,626.05 and band H is £3,983.82, which is 2.45 times as much. In Wales band H is twice band D. The Edinburgh bill also lists water and sewerage, which bring band D to £2,278.37.
+**Scotland:** we have no average to quote. In the one council we checked, the upper bands climb more steeply than in Wales. In [Edinburgh's 2026-27 charges](https://www.edinburgh.gov.uk/council-tax/council-tax-bands), band D is £1,626.05 and band H is £3,983.82, which is 2.45 times as much. In Wales band H is twice band D. The Edinburgh bill also lists water and sewerage, which bring band D to £2,278.37.
 
 **Second and empty homes** can cost more. [GOV.UK](https://www.gov.uk/council-tax/second-homes-and-empty-properties) says a council can charge up to twice the normal bill on a second home, and up to four times on a home empty for at least 10 years. It says the rules are different in Scotland. We have not checked the limits in Wales, so ask the council there.
 
@@ -67,11 +68,11 @@ Ask two more questions about any home you are serious about.
 
 ### Has it been extended?
 
-In England and Wales, a home that has grown since it was first assessed [may move to a higher band when it is next sold](https://www.gov.uk/guidance/understand-how-council-tax-bands-are-assessed). Some changes count sooner. Adding a self-contained annexe is the example the Valuation Office gives. In Scotland, a rise in value from building work [takes effect from the next sale](https://www.saa.gov.uk/council-tax/council-tax-proposals/). So the seller's current bill may not be yours. If the kitchen extension or loft room looks newer than the rest, check what the next band up would cost.
+In England and Wales, a home that has grown since it was first assessed [may move to a higher band when it is next sold](https://www.gov.uk/guidance/understand-how-council-tax-bands-are-assessed). Some changes count sooner. Adding a self-contained annexe is the example the Valuation Office gives. In Scotland, a band change after building work that adds value [takes effect only from the next sale](https://www.saa.gov.uk/council-tax/council-tax-proposals/). So the seller's current bill may not be yours. If the kitchen extension or loft room looks newer than the rest, check what the next band up would cost.
 
 ### Is there an annexe?
 
-In England and Wales, a self-contained annexe [must have its own band](https://www.gov.uk/guidance/understand-how-council-tax-bands-are-assessed). Two bands can mean two bills, though relief may be available from the council. What counts is the physical layout, not who sleeps there.
+In England and Wales, a self-contained annexe [must have its own band](https://www.gov.uk/guidance/understand-how-council-tax-bands-are-assessed). Two bands can mean two bills, though relief may be available from the council. What counts is the physical layout, not who sleeps there. In Scotland, altering a home to [create two or more self-contained units](https://www.saa.gov.uk/council-tax/ct-changes/) can also change the band, so ask the assessor.
 
 Add the answer to your other running costs. Our guide to the [cost of buying a house](/blog/gb-cost-of-buying-a-house-uk/) lists the one-off ones.
 
@@ -89,7 +90,7 @@ The six months run from the day you became the council tax payer. GOV.UK notes t
 
 ## Evidence that works in England and Wales
 
-This section does not apply in Scotland, where the assessor's proposal page sets out the grounds.
+The evidence rules in this section do not apply in Scotland, where the assessor's proposal page sets out the grounds.
 
 For a review, GOV.UK asks for up to [five similar homes in a lower band](https://www.gov.uk/challenge-council-tax-band/do-not-have-a-legal-right-to-make-a-challenge). They should match yours in type, size, age and style, and be on the same street or estate if you live in a town.
 
@@ -112,9 +113,9 @@ Check your discounts as well as your band. You can get [25% off](https://www.gov
 
 ## Changes already announced
 
-**England:** a separate [High Value Council Tax Surcharge](https://www.gov.uk/government/publications/high-value-council-tax-surcharge/high-value-council-tax-surcharge) is due from April 2028 on homes worth £2 million or more in 2026. It ranges from £2,500 to £7,500 a year and falls on the owner, not the tenant. The existing bands stay.
+**England:** a separate [High Value Council Tax Surcharge](https://www.gov.uk/government/publications/high-value-council-tax-surcharge/high-value-council-tax-surcharge) is due from April 2028 on homes worth £2 million or more in 2026. It starts at £2,500 to £7,500 a year, depending on the value, and falls on the owner, not the tenant. It rises with CPI inflation from 2029-30. Some types of property are exempt or get a discount. A home left unoccupied and largely unfurnished for 12 months or more pays a 100% premium. The existing bands stay.
 
-**Wales:** a revaluation had been set for April 2028. In November 2026 ministers laid a [draft order](https://www.gov.wales/written-statement-laying-council-tax-revaluation-year-amendment-wales-order-2026) to move it to April 2032. It needed approval by the Senedd, with a debate expected in December 2026. We could not confirm the result, so treat both dates as open until you have checked.
+**Wales:** a revaluation had been set for April 2028. In November 2026 ministers laid a [draft order](https://www.gov.wales/written-statement-laying-council-tax-revaluation-year-amendment-wales-order-2026) to move it to April 2032. The Senedd [approved it on 15 December 2026](https://record.senedd.wales/Plenary/16476), by 79 votes to 8 with 2 abstentions. We have not checked that the order has since been formally made.
 
 **Scotland:** we have not checked for planned changes.
 

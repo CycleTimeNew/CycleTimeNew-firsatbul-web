@@ -6,6 +6,7 @@ slug: gb-epc-rating-explained
 category: surveys-and-condition
 country: GB
 keywords: epc rating, epc rating bands, energy performance certificate, epc rating c, minimum epc rating for renting
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **An EPC rating grades a home's energy efficiency from A (best) to G (worst), using a score of 1 to 100, and the certificate lasts 10 years.** Sellers need one before marketing a home, and landlords in England and Wales generally cannot let a property rated below E. A new-style certificate and a tougher rental standard have both been announced, but neither was in force at the end of December 2026.

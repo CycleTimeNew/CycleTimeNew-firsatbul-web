@@ -7,6 +7,7 @@ slug: gb-gazumping-explained
 category: buying-and-deal-analysis
 country: GB
 keywords: gazumping, what is gazumping, is gazumping legal, gazundering, lock-out agreement
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Gazumping is when a seller accepts your offer and then takes a higher one from somebody else before the sale is legally binding.** It is lawful in England and Wales because nobody is bound until contracts are exchanged. You cannot rule it out, but you can try to reach exchange sooner and limit what you lose.

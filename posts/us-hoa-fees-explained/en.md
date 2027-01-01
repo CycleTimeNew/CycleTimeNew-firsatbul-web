@@ -7,6 +7,7 @@ slug: us-hoa-fees-explained
 keywords: hoa fees, hoa dues, condo fees, special assessment, hoa reserve fund, average hoa fee
 category: ownership-costs
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **HOA fees are recurring charges that owners pay a homeowners or condo association to run and repair shared property. Among US owners who paid them in 2024, the median was $135 a month, but the range is wide and the fee can rise or be joined by a one-time special assessment.** Lenders count the fee against your income, so it affects how much house you can finance as well as what you pay each month.
