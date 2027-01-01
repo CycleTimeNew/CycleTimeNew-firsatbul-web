@@ -7,7 +7,7 @@ slug: de-grunderwerbsteuer-erklaert
 category: kaufnebenkosten-und-steuern
 country: DE
 trend_keyword: was ist grunderwerbsteuer
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Die Grunderwerbsteuer ist eine Steuer, die beim Kauf eines Grundstücks oder einer Immobilie in Deutschland anfällt und in der Regel vom Käufer gezahlt wird.** Die Höhe richtet sich nach dem Kaufpreis und dem Steuersatz des Bundeslandes, in dem die Immobilie liegt. Sie gehört zu den wichtigsten Kaufnebenkosten.

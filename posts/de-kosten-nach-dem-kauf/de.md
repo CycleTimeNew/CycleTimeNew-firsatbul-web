@@ -7,7 +7,7 @@ slug: de-kosten-nach-dem-kauf
 category: kosten
 country: DE
 trend_keyword: instandhaltung immobilie
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Die Kosten nach dem Kauf sind alles, was der Preisabschlag in den ersten fünf Jahren wieder abgeben muss: aufgeschobene Instandhaltung, dünne Rücklage, Sonderumlage, Leerstand und höhere Versicherung.** Die [Kaufnebenkosten](/de/blog/de-nebenkosten-beim-hauskauf/) sind die Rechnung für den Übergang. Diese Rechnung beginnt am Tag danach. Eine Wohnung 35.000 Euro unter dem Median kann ein Fund sein. Sie kann auch die Anzahlung auf ein Dach, eine leere Rücklage und zwei Monate ohne Miete sein.

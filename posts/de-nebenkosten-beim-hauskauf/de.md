@@ -7,7 +7,7 @@ slug: de-nebenkosten-beim-hauskauf
 category: kaufnebenkosten-und-steuern
 country: DE
 trend_keyword: nebenkosten beim hauskauf
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Nebenkosten beim Hauskauf sind alle Kosten, die zusätzlich zum Kaufpreis einer Immobilie anfallen, etwa Grunderwerbsteuer, Notar- und Grundbuchgebühren sowie gegebenenfalls eine Maklerprovision.** Sie können einen erheblichen Anteil des Gesamtbudgets ausmachen und müssen meist aus Eigenkapital bezahlt werden.

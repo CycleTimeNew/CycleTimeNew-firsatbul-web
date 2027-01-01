@@ -68,7 +68,7 @@ A 12-year payback is not "good" and a 25-year payback is not "bad" until you com
 
 [Rent versus buy](/blog/us-rent-vs-buy-how-to-compare/) answers a housing question for someone who might live there. Cash-on-cash answers a different question: what the building returns on capital if someone else lives there. Running both on the same home is useful. Averaging them into one score is not.
 
-Price the purchase against similar listings before you trust the rent math. A high cash-on-cash on an overpriced unit disappears when rent was optimistic and the price was not. [Fırsat Bul](/#analiz) compares a listing with similar ones in the same district using median price per square meter. Its store pages say its listings, prices and districts cover Türkiye. If the price gap is imaginary, the return built on that price is imaginary too.
+Price the purchase against similar listings before you trust the rent math. A high cash-on-cash on an overpriced unit disappears when rent was optimistic and the price was not. [Fırsat Bul](/#analiz) compares a listing with similar ones in the same district using median price per square meter. Its App Store and Google Play pages say its listings, prices and districts cover Türkiye. If the price gap is imaginary, the return built on that price is imaginary too.
 
 ## A five-line screen
 

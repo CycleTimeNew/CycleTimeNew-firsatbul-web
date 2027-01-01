@@ -7,7 +7,7 @@ slug: de-energieausweis-beim-immobilienkauf
 category: gebaeude-und-zustand
 country: DE
 trend_keyword: energieausweis immobilienkauf
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Der Energieausweis ist ein Dokument, das die energetische Qualität eines Gebäudes beschreibt und Käufern sowie Mietern hilft, den Energiebedarf oder Energieverbrauch einzuschätzen.** Bei Verkauf oder Vermietung muss er Interessenten in der Regel vorgelegt werden.

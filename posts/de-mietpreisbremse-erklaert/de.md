@@ -7,7 +7,7 @@ slug: de-mietpreisbremse-erklaert
 category: miete-und-recht
 country: DE
 trend_keyword: was ist die mietpreisbremse
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Die Mietpreisbremse ist eine Regelung im deutschen Mietrecht, nach der die Miete bei der Wiedervermietung einer Wohnung in ausgewiesenen Gebieten mit angespanntem Wohnungsmarkt grundsätzlich nur begrenzt über der ortsüblichen Vergleichsmiete liegen darf.** Die Bundesländer bestimmen, in welchen Gebieten sie gilt.

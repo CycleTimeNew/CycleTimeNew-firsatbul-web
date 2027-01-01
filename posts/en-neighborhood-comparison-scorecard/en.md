@@ -54,7 +54,7 @@ Do not add a bonus point for a planned transit line until it is funded and under
 
 If children would enroll, note school distance and whether a place is available. A league table is a weak proxy for the street. Write the minutes. Do not write "best schools" as if it were a meter reading. The card does not forecast that a place is "up and coming," and it does not replace a survey or a flood policy.
 
-[Fırsat Bul](/#firsat) compares a listing with similar homes in the same district and shows a median price per square meter. Its store pages say its listings, prices and districts cover Türkiye. The scorecard explains why one doorway inside that district deserves to sit off the median. Keep both on the same page: gap on the left, total on the right. When they disagree, visit again before you bid.
+[Fırsat Bul](/#firsat) compares a listing with similar homes in the same district and shows a median price per square meter. Its App Store and Google Play pages say its listings, prices and districts cover Türkiye. The scorecard explains why one doorway inside that district deserves to sit off the median. Keep both on the same page: gap on the left, total on the right. When they disagree, visit again before you bid.
 
 ## Frequently Asked Questions
 

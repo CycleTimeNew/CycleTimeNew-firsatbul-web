@@ -24,7 +24,7 @@ A long count means the current price has failed a market test. It does not tell 
 - **Season.** A dark month produces dark counts. Compare with last year's same month if you can, or with homes that listed in the same week. A home that is slow in a slow week is not the same as a home that is slow in a rush.
 - **A changed asking price.** Forty days at one price and ten days at a new price are two experiments. The second experiment is the one you are being asked to join. Judge that price, not the ghost of the first.
 
-[Fırsat Bul](/#analiz) shows how fresh a listing is beside the median gap. Its store pages say its listings, prices and districts cover Türkiye. Freshness without a gap is a new listing. A gap without freshness may be a stale price everyone else has already declined. You want to know which one you are holding.
+[Fırsat Bul](/#analiz) shows how fresh a listing is beside the median gap. Its App Store and Google Play pages say its listings, prices and districts cover Türkiye. Freshness without a gap is a new listing. A gap without freshness may be a stale price everyone else has already declined. You want to know which one you are holding.
 
 ## Read the size of the cut
 

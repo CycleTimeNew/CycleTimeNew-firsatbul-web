@@ -7,7 +7,7 @@ slug: de-preisabschlag-ampelsystem
 category: bewertung
 country: DE
 trend_keyword: immobilie unter wert
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Ein Preisabschlag ist der Abstand eines Angebots zum Median vergleichbarer Inserate. Unterbewertet ist das Angebot erst, wenn Sie den Abstand in einem Satz erklären können, der einer Prüfung standhält.** „Der Eigentümer muss schnell verkaufen“ ist ein Satz ohne Beleg. „Die Wohnung ist nicht teilungsgenehmigungsfähig vermietet und die Bank finanziert sie so nicht“ ist ein Satz mit Konsequenz. Das Ampelsystem sortiert diese Sätze.

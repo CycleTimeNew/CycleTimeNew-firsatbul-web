@@ -62,7 +62,7 @@ Recompute. Do not recall how the conversation felt.
 - New price above the walk-away: the answer is no, even if it is "only" a few thousand over. A few thousand is the repair contingency you just deleted.
 - A cut from a fantasy ask that still sits on the median: that is not a bargain. Thank them and restate the comparable, not the percentage off their original ask.
 
-[Fırsat Bul](/#analiz) is useful before this conversation and clumsy during it. Its store pages say its listings, prices and districts cover Türkiye. Use the app to see the median gap and the freshness of the comparables while you build the sheet. When you are on the phone, the sheet is the tool. A live score is not a walk-away price.
+[Fırsat Bul](/#analiz) is useful before this conversation and clumsy during it. Its App Store and Google Play pages say its listings, prices and districts cover Türkiye. Use the app to see the median gap and the freshness of the comparables while you build the sheet. When you are on the phone, the sheet is the tool. A live score is not a walk-away price.
 
 One offer at a time, unless you have the cash and the appetite to be bound twice. Two walk-away numbers are fine. Two deposits "to hold it" are how checklists get abandoned.
 

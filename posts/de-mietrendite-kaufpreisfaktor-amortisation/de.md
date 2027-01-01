@@ -7,7 +7,7 @@ slug: de-mietrendite-kaufpreisfaktor-amortisation
 category: rendite
 country: DE
 trend_keyword: mietrendite berechnen
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Die Bruttomietrendite setzt die Jahresnettokaltmiete ins Verhältnis zum Kaufpreis. Der Kaufpreisfaktor ist ihr Kehrwert: wie viele Jahresnettokaltmieten im Kaufpreis stecken. Die Amortisation in Jahren ist derselbe Faktor, solange Sie keine Kosten abziehen.** Sobald Hausgeld, Leerstand und Instandhaltung abgehen, wird aus dem Faktor eine längere, ehrlichere Zahl. Alle drei Kennzahlen beschreiben die Gegenwart. Keine sagt, ob der Preis in fünf Jahren höher steht.

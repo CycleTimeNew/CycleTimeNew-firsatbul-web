@@ -7,7 +7,7 @@ slug: de-verhandeln-mit-vergleichswerten
 category: verhandlung
 country: DE
 trend_keyword: immobilienpreis verhandeln
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Verhandeln heißt, drei Preise vor dem Gespräch festzulegen: Eröffnung, Ziel und Schmerzgrenze. Alle drei hängen am Median vergleichbarer Angebote, nicht am Tonfall des Inserats.** Fehlt eine der drei Zahlen, zieht der Angebotspreis das Gespräch. Sie merken es daran, dass Sie „ein bisschen unter dem Inserat“ sagen, ohne zu wissen, wo der Median liegt.

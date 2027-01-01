@@ -7,7 +7,7 @@ slug: de-maklerprovision-wer-zahlt
 category: kaufnebenkosten-und-steuern
 country: DE
 trend_keyword: wer zahlt maklerprovision
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Die Maklerprovision ist die Vergütung, die ein Immobilienmakler für die Vermittlung eines Kaufvertrags erhält, wenn durch seine Tätigkeit ein Vertrag zustande kommt.** Seit einer Gesetzesänderung gelten für den Kauf von Wohnungen und Einfamilienhäusern durch Verbraucher besondere Regeln zur Kostenverteilung.

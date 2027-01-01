@@ -7,7 +7,7 @@ slug: de-stadtteil-scorecard-mikrolage
 category: lage
 country: DE
 trend_keyword: stadtteil vergleichen
-cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Eine Stadtteil-Scorecard stellt zwei Lagen dieselben zehn Fragen, vergibt Punkte von 1 bis 5 und liest die Summe neben dem Quadratmeterpreis.** Der Median eines Bezirks ist richtig und trotzdem blind für die Straße. Eine Bahnstation, die auf der Karte acht Gehminuten entfernt ist, kann im Nieselregen fünfzehn sein. Ein Kran zwei Blocks weiter ist kein Gefühl, er ist künftiges Angebot.

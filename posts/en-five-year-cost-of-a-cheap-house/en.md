@@ -51,7 +51,7 @@ Change the facts. Named repairs 8,000, no assessment, no insurance gap, a 500 an
 
 Leave out furniture you would have bought anyway, a renovation you want but do not need, and hoped-for appreciation as a negative cost. Five years is long enough to expose a bad roof and short enough that you still remember the asking price.
 
-[Fırsat Bul](/#analiz), whose store pages say its listings, prices and districts cover Türkiye, shows the gap against similar listings. The sheet tells you whether you get to keep it. Run it before the offer and again after the inspection changes the repair line. The second run is the one that counts.
+[Fırsat Bul](/#analiz), whose App Store and Google Play pages say its listings, prices and districts cover Türkiye, shows the gap against similar listings. The sheet tells you whether you get to keep it. Run it before the offer and again after the inspection changes the repair line. The second run is the one that counts.
 
 If you are financing, the monthly shortfall belongs here too. A discount that increases the loan because of a rehab budget can raise the payment enough to matter. [Cash-on-cash return](/blog/en-cash-on-cash-and-payback/) is the annual version of that question. Use it when there is rent. Use this five-year sum even when you will live in the house and no yield exists to hide behind.
 
