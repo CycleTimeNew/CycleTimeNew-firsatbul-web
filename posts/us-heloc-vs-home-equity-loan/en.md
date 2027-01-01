@@ -1,0 +1,98 @@
+---
+title: HELOC vs Home Equity Loan: How the Two Compare
+description: A home equity loan is a fixed lump sum. A HELOC is a credit line with a rate that moves. Payments worked through, the three-day right to cancel and the tax rule.
+date: 2027-01-01
+slug: us-heloc-vs-home-equity-loan
+category: mortgage-and-financing
+country: US
+keywords: heloc vs home equity loan, home equity line of credit, home equity loan, heloc pros and cons, heloc draw period
+---
+
+**A home equity loan pays you one lump sum, usually at a fixed rate, and you repay it in equal payments. A home equity line of credit (HELOC) lets you borrow, repay and borrow again up to a limit, usually at a rate that moves. Choose by whether you know the full cost today. With both, your home is the collateral, and you could lose it if you cannot pay.**
+
+If you already have a mortgage, either one is a [second mortgage](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/). You pay it on top of the first.
+
+## Side by side
+
+[table: Home equity loan and HELOC compared, based on Consumer Financial Protection Bureau guidance, checked January 2027]
+| | Home equity loan | HELOC |
+|---|---|---|
+| How you get the money | All at once | As you need it, up to a limit |
+| Interest rate | Usually fixed | Usually variable |
+| Payment | The same each month on a fixed rate | Changes with the balance and the rate |
+| You pay interest on | The full amount from day one | Only what you have drawn |
+| If you need more later | Apply for a new loan | Draw again, while the draw period lasts |
+| Main surprise | Borrowing more than you needed | The jump when repayment begins |
+
+## The HELOC has two halves
+
+During the **draw period**, which could last [10 years, for example](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-line-of-credit-heloc-en-107/), you can take money out and make payments based on the balance. Then comes the **repayment period**, often 10 or 20 years. You can no longer borrow, and payments are often much higher. On some plans the whole balance is due at once.
+
+Ask the lender one question before anything else: "What will my payment be in the first month after the draw period ends?" If the answer is vague, the plan is not ready to sign.
+
+## The same $40,000, worked through
+
+These rates are invented for the example. They are not offers or averages.
+
+[table: Example payments on $40,000 borrowed, using made-up rates]
+| Case | Monthly payment |
+|---|---|
+| Home equity loan, 8% fixed, 15 years | $382 |
+| HELOC in the draw period, 8.5%, interest only | $283 |
+| The same HELOC in repayment over 20 years, 8.5% | $347 |
+| The same HELOC in repayment over 20 years, if the rate has risen to 10.5% | $399 |
+
+The HELOC looks about $99 a month cheaper at the start. None of that $283 reduces the $40,000. After years of interest-only payments you would still owe all of it, and the payment then goes up.
+
+The loan costs more each month from the first day, and every payment cuts the balance. Over the 15 years the interest comes to about $28,800.
+
+Now change one fact. Suppose the work is done in stages and you draw only $15,000 in the first year. The HELOC charges interest on $15,000. The loan charges it on the full $40,000. That is the case a credit line was made for.
+
+## Which fits which job
+
+**A home equity loan** suits one cost with a firm price: a roof quote you have accepted, or a single debt you want on a fixed schedule.
+
+**A HELOC** suits costs that arrive in pieces or may not arrive at all: a renovation in phases, or a reserve you hope not to use.
+
+**Neither** suits a payment you could only make if everything goes well. Turning card debt into debt on your home may lower the rate, and it raises the stakes. Missing a card payment hurts your credit. Missing these can cost you the house. The Consumer Financial Protection Bureau (CFPB) suggests [speaking to a credit counselor](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/) before using one to pay off debts.
+
+## What a lender can and cannot change
+
+Federal rules limit what can happen to a HELOC after you sign. A lender [cannot simply end the plan and demand full repayment](https://www.law.cornell.edu/cfr/text/12/1026.40) unless there has been fraud, missed payments or something that harms its security, with one narrow exception for bank executives. The variable rate has to follow a public index the lender does not control.
+
+A lender can freeze the line or cut the limit in listed situations. They include a significant fall in the home's value below its appraised value, a change in your finances that makes the lender reasonably doubt you can keep up, and a default on the agreement. So an undrawn HELOC is not the same as savings.
+
+## Three days to change your mind
+
+On your main home, you generally have until [midnight of the third business day](https://www.law.cornell.edu/cfr/text/12/1026.23) to cancel, in writing. The clock starts only after you have signed, received the required disclosures and received two copies of the notice of your right to cancel. If those papers never arrive, the right can last up to three years, or until the home is sold if that comes first. Saturdays count. Sundays and federal public holidays do not.
+
+The CFPB gives this example, written for a refinance but counted the same way: if the last of those happens on a Friday with no holiday in between, you have until [midnight on Tuesday](https://www.consumerfinance.gov/ask-cfpb/how-long-do-i-have-to-rescind-when-does-the-right-of-rescission-start-en-187/).
+
+For a HELOC, the right covers [opening the plan and raising the limit](https://www.law.cornell.edu/cfr/text/12/1026.15). It does not come back each time you draw within the limit. The rules are written for a main home, so do not count on them for a second home or rental.
+
+## Is the interest deductible?
+
+Only if the money went into the home that secures the loan. The [IRS](https://www.irs.gov/publications/p936) says interest on home equity loans and lines is deductible when the funds are used to buy, build or substantially improve that home, and other limits are met. Pay for a car or a card balance with it and the interest is not deductible, whatever the loan is called.
+
+These rules come from the 2025 edition, the latest we could check in January 2027. Confirm the figures for a 2026 return. For 2025 returns, loans taken out after December 15, 2017 count toward a $750,000 limit that includes your main mortgage ($375,000 if married filing separately). You also have to itemize. If you plan to claim it, keep the contractor's invoices and pay them straight from the loan.
+
+## Costs to put in the comparison
+
+Ask each lender for these in writing:
+
+- Application, appraisal, title and closing fees.
+- For a HELOC: annual fee, minimum draw, a required first draw, and any fee for closing the line early.
+- The index and margin, and the highest rate the plan allows.
+- For a loan: any prepayment penalty.
+
+Then compare the loan with a cash-out refinance. Refinancing replaces your whole mortgage, so it rarely makes sense if your current rate is well below today's. Our page on [30-year mortgage rates](/blog/us-mortgage-rates-30-year-fixed-explained/) explains how those rates are quoted, and the one on [debt-to-income ratio](/blog/us-debt-to-income-ratio-mortgage/) shows how a new payment affects what you can borrow.
+
+## A quick decision
+
+1. Do you have a firm price? If yes, start with the loan.
+2. Will the cost come in stages over more than a few months? If yes, look at the HELOC.
+3. Could you still pay if the rate rose by two points and the draw period had ended? If no, borrow less.
+
+---
+
+*General information for US homeowners, checked in January 2027. It is not financial, legal or tax advice, and the example rates are invented. A HUD-approved housing counselor can look at your own numbers.*
