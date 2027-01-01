@@ -7,6 +7,7 @@ slug: us-fixer-upper-homes-opportunity-or-risk
 category: buying-and-deal-analysis
 country: US
 trend_keyword: fixer upper homes for sale
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A fixer upper is a home that needs repairs or updates, often priced lower than move-in-ready homes in the same area to reflect the work required.** For some buyers, a fixer upper offers a chance to customize a home and potentially build value; for others, it can bring unexpected costs and delays.

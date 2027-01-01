@@ -7,6 +7,7 @@ slug: gb-fixed-rate-mortgages-uk-explained
 category: mortgages-and-financing
 country: GB
 trend_keyword: fixed mortgage rates
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A fixed-rate mortgage is a home loan where the interest rate stays the same for a set period, commonly two, five or more years, so monthly payments remain predictable during that time.** When the fixed period ends, the mortgage usually moves to the lender's standard variable rate unless the borrower switches or remortgages.

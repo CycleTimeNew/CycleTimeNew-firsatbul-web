@@ -42,6 +42,7 @@
 .post-cta img { width: 56px; height: 56px; border-radius: 13px; }
 .post-cta p { flex: 1; font-size: 21px; letter-spacing: 0.231px; }
 .post-cta strong { font-weight: 600; }
+.post-cta .cta-note { display: block; margin-top: 4px; font-size: 14px; line-height: 1.43; letter-spacing: -0.224px; color: var(--ink-80); }
 
 .more-posts { margin-top: 64px; }
 .more-posts h2 { font-size: 21px; font-weight: 600; letter-spacing: 0.231px; padding-bottom: 12px; border-bottom: 1px solid var(--hairline); }

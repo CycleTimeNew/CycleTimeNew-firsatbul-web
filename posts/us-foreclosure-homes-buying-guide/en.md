@@ -7,6 +7,7 @@ slug: us-foreclosure-homes-buying-guide
 category: buying-and-deal-analysis
 country: US
 trend_keyword: foreclosure homes
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A foreclosure home is a property that a lender is taking or has taken back because the borrower defaulted on the mortgage, and which may later be sold through auction or as a bank-owned listing.** Foreclosure homes can sometimes be priced below similar properties, but they often come with additional risks and complexity.

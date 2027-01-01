@@ -7,6 +7,7 @@ slug: gb-landlord-responsibilities-renting-out-property
 category: investment-and-renting
 country: GB
 trend_keyword: buy to let property
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Landlord responsibilities are the legal and practical duties that property owners must meet when renting out a home, covering safety, deposits, tenancy terms and maintenance.** These duties protect tenants and help landlords manage their property responsibly.

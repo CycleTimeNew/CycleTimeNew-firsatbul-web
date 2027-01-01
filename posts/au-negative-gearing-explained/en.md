@@ -7,6 +7,7 @@ slug: au-negative-gearing-explained
 category: investment-and-tax
 country: AU
 trend_keyword: what is negative gearing
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Negative gearing occurs when the costs of owning an investment property, such as loan interest and expenses, exceed the rental income it generates, resulting in a net rental loss.** In Australia, such losses may be able to be offset against other income for tax purposes, subject to current tax rules.

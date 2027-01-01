@@ -7,6 +7,7 @@ slug: gb-buy-to-let-mortgages-and-tax
 category: investment-and-renting
 country: GB
 trend_keyword: buy to let mortgage
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A buy-to-let mortgage is a loan used to buy a property intended to be rented out, and lenders usually assess it based largely on the expected rental income as well as the borrower's circumstances.** Buy-to-let investing involves financing, tax, regulation and management considerations.

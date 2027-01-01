@@ -7,6 +7,7 @@ slug: ca-rent-increase-guidelines-canada
 category: renting-and-tenant-rules
 country: CA
 trend_keyword: rent increase guideline
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Rent increase guidelines are limits or frameworks set by some provinces that determine how much and how often landlords can raise rent for many residential tenancies.** Rules vary significantly across Canada, and some provinces do not set a fixed annual guideline.

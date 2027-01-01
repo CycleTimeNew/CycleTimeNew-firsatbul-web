@@ -7,6 +7,7 @@ slug: us-rent-vs-buy-how-to-compare
 category: buying-and-deal-analysis
 country: US
 trend_keyword: rent vs buy
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Rent vs. buy is a comparison of the total financial and lifestyle costs of renting a home versus owning one over a chosen period of time.** The answer depends on local prices, rents, interest rates, how long you plan to stay and your personal priorities.

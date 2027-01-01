@@ -7,6 +7,7 @@ slug: ca-closing-costs-buying-home-canada
 category: taxes-and-closing-costs
 country: CA
 trend_keyword: closing costs canada
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Closing costs are the expenses paid to complete a home purchase in Canada, in addition to the down payment, and commonly include land transfer taxes, legal fees, title insurance and adjustments.** They vary by province, municipality and property.

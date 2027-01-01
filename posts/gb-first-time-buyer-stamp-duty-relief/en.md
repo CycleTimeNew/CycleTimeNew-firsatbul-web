@@ -7,6 +7,7 @@ slug: gb-first-time-buyer-stamp-duty-relief
 category: taxes-and-buying-costs
 country: GB
 trend_keyword: first time buyer stamp duty
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **First-time buyer stamp duty relief is a reduction in Stamp Duty Land Tax available to eligible buyers who have never owned a residential property anywhere in the world and who buy a home within certain price limits.** The relief can lower upfront costs, but eligibility depends on the current rules and the details of the purchase.

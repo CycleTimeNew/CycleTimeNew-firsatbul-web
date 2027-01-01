@@ -7,6 +7,7 @@ slug: au-lenders-mortgage-insurance-explained
 category: first-home-buyers-and-financing
 country: AU
 trend_keyword: first home buyer loan
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Lender's mortgage insurance (LMI) is insurance that protects the lender if a borrower defaults on a home loan, and it is commonly required in Australia when the deposit is less than 20 percent of the property value.** Although it protects the lender, the borrower usually pays the premium.

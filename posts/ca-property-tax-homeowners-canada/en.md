@@ -7,6 +7,7 @@ slug: ca-property-tax-homeowners-canada
 category: ownership-costs
 country: CA
 trend_keyword: property tax canada
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Property tax is a municipal tax paid by property owners in Canada, generally based on the assessed value of the property and tax rates set by local governments.** It funds local services such as roads, transit, emergency services and community facilities.

@@ -7,6 +7,7 @@ slug: us-fha-loan-first-time-home-buyer
 category: mortgage-and-financing
 country: US
 trend_keyword: fha first time home buyer
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **An FHA loan is a mortgage insured by the Federal Housing Administration and offered by approved lenders, designed to make homeownership more accessible, including for buyers with smaller down payments.** FHA loans are popular among first-time buyers, but they come with their own costs, requirements and property standards.

@@ -7,6 +7,7 @@ slug: us-houses-for-sale-below-market-value
 category: buying-and-deal-analysis
 country: US
 trend_keyword: houses for sale
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A house priced below market value is a listing whose asking price sits noticeably under what similar homes in the same area are listed or sold for.** Finding one takes more than scrolling through houses for sale; it means comparing each listing with truly comparable properties and understanding why the price is low.
@@ -41,7 +42,7 @@ This is where due diligence matters. A [home inspection](/blog/us-home-inspectio
 
 ## How can technology speed up the comparison?
 
-Checking dozens of listings by hand is slow. Deal-finding tools compare a listing with similar properties in the same area, estimate a typical market value and highlight homes priced below that level. Features like these can help you build a shortlist faster, but any estimate is statistical and should be confirmed with local research, a walkthrough and, where appropriate, an appraisal. Fırsat Bul works this way for listings in Türkiye.
+Checking dozens of listings by hand is slow. Some deal-finding tools compare a listing with similar properties in the same area, estimate a typical market value and highlight homes priced below that level. Features like these can help you build a shortlist faster, but any estimate is statistical and should be confirmed with local research, a walkthrough and, where appropriate, an appraisal. Fırsat Bul is one such tool. Its store pages say its listings, prices and districts cover Türkiye.
 
 **What should you check before making an offer on a low-priced home?**
 

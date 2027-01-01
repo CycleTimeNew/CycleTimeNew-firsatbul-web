@@ -7,6 +7,7 @@ slug: us-first-time-home-buyer-down-payment-options
 category: mortgage-and-financing
 country: US
 trend_keyword: first time home buyer down payment
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A down payment is the portion of a home's purchase price that the buyer pays upfront, with the rest typically financed through a mortgage.** For many first-time buyers, saving the down payment is the biggest hurdle, but several loan types and assistance options can reduce the amount needed.

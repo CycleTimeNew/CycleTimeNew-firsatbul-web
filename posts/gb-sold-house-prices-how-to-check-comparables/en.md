@@ -7,6 +7,7 @@ slug: gb-sold-house-prices-how-to-check-comparables
 category: buying-and-deal-analysis
 country: GB
 trend_keyword: house prices sold
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Sold house prices are the prices that properties actually achieved when they were sold, which can differ from the asking prices advertised in listings.** Checking sold prices helps buyers understand local market values and make more informed offers.
@@ -44,7 +45,7 @@ Our guide to [making an offer on a house](/blog/gb-making-an-offer-on-a-house-uk
 
 ## How can technology help compare listings?
 
-Deal-finding tools compare listings with similar properties in the same area and highlight those priced below typical levels. This can help buyers identify properties worth investigating, alongside sold price research. Fırsat Bul works this way for listings in Türkiye.
+Some deal-finding tools compare listings with similar properties in the same area and highlight those priced below typical levels. This can help buyers identify properties worth investigating, alongside sold price research. Fırsat Bul is one such tool. Its store pages say its listings, prices and districts cover Türkiye.
 
 For leasehold properties, also consider tenure and costs; see our guide to [leasehold vs freehold](/blog/gb-leasehold-vs-freehold-explained/).
 

@@ -7,6 +7,7 @@ slug: us-first-time-home-buyer-programs-checklist
 category: mortgage-and-financing
 country: US
 trend_keyword: first time home buyer programs
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **First-time home buyer programs are federal, state and local initiatives that help eligible buyers purchase a home, often through down payment assistance, lower upfront costs or favorable loan terms.** Rules differ widely between programs and states, so preparation and careful reading of eligibility criteria are essential.

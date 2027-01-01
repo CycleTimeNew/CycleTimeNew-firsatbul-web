@@ -7,6 +7,7 @@ slug: ca-fixed-vs-variable-mortgage-rates-canada
 category: mortgages-and-financing
 country: CA
 trend_keyword: fixed mortgage rates canada
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A fixed mortgage rate in Canada stays the same for the length of the term, while a variable mortgage rate can change during the term as the lender's prime rate changes.** Both options have advantages and risks, and the right choice depends on finances, risk tolerance and plans.

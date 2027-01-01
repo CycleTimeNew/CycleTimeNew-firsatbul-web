@@ -7,6 +7,7 @@ slug: us-mortgage-calculator-monthly-payment
 category: mortgage-and-financing
 country: US
 trend_keyword: mortgage calculator
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A mortgage calculator is a tool that estimates the monthly payment on a home loan based on the loan amount, interest rate, loan term and often taxes, insurance and other costs.** It helps buyers understand affordability before they commit to a purchase.

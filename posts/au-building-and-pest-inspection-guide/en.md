@@ -7,6 +7,7 @@ slug: au-building-and-pest-inspection-guide
 category: inspections-and-condition
 country: AU
 trend_keyword: building and pest inspection
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A building and pest inspection in Australia is an assessment of a property's structural condition and signs of pest activity, such as termites, carried out by a qualified inspector before purchase.** It helps buyers identify defects, safety issues and potential repair costs.

@@ -7,6 +7,7 @@ slug: ca-condo-fees-what-do-they-cover
 category: ownership-costs
 country: CA
 trend_keyword: what do condo fees cover
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Condo fees, also called maintenance fees or strata fees, are monthly payments made by condominium owners to cover the costs of operating, maintaining and repairing shared areas and services of the building.** They are an ongoing cost of condo ownership and can vary widely between buildings.

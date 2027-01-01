@@ -7,6 +7,7 @@ slug: gb-shared-ownership-explained
 category: first-time-buyers-and-schemes
 country: GB
 trend_keyword: shared ownership
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Shared ownership is a scheme that allows buyers to purchase a share of a home, usually from a housing association, and pay rent on the remaining share.** It is designed to help people who cannot afford to buy a home outright, particularly first-time buyers.

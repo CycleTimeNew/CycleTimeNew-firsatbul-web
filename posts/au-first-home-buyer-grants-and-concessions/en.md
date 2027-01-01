@@ -7,6 +7,7 @@ slug: au-first-home-buyer-grants-and-concessions
 category: first-home-buyers-and-financing
 country: AU
 trend_keyword: first home buyer grant
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **First home buyer grants and concessions in Australia are state, territory and federal measures designed to help eligible buyers purchase their first home, often by reducing stamp duty, providing grants or supporting smaller deposits.** Eligibility rules, amounts and property price caps differ between jurisdictions and can change over time.

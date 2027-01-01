@@ -7,6 +7,7 @@ slug: au-buying-off-the-plan-explained
 category: buying-and-deal-analysis
 country: AU
 trend_keyword: buying off the plan
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Buying off the plan means purchasing a property before it is built, based on plans, designs and specifications provided by the developer.** It can offer advantages such as time to save and potential stamp duty concessions, but it also involves risks related to construction, valuation and market changes.

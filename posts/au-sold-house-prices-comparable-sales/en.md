@@ -7,6 +7,7 @@ slug: au-sold-house-prices-comparable-sales
 category: buying-and-deal-analysis
 country: AU
 trend_keyword: sold house prices
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Sold house prices are the prices properties achieved when sold, and comparable sales are recent sales of similar properties used to estimate a property's market value.** Reviewing comparable sales helps buyers assess whether an asking price or price guide is reasonable.

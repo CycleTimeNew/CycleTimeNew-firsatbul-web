@@ -7,6 +7,7 @@ slug: au-rental-yield-how-to-calculate
 category: investment-and-tax
 country: AU
 trend_keyword: rental yield calculator
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Rental yield is a measure of the annual rental income from a property expressed as a percentage of its value or purchase price.** Gross yield looks at rent before expenses, while net yield accounts for costs such as management fees, rates, insurance and maintenance.

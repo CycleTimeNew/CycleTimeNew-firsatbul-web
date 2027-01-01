@@ -7,6 +7,7 @@ slug: gb-house-survey-types-explained
 category: surveys-and-condition
 country: GB
 trend_keyword: house survey
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A house survey is an inspection of a property's condition carried out by a qualified surveyor, helping buyers understand defects, risks and potential repair costs before completing a purchase.** Surveys vary in detail, from basic condition reports to comprehensive building surveys.

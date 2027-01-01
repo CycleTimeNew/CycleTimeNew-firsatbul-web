@@ -7,6 +7,7 @@ slug: au-property-auctions-and-clearance-rates
 category: buying-and-deal-analysis
 country: AU
 trend_keyword: australia property auction clearance rates
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A property auction in Australia is a public sale where buyers bid on a property and, if the reserve price is met, the highest bidder generally buys it under a contract that is usually unconditional.** Auctions are common in cities such as Sydney and Melbourne and require careful preparation.

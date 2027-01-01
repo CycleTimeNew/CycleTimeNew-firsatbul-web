@@ -7,6 +7,7 @@ slug: ca-mortgage-pre-approval-canada
 category: mortgages-and-financing
 country: CA
 trend_keyword: mortgage rates canada
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Mortgage pre-approval is a lender's preliminary assessment of how much you may be able to borrow and at what rate, based on your income, credit, debts and down payment.** It helps buyers understand their budget before shopping for a home.

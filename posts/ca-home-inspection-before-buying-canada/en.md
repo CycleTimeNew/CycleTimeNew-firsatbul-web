@@ -7,6 +7,7 @@ slug: ca-home-inspection-before-buying-canada
 category: inspections-and-condition
 country: CA
 trend_keyword: home inspection
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A home inspection is an assessment of a property's condition, usually carried out by a professional inspector before a purchase is finalized, to identify visible defects and maintenance concerns.** It helps buyers understand potential repair costs and make informed decisions.

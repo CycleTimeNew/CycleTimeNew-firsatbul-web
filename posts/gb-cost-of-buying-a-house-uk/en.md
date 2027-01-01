@@ -7,6 +7,7 @@ slug: gb-cost-of-buying-a-house-uk
 category: taxes-and-buying-costs
 country: GB
 trend_keyword: stamp duty fees
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **The cost of buying a house in the UK includes the purchase price plus additional expenses such as stamp duty, legal fees, surveys, mortgage fees and moving costs.** Overlooking these costs can strain a budget, so planning for them early is important.

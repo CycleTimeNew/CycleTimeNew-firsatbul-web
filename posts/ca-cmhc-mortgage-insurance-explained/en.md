@@ -7,6 +7,7 @@ slug: ca-cmhc-mortgage-insurance-explained
 category: mortgages-and-financing
 country: CA
 trend_keyword: cmhc mortgage insurance
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **CMHC mortgage insurance, also called mortgage default insurance, protects the lender if a borrower defaults on a mortgage, and it is generally required in Canada when the down payment is less than 20 percent of the purchase price.** Although it protects the lender, the premium is usually paid by the borrower.

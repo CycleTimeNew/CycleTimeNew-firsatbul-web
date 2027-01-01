@@ -7,6 +7,7 @@ slug: gb-leasehold-service-charges-ground-rent
 category: tenure-and-legal
 country: GB
 trend_keyword: leasehold flats
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Service charges are payments made by leaseholders towards the maintenance, insurance and management of a building and shared areas, while ground rent is a fee paid to the freeholder under the terms of the lease.** Both can affect the ongoing cost of owning a leasehold flat or house.

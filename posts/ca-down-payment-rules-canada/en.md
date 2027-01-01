@@ -7,6 +7,7 @@ slug: ca-down-payment-rules-canada
 category: mortgages-and-financing
 country: CA
 trend_keyword: first time home buyer canada down payment
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Down payment rules in Canada set the minimum amount a buyer must pay upfront when purchasing a home, with the minimum generally increasing as the purchase price rises.** The down payment affects mortgage insurance requirements, loan size and monthly payments.

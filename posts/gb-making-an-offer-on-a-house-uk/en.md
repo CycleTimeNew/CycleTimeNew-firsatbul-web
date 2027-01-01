@@ -7,6 +7,7 @@ slug: gb-making-an-offer-on-a-house-uk
 category: buying-and-deal-analysis
 country: GB
 trend_keyword: houses for sale uk
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Making an offer on a house in the UK means formally proposing a purchase price to the seller, usually through the estate agent, which may be accepted, rejected or lead to negotiation.** In England, Wales and Northern Ireland, offers are generally not legally binding until contracts are exchanged. Scotland uses a different system involving solicitors and closing dates.

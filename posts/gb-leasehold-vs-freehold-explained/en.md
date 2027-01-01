@@ -7,6 +7,7 @@ slug: gb-leasehold-vs-freehold-explained
 category: tenure-and-legal
 country: GB
 trend_keyword: leasehold freehold
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Freehold means owning the property and the land it stands on outright, while leasehold means owning the right to live in a property for a fixed number of years under a lease granted by the freeholder.** Most flats in England and Wales are leasehold, while most houses are freehold, although exceptions exist.

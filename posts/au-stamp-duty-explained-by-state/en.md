@@ -7,6 +7,7 @@ slug: au-stamp-duty-explained-by-state
 category: taxes-and-buying-costs
 country: AU
 trend_keyword: stamp duty
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Stamp duty, also called transfer duty in some states, is a state or territory tax paid by the buyer when property is purchased in Australia.** Each state and territory sets its own rates, thresholds and concessions, so the amount due depends on where the property is located, the purchase price and the buyer's circumstances.

@@ -7,6 +7,7 @@ slug: au-strata-reports-and-levies-explained
 category: ownership-costs
 country: AU
 trend_keyword: strata levies
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Strata levies are regular payments made by apartment and townhouse owners to the owners corporation to cover shared expenses, while a strata report reviews the records of the owners corporation before purchase.** Together, they help buyers understand the financial health and management of a strata scheme.

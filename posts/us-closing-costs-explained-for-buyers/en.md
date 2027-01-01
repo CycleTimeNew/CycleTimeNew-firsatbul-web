@@ -7,6 +7,7 @@ slug: us-closing-costs-explained-for-buyers
 category: mortgage-and-financing
 country: US
 trend_keyword: closing costs
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Closing costs are the fees and expenses paid to finalize a real estate transaction, separate from the down payment.** For buyers, they commonly include lender fees, appraisal and inspection costs, title services, recording fees and prepaid items such as taxes and insurance.

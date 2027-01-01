@@ -7,6 +7,7 @@ slug: ca-first-time-home-buyer-programs-canada
 category: first-time-buyers-and-financing
 country: CA
 trend_keyword: first time home buyer canada
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **First-time home buyer programs in Canada are federal and provincial measures that help eligible buyers save for, purchase and manage the costs of a first home.** They include savings accounts, withdrawal plans, tax credits and rebates on certain closing costs.

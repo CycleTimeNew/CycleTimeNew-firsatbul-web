@@ -7,6 +7,7 @@ slug: gb-stamp-duty-explained-for-home-buyers
 category: taxes-and-buying-costs
 country: GB
 trend_keyword: stamp duty
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Stamp Duty Land Tax (SDLT) is a tax paid when you buy a property or land above a certain price threshold in England and Northern Ireland.** Scotland and Wales operate their own versions, called Land and Buildings Transaction Tax and Land Transaction Tax, so the rules depend on where the property is located.

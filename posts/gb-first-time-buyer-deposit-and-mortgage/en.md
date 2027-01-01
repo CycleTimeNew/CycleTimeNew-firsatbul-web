@@ -7,6 +7,7 @@ slug: gb-first-time-buyer-deposit-and-mortgage
 category: mortgages-and-financing
 country: GB
 trend_keyword: first time buyer deposit
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A first-time buyer deposit is the portion of a property's purchase price that the buyer pays upfront, while the remainder is usually borrowed through a mortgage.** The size of the deposit affects the loan-to-value ratio, the mortgage options available and often the interest rate offered.

@@ -7,6 +7,7 @@ slug: ca-land-transfer-tax-ontario-toronto-explained
 category: taxes-and-closing-costs
 country: CA
 trend_keyword: land transfer tax ontario
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Land transfer tax is a provincial tax paid by the buyer when property ownership is transferred, and in Toronto an additional municipal land transfer tax applies on top of the provincial amount.** It is one of the largest closing costs for many home buyers in Ontario.

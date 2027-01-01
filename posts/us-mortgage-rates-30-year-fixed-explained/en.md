@@ -7,6 +7,7 @@ slug: us-mortgage-rates-30-year-fixed-explained
 category: mortgage-and-financing
 country: US
 trend_keyword: 30 year mortgage rates
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A 30-year fixed mortgage is a home loan with an interest rate that stays the same for the entire 30-year repayment period, which keeps the principal and interest portion of the payment stable.** It is one of the most widely used mortgage types in the United States.

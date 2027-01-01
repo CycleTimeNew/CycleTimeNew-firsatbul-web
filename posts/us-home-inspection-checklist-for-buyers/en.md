@@ -7,6 +7,7 @@ slug: us-home-inspection-checklist-for-buyers
 category: inspections-and-condition
 country: US
 trend_keyword: home inspection checklist
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A home inspection is a visual examination of a property's condition, typically performed by a professional inspector before a purchase is finalized, to identify existing or potential issues.** It helps buyers understand what they are buying and plan for repairs or negotiations.

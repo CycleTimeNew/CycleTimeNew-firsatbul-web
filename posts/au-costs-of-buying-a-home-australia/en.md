@@ -7,6 +7,7 @@ slug: au-costs-of-buying-a-home-australia
 category: taxes-and-buying-costs
 country: AU
 trend_keyword: stamp duty calculator
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **The costs of buying a home in Australia include the deposit plus additional expenses such as stamp duty, conveyancing fees, inspections, loan fees and moving costs.** Planning for these costs helps buyers avoid financial surprises.

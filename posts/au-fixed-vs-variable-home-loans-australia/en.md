@@ -7,6 +7,7 @@ slug: au-fixed-vs-variable-home-loans-australia
 category: first-home-buyers-and-financing
 country: AU
 trend_keyword: first home buyer home loan
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A fixed home loan in Australia has an interest rate that stays the same for a set period, while a variable home loan has a rate that can change over time.** Some borrowers choose split loans that combine both. The right choice depends on financial goals, risk tolerance and plans.
