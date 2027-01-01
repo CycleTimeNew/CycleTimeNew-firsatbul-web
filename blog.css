@@ -27,6 +27,7 @@
 .post-lead { font-size: 24px; font-weight: 300; line-height: 1.5; color: var(--ink-80); margin-top: 20px; padding-bottom: 32px; border-bottom: 1px solid var(--hairline); }
 .prose { font-size: 19px; line-height: 1.58; letter-spacing: -0.2px; margin-top: 36px; }
 .prose > * + * { margin-top: 1.05em; }
+.post h1, .prose h2, .prose h3 { overflow-wrap: break-word; hyphens: auto; }
 .prose h2 { font-size: 28px; font-weight: 600; line-height: 1.14; letter-spacing: 0.196px; margin-top: 1.9em; }
 .prose h3 { font-size: 21px; font-weight: 600; line-height: 1.19; letter-spacing: 0.231px; margin-top: 1.6em; }
 .prose h2 + *, .prose h3 + * { margin-top: 0.6em; }
