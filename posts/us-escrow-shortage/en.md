@@ -6,6 +6,7 @@ slug: us-escrow-shortage
 keywords: escrow shortage, why did my mortgage payment go up, escrow analysis, escrow cushion, mortgage escrow account
 category: mortgage-and-financing
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **An escrow shortage means the account your servicer uses to pay your property tax and insurance holds less than it should. It usually happens because one of those bills went up. Your payment then rises for two reasons at once: to cover the higher bills from now on, and to refill the gap. If the gap equals a month of escrow payments or more, federal rules give you at least 12 months to repay it.**

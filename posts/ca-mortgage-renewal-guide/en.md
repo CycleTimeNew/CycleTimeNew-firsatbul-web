@@ -7,6 +7,7 @@ slug: ca-mortgage-renewal-guide
 category: mortgages-and-financing
 country: CA
 keywords: mortgage renewal canada, mortgage renewal, switch mortgage lender at renewal, mortgage renewal rates, renewal statement
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Start working on a Canadian mortgage renewal four to six months before the term ends, because the lender's formal notice may arrive only 21 days ahead.** You can renew, negotiate or move to another lender. If you switch without raising the loan or the amortization, you usually avoid the federal stress test, though the new lender still has to approve you.

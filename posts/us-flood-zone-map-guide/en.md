@@ -7,6 +7,7 @@ slug: us-flood-zone-map-guide
 keywords: flood zone map, fema flood map, flood zone x, flood zone ae, flood insurance requirement
 category: inspections-and-condition
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **To check a US home's flood zone, type the address into FEMA's Flood Map Service Center and read the letter over the building. Zones starting with A or V are high-risk areas where most mortgages require flood insurance. Zone X means lower mapped risk, not zero risk.** The lookup is free and takes a few minutes, so do it before you make an offer.

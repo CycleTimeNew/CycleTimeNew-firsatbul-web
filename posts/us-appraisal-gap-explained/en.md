@@ -7,6 +7,7 @@ slug: us-appraisal-gap-explained
 keywords: appraisal gap, low appraisal, appraisal gap coverage, reconsideration of value, appraisal contingency
 category: buying-and-deal-analysis
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **An appraisal gap is the amount by which the agreed price exceeds the appraised value. Because a lender sizes the mortgage on the lower of the two, the buyer has to cover the gap in cash, accept a higher loan-to-value ratio, get the price down, or leave under a contract clause.**
