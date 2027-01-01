@@ -37,7 +37,7 @@ Ermitteln Sie Eigenkapital, mögliche Kreditkonditionen und monatliche Belastung
 
 ## Wie lässt sich der Kaufpreis bewerten?
 
-Vergleichen Sie ähnliche Häuser in der Umgebung.
+Vergleichen Sie den Preis mit dem ähnlicher Häuser in der Umgebung.
 
 Auch der [Notartermin](/de/blog/de-notartermin-beim-immobilienkauf/) ist ein wichtiger Schritt im Kaufprozess.
 

@@ -10,7 +10,7 @@ trend_keyword: price per square meter
 cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
-**A price-per-square-meter benchmark is the median asking price of closely similar homes, divided by a floor area you measured the same way on every listing.** It is the smallest unit that lets a 70-square-meter apartment sit next to a 110-square-meter one without the larger home "winning" just by being large. Fırsat Bul estimates market value from the median price per square meter of similar listings in the same district. Its store pages say its listings, prices and districts cover Türkiye. You can rebuild that number yourself, including in markets that still speak in square feet.
+**A price-per-square-meter benchmark is the median asking price of closely similar homes, divided by a floor area you measured the same way on every listing.** It is the smallest unit that lets a 70-square-meter apartment sit next to a 110-square-meter one without the larger home "winning" just by being large. Fırsat Bul estimates market value from the median price per square meter of similar listings in the same district. Its store pages say its listings, prices and districts cover Türkiye. You can rebuild the benchmark yourself, including in markets that still speak in square feet.
 
 This is not a verdict. A low figure can be a dark ground-floor flat, a short lease, a house that needs a roof, or a genuine gap. The benchmark's job is to make the gap visible. Explaining the gap is a separate pass, closer to the checks in [how to spot houses priced below market value](/blog/us-houses-for-sale-below-market-value/).
 

@@ -71,8 +71,8 @@ Nein. Ohne Makler fehlt eine Provision, nicht automatisch ein Mangel. Provision 
 ### Darf ich eine rote Wohnung kaufen, wenn ich Bescheid weiß?
 Ja, wenn der Preis die Einschränkung trägt und Sie den Ausstieg mitdenken. Rot heißt nicht verboten. Rot heißt: der Abschlag hat einen dauerhaften Grund.
 
-### Was ist, wenn Score und Ampel sich widersprechen?
-Dann fehlen Ihnen Unterlagen oder der Median mischt Unvergleichbares. Der Score ist Statistik. Die Ampel ist die Erklärung. Ohne Erklärung keine Reservierung.
+### Was ist, wenn Preisabstand und Ampel sich widersprechen?
+Dann fehlen Ihnen Unterlagen oder der Median mischt Unvergleichbares. Der Abstand ist Statistik. Die Ampel ist die Erklärung. Ohne Erklärung keine Reservierung.
 
 ### Gilt das Ampelsystem in Österreich und der Schweiz?
 Die Logik ja. Grundbuch, Mietrecht, Steuern und der Umgang mit Altlasten oder Denkmalschutz folgen dort eigenem Recht. Die Farbe erst setzen, wenn die lokale Unterlage gelesen ist.
