@@ -117,7 +117,7 @@ GUIDES = [
     ("ca-closing-costs-buying-home-canada", "Closing costs in Canada"),
     ("au-costs-of-buying-a-home-australia", "The costs of buying a home in Australia"),
     ("buying-property-in-turkey-as-a-foreigner", "Buying property in Turkey as a foreigner"),
-    ("en-offer-checklist-from-comps", "An offer checklist built on comparable sales"),
+    ("en-offer-checklist-from-comps", "An offer checklist built on comparables"),
 ]
 
 
