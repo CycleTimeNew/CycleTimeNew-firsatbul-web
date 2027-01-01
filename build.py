@@ -108,6 +108,30 @@ DEVELOPER_LINK = '  <p class="developer-link"><a href="https://dortkol.app/">Mor
 site = json.load(open("site.json", encoding="utf-8"))
 SITE_URL = site.get("site_url", "").rstrip("/")
 
+# A short list of blog posts, only on the home page at the site root (no other language or page).
+GUIDES = [
+    ("us-houses-for-sale-below-market-value", "Spotting US homes priced below market value"),
+    ("us-closing-costs-explained-for-buyers", "Closing costs for buyers in the US"),
+    ("us-mortgage-calculator-monthly-payment", "Estimating a US mortgage payment"),
+    ("gb-cost-of-buying-a-house-uk", "The cost of buying a house in the UK"),
+    ("ca-closing-costs-buying-home-canada", "Closing costs in Canada"),
+    ("au-costs-of-buying-a-home-australia", "The costs of buying a home in Australia"),
+    ("buying-property-in-turkey-as-a-foreigner", "Buying property in Turkey as a foreigner"),
+    ("en-offer-checklist-from-comps", "An offer checklist built on comparable sales"),
+]
+
+
+def guides():
+    items = "".join(f'<li><a href="/blog/{slug}/">{esc(text)}</a></li>' for slug, text in GUIDES)
+    return f"""<section class="tile tile-parchment" id="guides">
+  <h2>Guides for home buyers</h2>
+  <p class="tagline center">What it costs, what to check and how to compare.</p>
+  <ul class="guide-list">{items}</ul>
+  <p class="guide-all"><a href="/blog/">All guides</a></p>
+</section>
+
+"""
+
 
 def esc(s):
     return html.escape(s, quote=True)
@@ -338,7 +362,7 @@ def page(lang, t):
   <div class="faq">{faq}</div>
 </section>
 
-<section class="tile tile-black" id="indir">
+{guides() if lang == DEFAULT else ""}<section class="tile tile-black" id="indir">
   <img src="{icon}" width="96" height="96" alt="" class="app-icon app-icon-dark">
   <h2 class="hero-size" data-reveal>{rich(t["download"]["h"])}</h2>
   <p class="lead">{esc(t["download"]["lead"])}</p>

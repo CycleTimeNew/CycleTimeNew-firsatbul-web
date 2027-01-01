@@ -137,6 +137,14 @@ summary::after { content: ""; flex: none; width: 10px; height: 10px; border-righ
 details[open] summary::after { transform: rotate(-135deg); }
 details p { padding: 0 40px 24px 0; color: var(--ink-80); }
 
+/* Guides (site root only) */
+.guide-list { list-style: none; padding: 0; margin: 40px auto 0; max-width: 780px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); column-gap: 40px; text-align: start; }
+.guide-list li { border-bottom: 1px solid var(--hairline); }
+.guide-list a { display: block; padding: 14px 0; }
+.guide-list a:hover, .guide-all a:hover { text-decoration: underline; }
+.guide-all { margin-top: 20px; }
+.guide-all a { display: inline-block; padding: 10px 8px; }
+
 /* Download */
 .tile-black { padding: 112px 22px; }
 .tile-black .lead { color: var(--body-muted); margin-top: 16px; }
