@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Uy va ko‘chmas mulkka sarmoya uchun bozor qiymati",
-    "description": "Fırsat Bul e’lonni shu tumandagi o‘xshash e’lonlar bilan solishtiradi, taxminiy bozor qiymatini hisoblaydi va bozordan arzon uylarni saralaydi. iPhone ilovasi.",
+    "description": "Fırsat Bul e’lonni shu tumandagi o‘xshash e’lonlar bilan solishtiradi, taxminiy bozor qiymatini hisoblaydi va bozordan arzon uylarni saralaydi. iPhone va Android uchun.",
     "og": "Uyga ortiqcha to‘layapsizmi? Taklif berishdan oldin taxminiy bozor qiymatini ko‘ring."
   },
   "ui": {
     "nav_label": "Sayt",
     "download": "Yuklab olish",
-    "platforms": "iPhone uchun",
+    "platforms": "iPhone va Android",
     "language": "Til"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Veb versiyasi bormi?",
-        "a": "Yo‘q. Fırsat Bul mobil ilova bo‘lib, App Store’dan yuklab olinadi."
+        "a": "Yoʻq. Fırsat Bul faqat mobil ilova; uni App Store (iPhone) va Google Play (Android) orqali yuklab olasiz."
       },
       {
         "q": "Shaxsiy ma’lumotlar saqlanadimi?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Keyingi e’longa taklif berishdan oldin\nko‘rib chiqing.",
-    "lead": "iPhone uchun App Store’da.",
+    "lead": "iPhone va Android uchun.",
     "free": "App Store’dan bepul yuklab oling"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Ilova",
         [
           "App Store",
+          "Google Play",
           "Fursatlar",
           "Tahlil"
         ]

@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Marknadsvärde för bostäder och fastighetsinvesteringar",
-    "description": "Fırsat Bul jämför en annons med liknande annonser i samma distrikt, uppskattar marknadsvärdet och rangordnar bostäder under marknadspris. En iPhone-app.",
+    "description": "Fırsat Bul jämför en annons med liknande annonser i samma distrikt, uppskattar marknadsvärdet och rangordnar bostäder under marknadspris. För iPhone och Android.",
     "og": "Betalar du för mycket för en bostad? Se det uppskattade marknadsvärdet innan du lägger ett bud."
   },
   "ui": {
     "nav_label": "Webbplats",
     "download": "Hämta",
-    "platforms": "för iPhone",
+    "platforms": "iPhone och Android",
     "language": "Språk"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Finns det en webbversion?",
-        "a": "Nej. Fırsat Bul är en mobilapp som hämtas från App Store."
+        "a": "Nej. Fırsat Bul är bara en mobilapp och finns på App Store (iPhone) och Google Play (Android)."
       },
       {
         "q": "Sparas personuppgifter?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Kolla innan du lägger\nbud på nästa bostad.",
-    "lead": "På App Store för iPhone.",
+    "lead": "För iPhone och Android.",
     "free": "Gratis nedladdning i App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "App",
         [
           "App Store",
+          "Google Play",
           "Fynd",
           "Analys"
         ]

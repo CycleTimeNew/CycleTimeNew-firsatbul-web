@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — 住房与房产投资的市场价值",
-    "description": "Fırsat Bul 将一条房源与同区的相似房源进行比较，估算其市场价值，并为低于市场价的房子排序。iPhone 应用。",
+    "description": "Fırsat Bul 将一条房源与同区的相似房源进行比较，估算其市场价值，并为低于市场价的房子排序。适用于 iPhone 和 Android。",
     "og": "这套房是不是买贵了？出价前先看看估算市场价值。"
   },
   "ui": {
     "nav_label": "网站",
     "download": "获取",
-    "platforms": "适用于 iPhone",
+    "platforms": "iPhone 和 Android",
     "language": "语言"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "有网页版吗？",
-        "a": "没有。Fırsat Bul 是一款移动应用，可从 App Store 下载。"
+        "a": "没有。Fırsat Bul 仅提供移动 App，可在 App Store（iPhone）和 Google Play（Android）下载。"
       },
       {
         "q": "会保存个人数据吗？",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "下次出价之前，\n先看一眼。",
-    "lead": "iPhone 版，App Store 有售。",
+    "lead": "适用于 iPhone 和 Android。",
     "free": "在 App Store 免费下载"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "App",
         [
           "App Store",
+          "Google Play",
           "好价房源",
           "分析"
         ]

@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Nilai Pasar untuk Rumah dan Investasi Properti",
-    "description": "Fırsat Bul membandingkan sebuah iklan dengan iklan serupa di distrik yang sama, memperkirakan nilai pasarnya, dan mengurutkan rumah yang dijual di bawah harga pasar. Aplikasi iPhone.",
+    "description": "Fırsat Bul membandingkan sebuah iklan dengan iklan serupa di distrik yang sama, memperkirakan nilai pasarnya, dan mengurutkan rumah yang dijual di bawah harga pasar. Untuk iPhone dan Android.",
     "og": "Bayar terlalu mahal untuk sebuah rumah? Lihat perkiraan nilai pasarnya sebelum menawar."
   },
   "ui": {
     "nav_label": "Situs",
     "download": "Unduh",
-    "platforms": "Untuk iPhone",
+    "platforms": "iPhone dan Android",
     "language": "Bahasa"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Apakah ada versi web?",
-        "a": "Tidak. Fırsat Bul adalah aplikasi seluler yang diunduh dari App Store."
+        "a": "Tidak. Fırsat Bul hanya tersedia sebagai aplikasi seluler, di App Store (iPhone) dan Google Play (Android)."
       },
       {
         "q": "Apakah data pribadi disimpan?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Cek dulu sebelum menawar\niklan berikutnya.",
-    "lead": "Di App Store untuk iPhone.",
+    "lead": "Untuk iPhone dan Android.",
     "free": "Unduh gratis di App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Aplikasi",
         [
           "App Store",
+          "Google Play",
           "Peluang",
           "Analisis"
         ]

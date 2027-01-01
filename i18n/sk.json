@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — trhová hodnota pre bývanie aj investície do nehnuteľností",
-    "description": "Fırsat Bul porovná inzerát s podobnými inzerátmi v tom istom okrese, vypočíta odhad trhovej hodnoty a zoradí nehnuteľnosti pod trhovou cenou. Aplikácia pre iPhone.",
+    "description": "Fırsat Bul porovná inzerát s podobnými inzerátmi v tom istom okrese, vypočíta odhad trhovej hodnoty a zoradí nehnuteľnosti pod trhovou cenou. Pre iPhone a Android.",
     "og": "Neplatíte za nehnuteľnosť priveľa? Pred ponukou si pozrite odhad trhovej hodnoty."
   },
   "ui": {
     "nav_label": "Web",
     "download": "Stiahnuť",
-    "platforms": "pre iPhone",
+    "platforms": "iPhone a Android",
     "language": "Jazyk"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Existuje webová verzia?",
-        "a": "Nie. Fırsat Bul je mobilná aplikácia a stiahnete si ju z App Store."
+        "a": "Nie. Fırsat Bul je len mobilná aplikácia, dostupná v App Store (iPhone) a na Google Play (Android)."
       },
       {
         "q": "Ukladajú sa osobné údaje?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Pred ponukou na ďalšiu nehnuteľnosť\nsa pozrite sem.",
-    "lead": "Pre iPhone v App Store.",
+    "lead": "Pre iPhone a Android.",
     "free": "Stiahnutie zadarmo v App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Aplikácia",
         [
           "App Store",
+          "Google Play",
           "Príležitosti",
           "Analýza"
         ]

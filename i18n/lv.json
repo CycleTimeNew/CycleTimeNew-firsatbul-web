@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — tirgus vērtība mājokļiem un nekustamā īpašuma investīcijām",
-    "description": "Fırsat Bul salīdzina sludinājumu ar līdzīgiem sludinājumiem tajā pašā rajonā, aprēķina aptuveno tirgus vērtību un sakārto mājokļus, kas ir lētāki par tirgus cenu. iPhone lietotne.",
+    "description": "Fırsat Bul salīdzina sludinājumu ar līdzīgiem sludinājumiem tajā pašā rajonā, aprēķina aptuveno tirgus vērtību un sakārto mājokļus, kas ir lētāki par tirgus cenu. iPhone un Android ierīcēm.",
     "og": "Vai pārmaksā par sludinājumu? Uzzini aptuveno tirgus vērtību, pirms izsaki piedāvājumu."
   },
   "ui": {
     "nav_label": "Vietne",
     "download": "Lejupielādēt",
-    "platforms": "iPhone ierīcēm",
+    "platforms": "iPhone un Android",
     "language": "Valoda"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Vai ir tīmekļa versija?",
-        "a": "Nē. Fırsat Bul ir mobilā lietotne, un to var lejupielādēt no App Store."
+        "a": "Nē. Fırsat Bul ir tikai mobilā lietotne, kas pieejama App Store (iPhone) un Google Play (Android)."
       },
       {
         "q": "Vai tiek glabāti personas dati?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Paskaties, pirms izsaki\npiedāvājumu nākamajam sludinājumam.",
-    "lead": "App Store veikalā iPhone ierīcēm.",
+    "lead": "iPhone un Android ierīcēm.",
     "free": "Bezmaksas lejupielāde App Store veikalā"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Lietotne",
         [
           "App Store",
+          "Google Play",
           "Darījumi",
           "Analīze"
         ]

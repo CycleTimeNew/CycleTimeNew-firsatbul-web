@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — tržna vrednost za dom in naložbe v nepremičnine",
-    "description": "Fırsat Bul primerja oglas s podobnimi oglasi v istem okrožju, oceni tržno vrednost in razvrsti nepremičnine pod tržno ceno. Aplikacija za iPhone.",
+    "description": "Fırsat Bul primerja oglas s podobnimi oglasi v istem okrožju, oceni tržno vrednost in razvrsti nepremičnine pod tržno ceno. Za iPhone in Android.",
     "og": "Ali za nepremičnino plačujete preveč? Pred ponudbo si oglejte ocenjeno tržno vrednost."
   },
   "ui": {
     "nav_label": "Spletno mesto",
     "download": "Prenesi",
-    "platforms": "za iPhone",
+    "platforms": "iPhone in Android",
     "language": "Jezik"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Ali obstaja spletna različica?",
-        "a": "Ne. Fırsat Bul je mobilna aplikacija, ki jo prenesete iz trgovine App Store."
+        "a": "Ne. Fırsat Bul je samo mobilna aplikacija, na voljo v trgovinah App Store (iPhone) in Google Play (Android)."
       },
       {
         "q": "Ali se osebni podatki shranjujejo?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Preden oddate ponudbo za naslednji oglas,\npoglejte sem.",
-    "lead": "Za iPhone v trgovini App Store.",
+    "lead": "Za iPhone in Android.",
     "free": "Brezplačen prenos iz trgovine App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Aplikacija",
         [
           "App Store",
+          "Google Play",
           "Priložnosti",
           "Analiza"
         ]

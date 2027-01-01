@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — valoarea de piață pentru locuințe și investiții imobiliare",
-    "description": "Fırsat Bul compară un anunț cu anunțuri similare din același district, estimează valoarea de piață și ordonează locuințele sub prețul pieței. Aplicație pentru iPhone.",
+    "description": "Fırsat Bul compară un anunț cu anunțuri similare din același district, estimează valoarea de piață și ordonează locuințele sub prețul pieței. Pentru iPhone și Android.",
     "og": "Plătești prea mult pe o locuință? Vezi valoarea de piață estimată înainte să faci o ofertă."
   },
   "ui": {
     "nav_label": "Site",
     "download": "Descarcă",
-    "platforms": "pentru iPhone",
+    "platforms": "iPhone și Android",
     "language": "Limbă"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Există o versiune web?",
-        "a": "Nu. Fırsat Bul este o aplicație mobilă și se descarcă din App Store."
+        "a": "Nu. Fırsat Bul este doar o aplicație mobilă, disponibilă în App Store (iPhone) și Google Play (Android)."
       },
       {
         "q": "Se stochează date personale?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Înainte de oferta pentru următorul anunț,\nuită-te aici.",
-    "lead": "Pentru iPhone, în App Store.",
+    "lead": "Pentru iPhone și Android.",
     "free": "Descărcare gratuită din App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Aplicația",
         [
           "App Store",
+          "Google Play",
           "Oportunități",
           "Analiză"
         ]

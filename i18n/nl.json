@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Marktwaarde voor woningen en vastgoedbeleggingen",
-    "description": "Fırsat Bul vergelijkt een advertentie met vergelijkbare advertenties in hetzelfde district, schat de marktwaarde en rangschikt woningen onder de marktprijs. Een iPhone-app.",
+    "description": "Fırsat Bul vergelijkt een advertentie met vergelijkbare advertenties in hetzelfde district, schat de marktwaarde en rangschikt woningen onder de marktprijs. Voor iPhone en Android.",
     "og": "Betaal je te veel voor een woning? Zie de geschatte marktwaarde voordat je een bod doet."
   },
   "ui": {
     "nav_label": "Site",
     "download": "Download",
-    "platforms": "voor iPhone",
+    "platforms": "iPhone en Android",
     "language": "Taal"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Is er een webversie?",
-        "a": "Nee. Fırsat Bul is een mobiele app en download je in de App Store."
+        "a": "Nee. Fırsat Bul is alleen een mobiele app, verkrijgbaar in de App Store (iPhone) en op Google Play (Android)."
       },
       {
         "q": "Worden persoonsgegevens bewaard?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Kijk eerst, voordat je\nop je volgende woning biedt.",
-    "lead": "In de App Store voor iPhone.",
+    "lead": "Voor iPhone en Android.",
     "free": "Gratis downloaden in de App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "App",
         [
           "App Store",
+          "Google Play",
           "Kansen",
           "Analyse"
         ]

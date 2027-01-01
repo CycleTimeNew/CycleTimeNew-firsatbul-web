@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Markkina-arvo asunnoille ja kiinteistösijoittamiseen",
-    "description": "Fırsat Bul vertaa ilmoitusta saman alueen samankaltaisiin ilmoituksiin, arvioi markkina-arvon ja listaa markkinahinnan alittavat asunnot. iPhone-sovellus.",
+    "description": "Fırsat Bul vertaa ilmoitusta saman alueen samankaltaisiin ilmoituksiin, arvioi markkina-arvon ja listaa markkinahinnan alittavat asunnot. iPhonelle ja Androidille.",
     "og": "Maksatko asunnosta liikaa? Katso arvioitu markkina-arvo ennen kuin teet tarjouksen."
   },
   "ui": {
     "nav_label": "Sivusto",
     "download": "Lataa",
-    "platforms": "iPhonelle",
+    "platforms": "iPhone ja Android",
     "language": "Kieli"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Onko verkkoversiota?",
-        "a": "Ei. Fırsat Bul on mobiilisovellus, jonka voit ladata App Storesta."
+        "a": "Ei. Fırsat Bul on pelkkä mobiilisovellus, ja sen saa App Storesta (iPhone) ja Google Playsta (Android)."
       },
       {
         "q": "Tallennetaanko henkilötietoja?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Katso ennen kuin teet\ntarjouksen seuraavasta asunnosta.",
-    "lead": "App Storessa iPhonelle.",
+    "lead": "iPhonelle ja Androidille.",
     "free": "Ilmainen lataus App Storesta"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Sovellus",
         [
           "App Store",
+          "Google Play",
           "Löydöt",
           "Analyysi"
         ]

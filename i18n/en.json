@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Market Value for Homes and Property Investment",
-    "description": "Fırsat Bul compares a listing with similar listings in the same district, estimates its market value and ranks homes priced below market. An iPhone app.",
+    "description": "Fırsat Bul compares a listing with similar listings in the same district, estimates its market value and ranks homes priced below market. For iPhone and Android.",
     "og": "Paying too much for a listing? See its estimated market value before you make an offer."
   },
   "ui": {
     "nav_label": "Site",
     "download": "Get",
-    "platforms": "for iPhone",
+    "platforms": "iPhone and Android",
     "language": "Language"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Is there a web version?",
-        "a": "No. Fırsat Bul is a mobile app, downloaded from the App Store."
+        "a": "No. Fırsat Bul is a mobile app only, available on the App Store (iPhone) and Google Play (Android)."
       },
       {
         "q": "Is personal data stored?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Check before you make an offer\non your next listing.",
-    "lead": "On the App Store for iPhone.",
+    "lead": "For iPhone and Android.",
     "free": "Free download on the App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "App",
         [
           "App Store",
+          "Google Play",
           "Deals",
           "Analysis"
         ]

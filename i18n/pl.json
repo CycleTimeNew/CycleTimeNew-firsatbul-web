@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Wartość rynkowa mieszkań i inwestycji w nieruchomości",
-    "description": "Fırsat Bul porównuje ogłoszenie z podobnymi ogłoszeniami w tej samej dzielnicy, szacuje wartość rynkową i układa mieszkania poniżej ceny rynkowej. Aplikacja na iPhone’a.",
+    "description": "Fırsat Bul porównuje ogłoszenie z podobnymi ogłoszeniami w tej samej dzielnicy, szacuje wartość rynkową i układa mieszkania poniżej ceny rynkowej. Na iPhone'a i Androida.",
     "og": "Przepłacasz za mieszkanie? Sprawdź szacowaną wartość rynkową, zanim złożysz ofertę."
   },
   "ui": {
     "nav_label": "Witryna",
     "download": "Pobierz",
-    "platforms": "na iPhone’a",
+    "platforms": "iPhone i Android",
     "language": "Język"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Czy jest wersja webowa?",
-        "a": "Nie. Fırsat Bul to aplikacja mobilna, którą pobierzesz z App Store."
+        "a": "Nie. Fırsat Bul to wyłącznie aplikacja mobilna, dostępna w App Store (iPhone) i Google Play (Android)."
       },
       {
         "q": "Czy dane osobowe są przechowywane?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Sprawdź, zanim złożysz ofertę\nna kolejne mieszkanie.",
-    "lead": "W App Store na iPhone’a.",
+    "lead": "Na iPhone'a i Androida.",
     "free": "Bezpłatne pobieranie z App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Aplikacja",
         [
           "App Store",
+          "Google Play",
           "Okazje",
           "Analiza"
         ]

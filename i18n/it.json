@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Valore di mercato per casa e investimenti immobiliari",
-    "description": "Fırsat Bul confronta un annuncio con annunci simili nello stesso distretto, stima il valore di mercato e ordina le case sotto prezzo di mercato. App per iPhone.",
+    "description": "Fırsat Bul confronta un annuncio con annunci simili nello stesso distretto, stima il valore di mercato e ordina le case sotto prezzo di mercato. Per iPhone e Android.",
     "og": "Stai pagando troppo per un annuncio? Scopri il valore di mercato stimato prima di fare un’offerta."
   },
   "ui": {
     "nav_label": "Sito",
     "download": "Scarica",
-    "platforms": "per iPhone",
+    "platforms": "iPhone e Android",
     "language": "Lingua"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Esiste una versione web?",
-        "a": "No. Fırsat Bul è un’app mobile e si scarica dall’App Store."
+        "a": "No. Fırsat Bul è solo un’app per dispositivi mobili, disponibile su App Store (iPhone) e Google Play (Android)."
       },
       {
         "q": "Vengono conservati dati personali?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Prima della prossima offerta,\ndai un’occhiata.",
-    "lead": "Su App Store per iPhone.",
+    "lead": "Per iPhone e Android.",
     "free": "Download gratuito su App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "App",
         [
           "App Store",
+          "Google Play",
           "Occasioni",
           "Analisi"
         ]

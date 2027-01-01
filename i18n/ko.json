@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — 주택과 부동산 투자를 위한 시세",
-    "description": "Fırsat Bul은 매물을 같은 구의 비슷한 매물과 비교해 추정 시세를 계산하고, 시세보다 싼 집을 순위로 보여줍니다. iPhone 앱.",
+    "description": "Fırsat Bul은 매물을 같은 구의 비슷한 매물과 비교해 추정 시세를 계산하고, 시세보다 싼 집을 순위로 보여줍니다. iPhone 및 Android용.",
     "og": "그 집, 너무 비싸게 사는 건 아닐까요? 가격을 제시하기 전에 추정 시세를 확인하세요."
   },
   "ui": {
     "nav_label": "사이트",
     "download": "다운로드",
-    "platforms": "iPhone용",
+    "platforms": "iPhone 및 Android",
     "language": "언어"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "웹 버전이 있나요?",
-        "a": "아니요. Fırsat Bul은 모바일 앱이며 App Store에서 다운로드할 수 있습니다."
+        "a": "아니요. Fırsat Bul은 모바일 전용 앱으로, App Store(iPhone)와 Google Play(Android)에서 다운로드할 수 있습니다."
       },
       {
         "q": "개인 정보가 저장되나요?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "다음 매물에 가격을 제시하기 전에\n먼저 확인하세요.",
-    "lead": "iPhone용, App Store에서.",
+    "lead": "iPhone 및 Android용.",
     "free": "App Store에서 무료 다운로드"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "앱",
         [
           "App Store",
+          "Google Play",
           "알짜 매물",
           "분석"
         ]

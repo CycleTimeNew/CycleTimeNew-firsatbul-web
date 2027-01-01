@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Thamani ya Soko kwa Nyumba na Uwekezaji wa Majengo",
-    "description": "Fırsat Bul hulinganisha tangazo na matangazo yanayofanana katika wilaya ileile, hukadiria thamani yake ya soko na hupanga nyumba zinazouzwa chini ya bei ya soko. Programu ya iPhone.",
+    "description": "Fırsat Bul hulinganisha tangazo na matangazo yanayofanana katika wilaya ileile, hukadiria thamani yake ya soko na hupanga nyumba zinazouzwa chini ya bei ya soko. Kwa iPhone na Android.",
     "og": "Unalipa zaidi kwa nyumba? Ona thamani yake ya soko inayokadiriwa kabla ya kutoa ofa."
   },
   "ui": {
     "nav_label": "Tovuti",
     "download": "Pakua",
-    "platforms": "Kwa iPhone",
+    "platforms": "iPhone na Android",
     "language": "Lugha"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Je, kuna toleo la wavuti?",
-        "a": "Hapana. Fırsat Bul ni programu ya simu na hupakuliwa kutoka App Store."
+        "a": "Hapana. Fırsat Bul ni programu ya simu pekee, inayopatikana kwenye App Store (iPhone) na Google Play (Android)."
       },
       {
         "q": "Je, data binafsi huhifadhiwa?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Angalia kabla ya kutoa ofa\nkwa tangazo lijalo.",
-    "lead": "Kwenye App Store kwa iPhone.",
+    "lead": "Kwa iPhone na Android.",
     "free": "Pakua bila malipo kwenye App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Programu",
         [
           "App Store",
+          "Google Play",
           "Fursa",
           "Uchambuzi"
         ]
