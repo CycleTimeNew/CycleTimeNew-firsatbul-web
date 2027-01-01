@@ -2,6 +2,7 @@
 title: How to Spot Houses for Sale Priced Below Market Value
 description: Learn how to compare houses for sale with nearby comparable listings, read price per square foot and tell a genuine below-market opportunity from a hidden problem.
 date: 2026-12-20
+updated: 2027-01-01
 slug: us-houses-for-sale-below-market-value
 category: buying-and-deal-analysis
 country: US

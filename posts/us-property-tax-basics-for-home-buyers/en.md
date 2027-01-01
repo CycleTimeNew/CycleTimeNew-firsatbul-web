@@ -2,6 +2,7 @@
 title: Property Tax Basics for Home Buyers in the United States
 description: Learn how property taxes work in the US, how assessed value and local rates affect your bill, why taxes vary by state and how to factor them into your budget.
 date: 2026-12-20
+updated: 2027-01-01
 slug: us-property-tax-basics-for-home-buyers
 category: taxes-and-ownership-costs
 country: US

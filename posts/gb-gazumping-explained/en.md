@@ -2,6 +2,7 @@
 title: Gazumping: Why It Happens and How to Lower the Risk
 description: Gazumping is legal in England and Wales until contracts are exchanged. See how Scotland differs, what surveys show and what buyers can do to limit losses.
 date: 2026-12-31
+updated: 2027-01-01
 slug: gb-gazumping-explained
 category: buying-and-deal-analysis
 country: GB

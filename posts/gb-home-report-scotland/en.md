@@ -2,6 +2,7 @@
 title: Home Report Scotland: What It Contains and How to Read It
 description: Who pays for a Home Report in Scotland, what the 12-week rule really says, which homes are exempt and how buyers can use it with an Offers Over price.
 date: 2026-12-31
+updated: 2027-01-01
 slug: gb-home-report-scotland
 category: buying-and-deal-analysis
 country: GB

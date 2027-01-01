@@ -2,6 +2,7 @@
 title: Immobilienpreise in Deutschland: Wie lässt sich die Entwicklung verstehen?
 description: Erfahren Sie, welche Faktoren die Immobilienpreise in Deutschland beeinflussen, warum sich Städte wie Berlin, München und Hamburg unterscheiden.
 date: 2026-12-20
+updated: 2027-01-01
 slug: de-immobilienpreise-entwicklung-verstehen
 category: marktanalyse-und-bewertung
 country: DE

@@ -2,6 +2,7 @@
 title: Mortgage Renewal in Canada: Timeline, Switching and Costs
 description: What a Canadian lender must send before renewal, when to start shopping, how a straight switch works, and how payments change in a $500,000 example.
 date: 2026-12-31
+updated: 2027-01-01
 slug: ca-mortgage-renewal-guide
 category: mortgages-and-financing
 country: CA

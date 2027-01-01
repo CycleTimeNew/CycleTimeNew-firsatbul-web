@@ -2,6 +2,7 @@
 title: Stamp Duty Explained: What UK Home Buyers Need to Know
 description: Understand how Stamp Duty Land Tax works for home buyers in England and Northern Ireland, what affects the amount due and how to plan for it in your budget.
 date: 2026-12-20
+updated: 2027-01-01
 slug: gb-stamp-duty-explained-for-home-buyers
 category: taxes-and-buying-costs
 country: GB

@@ -2,6 +2,7 @@
 title: Mietpreisbremse erklärt: Was gilt bei der Neuvermietung?
 description: Verstehen Sie, was die Mietpreisbremse in Deutschland bedeutet, wo sie gilt, welche Ausnahmen es gibt und welche Rechte Mieter bei einer Neuvermietung prüfen können.
 date: 2026-12-20
+updated: 2027-01-01
 slug: de-mietpreisbremse-erklaert
 category: miete-und-recht
 country: DE

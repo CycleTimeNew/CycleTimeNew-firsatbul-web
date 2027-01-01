@@ -2,6 +2,7 @@
 title: Title Insurance: Owner's Policy, Lender's Policy, Cost
 description: What title insurance covers, why the lender's policy does not protect you, and how a state-set premium is worked out in Texas.
 date: 2026-12-31
+updated: 2027-01-01
 slug: us-title-insurance-explained
 keywords: title insurance, owners title insurance, lenders title insurance, title insurance cost
 category: taxes-and-closing-costs

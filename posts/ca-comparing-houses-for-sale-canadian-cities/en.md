@@ -2,6 +2,7 @@
 title: Comparing Houses for Sale Across Canadian Cities: A Practical Approach
 description: Learn how to compare houses for sale across Canadian cities such as Calgary, Toronto and Vancouver by looking at price per square foot, property taxes and demand.
 date: 2026-12-20
+updated: 2027-01-01
 slug: ca-comparing-houses-for-sale-canadian-cities
 category: buying-and-deal-analysis
 country: CA

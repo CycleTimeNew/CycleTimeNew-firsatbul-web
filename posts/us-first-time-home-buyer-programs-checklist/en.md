@@ -2,6 +2,7 @@
 title: First-Time Home Buyer Programs: A Practical Checklist Before You Apply
 description: A clear checklist for first-time home buyers in the US covering assistance programs, down payment planning, credit preparation and documents lenders usually ask for.
 date: 2026-12-20
+updated: 2027-01-01
 slug: us-first-time-home-buyer-programs-checklist
 category: mortgage-and-financing
 country: US

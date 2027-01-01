@@ -2,6 +2,7 @@
 title: Rent Increase Guidelines in Canada: How Rules Differ by Province
 description: Understand how rent increase guidelines work in Canada, why rules differ between provinces such as Ontario, BC and Quebec, and what notice requirements apply.
 date: 2026-12-20
+updated: 2027-01-01
 slug: ca-rent-increase-guidelines-canada
 category: renting-and-tenant-rules
 country: CA

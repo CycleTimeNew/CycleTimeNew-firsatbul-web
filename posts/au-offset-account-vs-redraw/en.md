@@ -2,6 +2,7 @@
 title: Offset Account vs Redraw: Interest, Access and Fees
 description: Offset and redraw can save the same interest on an Australian home loan. See a $600,000 example, the fee break-even, access limits and when deposit protection applies.
 date: 2026-12-31
+updated: 2027-01-01
 slug: au-offset-account-vs-redraw
 category: first-home-buyers-and-financing
 country: AU

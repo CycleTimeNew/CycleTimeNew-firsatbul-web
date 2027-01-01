@@ -2,6 +2,7 @@
 title: Turkish Citizenship by Investment: The Property Route
 description: What Turkey's regulation requires for citizenship through real estate: USD 400,000, a three-year no-sale note, official checks and a presidential decision.
 date: 2026-12-31
+updated: 2027-01-01
 slug: turkish-citizenship-by-investment-property
 keywords: turkish citizenship by investment, turkey citizenship by property, turkish citizenship 400000 usd, turkey property citizenship requirements
 section: Title deeds and buying

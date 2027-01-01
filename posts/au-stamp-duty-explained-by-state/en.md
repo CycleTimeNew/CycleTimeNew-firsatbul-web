@@ -2,6 +2,7 @@
 title: Stamp Duty in Australia Explained: How It Differs by State and Territory
 description: Understand how stamp duty works in Australia, why rates and concessions differ between states and territories, and how to budget for transfer duty when buying.
 date: 2026-12-20
+updated: 2027-01-01
 slug: au-stamp-duty-explained-by-state
 category: taxes-and-buying-costs
 country: AU

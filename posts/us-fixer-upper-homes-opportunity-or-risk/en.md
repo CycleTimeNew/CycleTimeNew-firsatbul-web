@@ -2,6 +2,7 @@
 title: Fixer Upper Homes: Opportunity or Risk for Buyers?
 description: Weigh the pros and cons of buying a fixer upper home in the US, including renovation budgets, inspections, financing options and signs a low price hides problems.
 date: 2026-12-20
+updated: 2027-01-01
 slug: us-fixer-upper-homes-opportunity-or-risk
 category: buying-and-deal-analysis
 country: US

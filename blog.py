@@ -28,6 +28,8 @@ it to the others.
 """
 import datetime, html, json, os, re, shutil
 
+import homedates
+
 POSTS = "posts"
 
 # lang: (blog, more posts, updated, blog title, blog description)  {name} = the site's name
@@ -687,7 +689,7 @@ def entries(cfg, blog):
     """Every blog page: [(url, lastmod date, [(hreflang, url)])], for a sitemap."""
     out = []
     idx = {l: abs_url(cfg, f"{base(cfg, l)}blog/") for l in cfg["langs"] if l in blog}
-    out += [(idx[l], blog[l]["posts"][0]["updated"], alt_pairs(cfg, idx)) for l in idx]
+    out += [(idx[l], max(p["date"] for p in blog[l]["posts"]), alt_pairs(cfg, idx)) for l in idx]
     slugs = sorted({p["slug"] for b in blog.values() for p in b["posts"]})
     for slug in slugs:
         same = {l: p for l in cfg["langs"] if l in blog for p in blog[l]["posts"] if p["slug"] == slug}
@@ -698,7 +700,8 @@ def entries(cfg, blog):
 
 def sitemap(cfg, blog, home_langs):
     homes = {l: abs_url(cfg, base(cfg, l)) for l in cfg["langs"] if l in home_langs}
-    rows = [(u, None, alt_pairs(cfg, homes)) for u in homes.values()] + entries(cfg, blog)
+    when = homedates.dates({homes[l]: f"{base(cfg, l)}index.html" for l in homes})
+    rows = [(u, when[u], alt_pairs(cfg, homes)) for u in homes.values()] + entries(cfg, blog)
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for url, lastmod, alts in rows:

@@ -2,6 +2,7 @@
 title: Assumable Mortgages: Taking Over a Seller's Low Rate
 description: Which US home loans a buyer can assume, how to fund the gap between price and balance, what FHA and VA require, and what a VA seller gives up.
 date: 2026-12-31
+updated: 2027-01-01
 slug: us-assumable-mortgages
 keywords: assumable mortgage, assumable mortgages, va loan assumption, fha loan assumption, assume a mortgage
 category: mortgage-and-financing

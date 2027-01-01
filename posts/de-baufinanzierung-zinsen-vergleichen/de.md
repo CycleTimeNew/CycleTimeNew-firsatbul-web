@@ -2,6 +2,7 @@
 title: Baufinanzierung: Wie lassen sich Zinsen und Angebote vergleichen?
 description: Erfahren Sie, worauf es beim Vergleich von Baufinanzierungen ankommt: Sollzins, effektiver Jahreszins, Zinsbindung, Tilgung, Sondertilgung und Eigenkapital.
 date: 2026-12-20
+updated: 2027-01-01
 slug: de-baufinanzierung-zinsen-vergleichen
 category: finanzierung
 country: DE
