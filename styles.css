@@ -140,6 +140,8 @@ details p { padding: 0 40px 24px 0; color: var(--ink-80); }
 /* Download */
 .tile-black { padding: 112px 22px; }
 .tile-black .lead { color: var(--body-muted); margin-top: 16px; }
+.developer-link { margin-top: 8px; font-size: 14px; line-height: 1.4; }
+.developer-link a { display: inline-block; padding: 13px 8px; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .badges { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-top: 40px; }
 .free-download { margin-top: 20px; font-size: 17px; line-height: 1.47; letter-spacing: -0.374px; color: var(--body-muted); }
 .store-badge {
