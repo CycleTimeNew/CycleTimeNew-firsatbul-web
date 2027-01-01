@@ -8,7 +8,7 @@ category: buying-and-deal-analysis
 country: US
 ---
 
-**Earnest money is a deposit a US home buyer hands over soon after the contract is signed to show the offer is serious. It is credited toward the purchase at closing, and if the sale falls through, the contract decides whether it returns to you or goes to the seller.** The amount is negotiable. The deadlines attached to it usually are not, which is why most lost deposits trace back to a date on a calendar.
+**Earnest money is a deposit a US home buyer hands over soon after the contract is signed to show the offer is serious. It is credited toward the purchase at closing, and if the sale falls through, the contract decides whether it returns to you or goes to the seller.** The amount is negotiable. So are many of the deadlines before you sign. Once the contract is signed, missing one can cost you the deposit.
 
 ## Where the money goes after you send it
 
@@ -70,9 +70,9 @@ Pre-approval lowers the financing risk but does not remove it, because the lende
 
 ## If both sides claim the money
 
-The holder generally cannot choose a winner. Under the Texas form, one party can demand release, and if the other does not object in writing within 15 days, the escrow agent may pay it out. A party who wrongfully refuses to sign a release can owe damages, attorney's fees and costs.
+The holder generally cannot choose a winner. Under the Texas form, one party can demand release, and if the other does not object in writing within 15 days, the escrow agent may pay it out. A party who wrongfully fails to sign a release within 7 days of receiving the request can owe damages, the earnest money, reasonable attorney's fees and costs.
 
-Florida gives a broker facing conflicting demands a short menu: ask the state commission for a disbursement order, go to arbitration, bring the matter to court, or mediate. None of these is quick. For a modest deposit, a negotiated split can cost less than a fight, though that is a decision to make with a local attorney who has read your contract.
+A Florida broker facing conflicting demands must promptly notify the state commission and then use one of four routes: ask the commission for a disbursement order, take the matter to court, or, if all parties consent, go to arbitration or mediation. None of these is quick. For a modest deposit, a negotiated split can cost less than a fight, though that is a decision to make with a local attorney who has read your contract.
 
 ## Before you sign
 

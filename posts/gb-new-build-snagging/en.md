@@ -10,7 +10,7 @@ keywords: new build snagging, snagging list, snagging survey, new homes quality 
 
 **Snagging means finding the defects in a new home and getting the developer to put them right, ideally before you complete.** Under the New Homes Quality Code, a registered developer must allow a pre-completion inspection and should fix valid snags within 30 days where completion comes first. The developer's responsibility for smaller defects usually ends two years after completion, so written reports in that period matter.
 
-Expect to find something. In the Home Builders Federation's [2024 customer satisfaction survey](https://www.hbf.co.uk/documents/13411/19th_CSS_Survey_2024_Completions_Oct_2022_to_Sept_2023.pdf), based on 50,000 responses from buyers who completed between October 2022 and September 2023, 95% said they had reported problems to their builder. Asked roughly how many, 14% said 11 to 15 and 33% said 16 or more. The federation represents housebuilders, so this is the industry's own figure.
+Expect to find something. In the Home Builders Federation's [2026 customer satisfaction survey](https://www.hbf.co.uk/news/hbf-star-ratings-brochure-2026), which covers October 2024 to September 2025, 93% said they had reported problems to their builder. In the [2024 edition](https://www.hbf.co.uk/documents/13411/19th_CSS_Survey_2024_Completions_Oct_2022_to_Sept_2023.pdf), 14% reported 11 to 15 problems and 33% reported 16 or more. The federation represents housebuilders, so this is the industry's own figure.
 
 ## First, find out which code covers you
 
@@ -33,7 +33,7 @@ A compulsory system is still pending. The [Building Safety Act 2022](https://www
 | Formal complaint: eight-week letter | By day 56 | Sent if the complaint is still open, with your ombudsman options |
 | After-sales service | At least two years from completion | Snags and defects reported and dealt with |
 
-Emergencies sit outside this table. The Board's guide lists loss of power, an uncontrollable leak, complete heating and hot water failure and faulty external door locks as problems to be tackled as soon as possible. Keep the out-of-hours number on your phone before you move in.
+Emergencies sit outside this table. The Board's [homeowner guide to snagging](https://www.bovishomes.co.uk/pdf/A-homeowner-guide-to-snagging.pdf) lists loss of power, an uncontainable leak, complete heating and hot water failure and faulty external door locks as problems to be tackled as soon as possible. Keep the out-of-hours number on your phone before you move in.
 
 ## Should you do the inspection yourself?
 
@@ -55,7 +55,7 @@ Go in daylight. The Code's checklist expects internal walls to be viewed in natu
 - **Loft and cupboards:** check that insulation is laid evenly and that no pipe or duct ends in the roof space.
 - **Paperwork:** compare the specification, plot plan and chosen extras with what is actually there.
 
-Drying shrinkage is normal. The Board's guide says cracks wider than a £1 coin should be raised with the developer, while narrower ones are generally treated as part of drying out. Marks on glass, worktops and other surfaces are urgent for another reason: developers often allow only a few days to report them after handover.
+Drying shrinkage is normal. The Board's [homeowner guide](https://www.bovishomes.co.uk/pdf/A-homeowner-guide-to-snagging.pdf) says cracks wider than a £1 coin should be raised with the developer, while narrower ones are generally treated as part of drying out. Marks on glass, worktops and other surfaces are urgent for another reason: developers often allow only a few days to report them after handover.
 
 ## Make the list hard to argue with
 
@@ -73,7 +73,7 @@ Statute gives a longer backstop in England and Wales. The [Defective Premises Ac
 
 ## When the developer goes quiet
 
-Use the words "formal complaint". That starts the 56-day process, while a chain of maintenance requests may not. If it remains unresolved after 56 days, a home covered by the Code can be taken to the New Homes Ombudsman Service, which is free to buyers. Its awards are capped at £75,000.
+Use the words "formal complaint". That starts the 56-day process, while a chain of maintenance requests may not. If it remains unresolved after 56 days, a home covered by the Code can be taken to the New Homes Ombudsman Service, which is free to buyers. There is a deadline: the [Code](https://www.nhqb.org.uk/wp-content/uploads/2026/02/New-Homes-Quality-Code-V2-March-2026.pdf) gives you two years from reservation or completion, whichever is later, to complain and to refer the complaint to the ombudsman. If the developer sends a final closure letter, you must also apply [less than 12 months after it](https://hoa.org.uk/advice/guides-for-homeowners/for-owners/new-homes-ombudsman-and-consumer-codes-explained/). Its awards are capped at £75,000.
 
 Keep expectations realistic. In its latest year the service received 1,802 new complaints and issued 232 final decisions. More than eight in ten were upheld at least in part, but the [average compensation was £919](https://www.mortgagesolutions.co.uk/mortgage-news/2026/09/04/defects-and-snagging-are-biggest-issues-as-complaints-to-new-homes-ombudsman-triple/). The practical value often lies in an order to finish the repairs.
 

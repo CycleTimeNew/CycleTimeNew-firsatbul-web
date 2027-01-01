@@ -9,13 +9,13 @@ section: Title deeds and buying
 
 **A foreigner who buys qualifying property in Turkey worth at least USD 400,000, or the equivalent in foreign currency, and accepts a three-year no-sale note on the title deed may become eligible for Turkish citizenship. It is not automatic: the investment must be officially attested, and the President of Türkiye decides.** No seller, agent or lawyer can guarantee the outcome.
 
-This guide follows the Turkish regulation, the citizenship law and government pages, and says where they are silent.
+This guide follows the Turkish regulation, the citizenship law and government pages, as they stood when we read them on December 30, 2026, and says where they are silent. It explains the text. It cannot tell you whether an application will succeed.
 
 ## What the rule says
 
 The core text is Article 20 of the [regulation implementing the Turkish Citizenship Law](https://www.mevzuat.gov.tr/MevzuatMetin/21.5.2010139.pdf). It lists several investments, and property is one of them. The government's investment office gives an [English summary](https://www.invest.gov.tr/en/investmentguide/pages/acquiring-property-and-citizenship.aspx).
 
-[table: The property route under Article 20 of the Turkish regulation, as read in December 2026]
+[table: The property route under Article 20 of the Turkish regulation, as read on December 30, 2026]
 | Requirement | What the text says |
 |---|---|
 | Minimum | USD 400,000 or its equivalent in foreign currency |
@@ -96,4 +96,4 @@ Tax and nationality rules in your home country are a separate matter that this a
 
 ---
 
-*This is a general explanation of Turkish rules as read in December 2026, not legal, tax or immigration advice. Requirements change by presidential decision and the English wording here is our own; the Turkish text and the authorities' current instructions prevail.*
+*This is a general explanation of Turkish rules as read on December 30, 2026, not legal, tax or immigration advice. Requirements change by presidential decision and the English wording here is our own; the Turkish text and the authorities' current instructions prevail.*

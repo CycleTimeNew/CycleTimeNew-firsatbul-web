@@ -18,7 +18,7 @@ That narrowness is what makes the number useful. Two buyers with different mortg
 
 `Value = net operating income ÷ cap rate`
 
-The first version describes a listing. The second is how appraisers and lenders turn income into value. The Office of the Comptroller of the Currency, a US bank regulator, calls it [direct capitalization](https://www.occ.treas.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf) in its lending handbook and says it suits income that is stabilized and expected to stay steady. A half-empty building in the middle of a renovation is not that.
+The first version describes a listing. The second is how appraisers and lenders turn income into value. US bank regulators call it [direct capitalization](https://www.fdic.gov/news/financial-institution-letters/2023/fil23034a.pdf) in a 2023 policy statement and say it is not appropriate for a troubled property whose income is not at a normal or stabilized level. A half-empty building in the middle of a renovation has no stabilized income yet.
 
 Where does the rate in the second formula come from? From sales. California's [Assessors' Handbook](https://www.boe.ca.gov/proptaxes/pdf/ah502.pdf) stresses that the income you capitalize must match the kind of income used to derive the rate. Mix a market cap rate built on income after reserves with your own income before reserves, and the value comes out too high.
 
@@ -41,7 +41,7 @@ Asking price: $480,000. Each unit rents for $1,900 a month. The figures are inve
 | **Net operating income** | **$24,954** |
 | **Cap rate at $480,000** | **5.20%** |
 
-A listing for this duplex could easily advertise "9.5 percent." Divide the scheduled rent by the price and that is what you get. It is a gross yield with every expense left out, and the gap between 9.5 and 5.2 is the entire cost of owning the building.
+A listing for this duplex could easily advertise "9.5 percent." Divide the scheduled rent by the price and that is what you get. It is a gross yield with every expense left out. The gap between 9.5 and 5.2 is the vacancy allowance plus the operating costs in the table, before any loan payment or income tax.
 
 ## What belongs in the income figure
 

@@ -18,15 +18,15 @@ The first offer in the mail is an offer. Signing it takes two minutes, which is 
 | Time before the term ends | What to do | Why |
 |---|---|---|
 | 6 months | Find your balance, remaining amortization, rate and charge type | You need these for any quote |
-| 4 to 6 months | Ask your lender for early options and ask others about rate holds | The voluntary charter calls for contact in this window |
+| 4 to 6 months | Ask your lender for early options and ask others about rate holds | Leaves time to compare before the formal notice arrives |
 | 2 to 3 months | Get written quotes and choose a term | A switch needs time for approval and paperwork |
 | 1 month | Send the best competing offer to your current lender | Last sensible point to complete a move |
 | 21 days or more | Read the renewal statement | Minimum notice from a federally regulated lender |
 | Last day of the term | Make any lump-sum payment | Often possible without a penalty |
 
-The 21-day rule comes from the [Financial Consumer Agency of Canada (FCAC)](https://www.canada.ca/en/financial-consumer-agency/services/mortgages/renew-mortgage.html). It covers federally regulated lenders such as banks. The statement must show the balance at renewal, interest rate, payment frequency, term and any fees, and the rate offered cannot go up before the renewal date. The lender must also give 21 days' notice if it does not intend to renew.
+The 21-day rule comes from federal consumer protection regulations under the Bank Act, as [an Ontario law firm explains](https://www.nihanglaw.ca/mortgage-renewal-unaffordable-ontario/). It covers federally regulated lenders such as banks. The statement typically shows the remaining principal, interest rate, payment frequency, term and any charges. The lender must also tell you at least 21 days ahead if it does not intend to renew.
 
-The four-to-six-month contact comes from the Canadian Mortgage Charter. It is an expectation and [not established in legislation](https://www.canada.ca/en/financial-consumer-agency/corporate/transparency/briefing-packages-parliamentary-committee-appearances/standing-committee-finance-may-31-2024/canadian-mortgage-charter.html), so do not wait for the call. If your lender is a provincially regulated credit union, ask which notice rules apply to it.
+Starting four to six months ahead is a planning suggestion, not a legal deadline. Do not wait for the lender to call. If yours is a provincially regulated credit union or a private lender, the federal rule does not apply, so ask what notice you will get.
 
 If you do nothing, many lenders renew you automatically. The default term or rate may not be the one you would have chosen.
 
@@ -48,7 +48,7 @@ Our borrower is not unusual. The federal bank regulator, OSFI, said in its [2026
 
 ## Moving to another lender
 
-A **straight switch** transfers the same balance and remaining amortization to a new lender. OSFI, the federal bank regulator, [stopped expecting the stress test](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-exempts-uninsured-mortgage-straight-switches-prescribed-mqr-implements-portfolio-lti-limits) on these moves for uninsured mortgages between federally regulated lenders on November 21, 2024. The balance may rise by up to $3,000 to cover costs.
+A **straight switch** transfers the same balance and remaining amortization to a new lender. OSFI, the federal bank regulator, [stopped expecting the stress test](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-exempts-uninsured-mortgage-straight-switches-prescribed-mqr-implements-portfolio-lti-limits) on these moves for uninsured stand-alone mortgages between federally regulated lenders on November 21, 2024. Combined loan plans that include a line of credit are not covered, and a lender can still apply its own test. The balance may rise by up to $3,000 to cover costs.
 
 The new lender will still check income, credit and the property. Borrow more, or lengthen the amortization, and the [stress test](/blog/ca-mortgage-stress-test/) comes back.
 
@@ -66,7 +66,7 @@ Use the quote to negotiate, too. Your current lender has no discharge or approva
 
 Three questions narrow the field:
 
-1. **Might you sell or refinance soon?** Breaking a fixed mortgage often costs the greater of three months' interest or the [interest rate differential](https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html). A shorter or open term may cost less overall than a low rate you have to break.
+1. **Might you sell or refinance soon?** Breaking a fixed mortgage before the term ends can mean a prepayment charge. Ask the lender for its formula and a dollar example. A shorter or open term may cost less overall than a low rate you have to break.
 2. **Could you absorb a rate rise?** A variable rate can move in either direction during the term. Work out what one extra percentage point would add to your payment before choosing it.
 3. **Do you want to pay the loan down faster?** Compare the annual prepayment allowance, not just the rate.
 
@@ -76,7 +76,7 @@ Read what comes with the offer. Mortgage life or disability insurance is optiona
 
 ## If the new payment does not fit
 
-Call before you miss a payment. Ask about a longer amortization, a different term or temporary relief. FCAC's [guideline on borrowers at risk](https://www.canada.ca/en/financial-consumer-agency/services/industry/commissioner-guidance/mortgage-loans-exceptional-circumstances.html) expects federally regulated lenders to work with people in severe financial stress through exceptional circumstances with the mortgage for their principal residence. It also says a borrower at renewal should not be offered a worse rate because they are unable to adjust their mortgage agreement.
+Call before you miss a payment. Canada's national housing agency tells borrowers to contact the lender [at the first sign of trouble](https://www.cmhc-schl.gc.ca/professionals/industry-innovation-and-leadership/industry-expertise/resources-for-mortgage-professionals/i-cant-pay-my-mortgage). For mortgages it insures, tools that may be available include a short payment deferral, a longer amortization or a move from a variable to a fixed rate. What you can get depends on your circumstances and your lender.
 
 Put every request and answer in writing. If the response seems wrong, use the lender's formal complaint process before the renewal date passes.
 

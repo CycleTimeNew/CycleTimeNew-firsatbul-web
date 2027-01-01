@@ -69,11 +69,11 @@ A new home is not automatically free of questions, since the land under it has a
 
 ## You can shop, and nobody may take a kickback
 
-You can usually shop for title insurance separately from the mortgage. Your lender's list of providers is a starting point, and the CFPB's [home loan toolkit](https://files.consumerfinance.gov/f/documents/cfpb_your-home-loan-toolkit_print_2026-08.pdf) says you can choose a closing agent that is not on it if the lender agrees.
+You can usually shop for title insurance separately from the mortgage. Your lender's list of providers is a starting point, and the CFPB's [home loan toolkit](https://files.consumerfinance.gov/f/documents/cfpb_your-home-loan-toolkit_print_2026-08.pdf) says you may go outside it for a closing agent if the lender agrees.
 
 Two federal rules help, both for purchases with a federally related mortgage:
 
-1. A seller [cannot make you buy title insurance from a particular company](https://www.consumerfinance.gov/ask-cfpb/the-seller-told-me-i-have-to-purchase-title-insurance-from-a-particular-company-or-they-wont-sell-me-the-house-can-they-do-this-en-158/) as a condition of the sale. A seller who does is liable to the buyer for [three times the charges](https://hawleytroxell.com/2017/10/respa-section-9-title-company-selection/).
+1. A seller [cannot make you buy title insurance from a particular company](https://www.consumerfinance.gov/ask-cfpb/the-seller-told-me-i-have-to-purchase-title-insurance-from-a-particular-company-or-they-wont-sell-me-the-house-can-they-do-this-en-158/) as a condition of the sale. The rule generally does not stop a seller who pays the entire cost of the policies from choosing the company. A seller who breaks it is liable to the buyer for [three times the charges](https://hawleytroxell.com/2017/10/respa-section-9-title-company-selection/).
 2. Nobody may give or accept a [fee or kickback](https://www.federalreserve.gov/boarddocs/supmanual/cch/respa.pdf) for referring settlement business.
 
 Ask three companies for a written quote covering the owner's policy, the lender's policy, search, settlement and endorsements. Send each the same price and loan amount. If a company offers a basic and an extended version, ask what the extra money adds, in writing.
