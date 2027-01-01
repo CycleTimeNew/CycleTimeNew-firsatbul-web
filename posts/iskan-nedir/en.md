@@ -2,6 +2,7 @@
 title: Occupancy permit Turkey (iskan) - what it is and why it matters
 description: What the Turkish occupancy permit (iskan) is, how it affects utilities, mortgages and the title deed type, and how buyers can check a home's status.
 date: 2026-12-21
+updated: 2027-01-02
 slug: occupancy-permit-turkey
 keywords: occupancy permit turkey, iskan, iskan turkey, building use permit turkey, kat mulkiyeti
 section: Title deeds and buying
@@ -48,7 +49,7 @@ One note: the building registration certificate (yapı kayıt belgesi) issued un
 
 ## Risk warnings in Fırsat Bul
 
-Fırsat Bul, an iPhone app for homes in Turkey, gives warnings for shared title deeds, occupancy permits, mortgage eligibility and unusual prices in its risk report, part of the Fırsat Bul Pro subscription. When you search for deals, you can also set title deed and mortgage eligibility as criteria from the start. These warnings point to questions you should ask about a listing; they do not replace an official check. The data are statistical estimates based on listing data, not investment advice.
+Fırsat Bul, an iPhone and Android app for homes in Turkey, gives warnings for shared title deeds, occupancy permits, mortgage eligibility and unusual prices in its risk report, part of the Fırsat Bul Pro subscription. When you search for deals, you can also set title deed and mortgage eligibility as criteria from the start. These warnings point to questions you should ask about a listing; they do not replace an official check. The data are statistical estimates based on listing data, not investment advice.
 
 A missing occupancy permit can be one reason a listing is priced well below the market. Our article on [listings that look too cheap](../listings-that-look-too-cheap/) covers other reasons.
 

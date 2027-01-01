@@ -2,6 +2,7 @@
 title: Mortgage payment calculation - the formula and total interest
 description: How a monthly mortgage payment is calculated, why a longer term costs more interest, which extra costs apply in Turkey and what limits the loan amount.
 date: 2026-12-21
+updated: 2027-01-02
 slug: mortgage-payment-calculation
 keywords: mortgage payment formula, mortgage calculator, monthly mortgage payment, mortgage in turkey, total interest
 section: Mortgages and yield
@@ -55,7 +56,7 @@ When you compare offers, check whether the rate is fixed or variable, because th
 
 ## Mortgage calculation in Fırsat Bul
 
-Fırsat Bul, an iPhone app for homes in Turkey, includes a mortgage calculator among its investor tools. While you look at a listing's asking price, comparable median value and estimated price gap, you can also work out the mortgage payment, the title deed fee and taxes, and a renovation budget in the same place. The calculations and data in the app are statistical estimates for information only, not investment advice. For a binding offer, talk to your bank.
+Fırsat Bul, an iPhone and Android app for homes in Turkey, includes a mortgage calculator among its investor tools. While you look at a listing's asking price, comparable median value and estimated price gap, you can also work out the mortgage payment, the title deed fee and taxes, and a renovation budget in the same place. The calculations and data in the app are statistical estimates for information only, not investment advice. For a binding offer, talk to your bank.
 
 ## Frequently asked questions
 

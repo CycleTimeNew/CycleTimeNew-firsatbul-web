@@ -2,6 +2,7 @@
 title: How to estimate home value in Turkey with comparable listings
 description: What is a Turkish home worth? How to estimate value from comparable listings, why the median price per square metre works and where the method stops.
 date: 2026-12-21
+updated: 2027-01-02
 slug: how-to-estimate-home-value
 keywords: estimate home value, what is my home worth, comparable listings, property valuation turkey, home value turkey
 section: Valuation
@@ -47,7 +48,7 @@ Finally, few comparables mean more uncertainty. A median from three listings is 
 
 ## How Fırsat Bul does the calculation
 
-Fırsat Bul, an iPhone app for homes in Turkey, is built on the method above. It compares a listing with similar listings in the same district and estimates its market value from the median price per m² of those listings. Each deal shows how many similar listings it was compared with, whether it is also posted on other sites and how recent it is, so you can judge how solid the estimate is.
+Fırsat Bul, an iPhone and Android app for homes in Turkey, is built on the method above. It compares a listing with similar listings in the same district and estimates its market value from the median price per m² of those listings. Each deal shows how many similar listings it was compared with, whether it is also posted on other sites and how recent it is, so you can judge how solid the estimate is.
 
 The asking price, the comparable median value and the estimated price gap appear on one screen, with a deal score out of 100. We describe how the app reads a single listing in [is a listing price fair](../is-a-listing-price-fair/). The data are statistical estimates based on listing data, not investment advice.
 

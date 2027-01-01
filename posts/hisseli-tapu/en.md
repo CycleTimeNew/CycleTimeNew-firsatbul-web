@@ -2,6 +2,7 @@
 title: Shared title deed in Turkey (hisseli tapu) - risks to know
 description: What a shared title deed (hisseli tapu) means in Turkey, how pre-emption rights and partition suits can affect a buyer, and how it differs from a flat.
 date: 2026-12-21
+updated: 2027-01-02
 slug: shared-title-deed-risks
 keywords: shared title deed turkey, hisseli tapu, co-ownership turkey, pre-emption right turkey, turkish title deed types
 section: Title deeds and buying
@@ -49,7 +50,7 @@ A single flat can also be owned in shares by several people, such as a married c
 
 ## Shared title warnings in Fırsat Bul
 
-Listings with a shared title can look much cheaper than similar homes in the area, and that gap often reflects the risks above. Fırsat Bul, an iPhone app for homes in Turkey, compares a listing with similar listings in the same district, and its risk report, part of Fırsat Bul Pro, gives warnings for shared title deeds, occupancy permits, mortgage eligibility and unusual prices. You can also set title deed criteria when you search for deals. The warnings show what to ask about a listing; they do not replace an official title check or legal advice. The data are statistical estimates based on listing data, not investment advice.
+Listings with a shared title can look much cheaper than similar homes in the area, and that gap often reflects the risks above. Fırsat Bul, an iPhone and Android app for homes in Turkey, compares a listing with similar listings in the same district, and its risk report, part of Fırsat Bul Pro, gives warnings for shared title deeds, occupancy permits, mortgage eligibility and unusual prices. You can also set title deed criteria when you search for deals. The warnings show what to ask about a listing; they do not replace an official title check or legal advice. The data are statistical estimates based on listing data, not investment advice.
 
 Never pay before the title has been checked through official channels; official services are listed by the General Directorate of Land Registry and Cadastre at [tkgm.gov.tr](https://www.tkgm.gov.tr/). If you are buying from abroad, our guide on [buying property in Turkey as a foreigner](../buying-property-in-turkey-as-a-foreigner/) covers the other steps.
 
