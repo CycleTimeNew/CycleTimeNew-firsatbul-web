@@ -2,6 +2,7 @@
 title: Earnest Money: Who Holds It and When You Get It Back
 description: How an earnest money deposit works in a US home purchase, where the cash sits, how it is credited at closing and which contract clauses decide a refund.
 date: 2026-12-31
+updated: 2027-01-01
 slug: us-earnest-money-deposit-explained
 keywords: earnest money, earnest money deposit, earnest money refund, good faith deposit house, contingency clauses
 category: buying-and-deal-analysis

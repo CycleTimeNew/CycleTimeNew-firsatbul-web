@@ -2,6 +2,7 @@
 title: First-Time Home Buyer Programs: A Practical Checklist Before You Apply
 description: A clear checklist for first-time home buyers in the US covering assistance programs, down payment planning, credit preparation and documents lenders usually ask for.
 date: 2026-12-20
+updated: 2027-01-01
 slug: us-first-time-home-buyer-programs-checklist
 category: mortgage-and-financing
 country: US
@@ -10,7 +11,7 @@ trend_keyword: first time home buyer programs
 
 **First-time home buyer programs are federal, state and local initiatives that help eligible buyers purchase a home, often through down payment assistance, lower upfront costs or favorable loan terms.** Rules differ widely between programs and states, so preparation and careful reading of eligibility criteria are essential.
 
-Searches for "first time home buyer programs" combined with state names such as Texas, Florida and Arizona are common, which reflects how localized these programs are. A program that works well in one state may not exist, or may work differently, in another.
+A program that works well in one state may not exist, or may work differently, in another.
 
 ## What types of assistance are available?
 

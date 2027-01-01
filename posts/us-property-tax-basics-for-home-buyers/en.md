@@ -2,6 +2,7 @@
 title: Property Tax Basics for Home Buyers in the United States
 description: Learn how property taxes work in the US, how assessed value and local rates affect your bill, why taxes vary by state and how to factor them into your budget.
 date: 2026-12-20
+updated: 2027-01-01
 slug: us-property-tax-basics-for-home-buyers
 category: taxes-and-ownership-costs
 country: US
@@ -26,8 +27,6 @@ Factors that influence the bill include:
 ## Why do property taxes vary so much?
 
 States and localities fund services such as schools, infrastructure and public safety differently. Some rely more heavily on property taxes, while others rely more on other revenue sources. As a result, two homes with similar prices in different states can have very different tax bills.
-
-Searches for property tax in states such as Florida, Texas and California reflect this variation.
 
 ## How can buyers research property taxes?
 

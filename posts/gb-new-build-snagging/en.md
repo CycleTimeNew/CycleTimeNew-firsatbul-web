@@ -2,6 +2,7 @@
 title: New Build Snagging: Inspection, Deadlines and Complaints
 description: When to inspect a new build, what counts as a snag, the 30-day and 56-day marks in the New Homes Quality Code, and what the 2-year and 10-year cover does.
 date: 2026-12-31
+updated: 2027-01-01
 slug: gb-new-build-snagging
 category: surveys-and-condition
 country: GB

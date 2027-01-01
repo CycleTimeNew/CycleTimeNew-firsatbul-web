@@ -2,6 +2,7 @@
 title: HOA Fees: What They Cover and What They Do to Your Budget
 description: What HOA fees pay for, what US owners reported paying, how special assessments work and how much borrowing power a monthly fee takes from a home buyer.
 date: 2026-12-31
+updated: 2027-01-01
 slug: us-hoa-fees-explained
 keywords: hoa fees, hoa dues, condo fees, special assessment, hoa reserve fund, average hoa fee
 category: ownership-costs

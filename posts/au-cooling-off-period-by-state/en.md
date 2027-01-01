@@ -2,6 +2,7 @@
 title: Property Cooling-Off Periods in Australia by State
 description: Compare property cooling-off periods across Australia: days allowed, cost of withdrawing, auction exclusions, and what to confirm locally.
 date: 2026-12-31
+updated: 2027-01-01
 slug: au-cooling-off-period-by-state
 category: buying-and-deal-analysis
 country: AU

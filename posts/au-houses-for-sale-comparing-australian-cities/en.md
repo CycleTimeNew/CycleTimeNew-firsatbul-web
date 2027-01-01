@@ -2,6 +2,7 @@
 title: Comparing Houses for Sale Across Australian Cities
 description: Learn how to compare houses for sale across Australian cities such as Sydney, Melbourne, Brisbane and Perth by reviewing prices, property types and local demand.
 date: 2026-12-20
+updated: 2027-01-01
 slug: au-houses-for-sale-comparing-australian-cities
 category: buying-and-deal-analysis
 country: AU
@@ -9,8 +10,6 @@ trend_keyword: houses for sale
 ---
 
 **Comparing houses for sale across Australian cities means evaluating prices and costs in different markets using consistent measures, such as property type, size, location and ongoing ownership costs.** Markets in Sydney, Melbourne, Brisbane, Perth and Adelaide can differ significantly.
-
-Searches for houses for sale often include city or state names, reflecting buyers' focus on local markets.
 
 ## Why do house prices vary between cities?
 

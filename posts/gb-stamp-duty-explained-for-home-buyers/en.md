@@ -2,6 +2,7 @@
 title: Stamp Duty Explained: What UK Home Buyers Need to Know
 description: Understand how Stamp Duty Land Tax works for home buyers in England and Northern Ireland, what affects the amount due and how to plan for it in your budget.
 date: 2026-12-20
+updated: 2027-01-01
 slug: gb-stamp-duty-explained-for-home-buyers
 category: taxes-and-buying-costs
 country: GB
@@ -10,7 +11,7 @@ trend_keyword: stamp duty
 
 **Stamp Duty Land Tax (SDLT) is a tax paid when you buy a property or land above a certain price threshold in England and Northern Ireland.** Scotland and Wales operate their own versions, called Land and Buildings Transaction Tax and Land Transaction Tax, so the rules depend on where the property is located.
 
-Stamp duty is one of the largest upfront costs in a UK purchase, which is why searches for "stamp duty calculator" and "how much is stamp duty" remain so common. Because thresholds and rates change from time to time, it is important to check the current rules on official government sources before relying on any figure.
+Stamp duty is one of the largest upfront costs in a UK purchase. Because thresholds and rates change from time to time, it is important to check the current rules on official government sources before relying on any figure.
 
 ## How is stamp duty calculated?
 

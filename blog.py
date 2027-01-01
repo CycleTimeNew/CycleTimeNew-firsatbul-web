@@ -28,6 +28,8 @@ it to the others.
 """
 import datetime, html, json, os, re, shutil
 
+import homedates
+
 POSTS = "posts"
 
 # lang: (blog, more posts, updated, blog title, blog description)  {name} = the site's name
@@ -592,6 +594,13 @@ def live_links(body, posts, root):
                   lambda m: f"[{m.group(1)}]({root}{m.group(2)}/)" if m.group(2) in live else m.group(1), body)
 
 
+def more_links():
+    """posts/more-links.json: related posts picked by hand, {lang: {post: {related post: why a reader wants it}}}.
+    They follow the four posts that the list under every post picks by section and date."""
+    path = os.path.join(POSTS, "more-links.json")
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+
+
 def post_page(cfg, blog, post):
     lang, slug = post["lang"], post["slug"]
     u = ui(lang, cfg)
@@ -605,6 +614,8 @@ def post_page(cfg, blog, post):
     rest = [p for p in blog[lang]["posts"] if p["slug"] != slug]
     others = ([p for p in rest if post["section"] and p["section"] == post["section"]]
               + [p for p in rest if not (post["section"] and p["section"] == post["section"])])[:4]
+    picked = more_links().get(lang, {}).get(post["path"], {})
+    others += [p for p in rest if p["path"] in picked and p not in others]
     more = ""
     if others:
         more = (f'<aside class="more-posts"><h2>{esc(u["more"])}</h2><ul>' + "".join(
@@ -687,7 +698,7 @@ def entries(cfg, blog):
     """Every blog page: [(url, lastmod date, [(hreflang, url)])], for a sitemap."""
     out = []
     idx = {l: abs_url(cfg, f"{base(cfg, l)}blog/") for l in cfg["langs"] if l in blog}
-    out += [(idx[l], blog[l]["posts"][0]["updated"], alt_pairs(cfg, idx)) for l in idx]
+    out += [(idx[l], max(p["date"] for p in blog[l]["posts"]), alt_pairs(cfg, idx)) for l in idx]
     slugs = sorted({p["slug"] for b in blog.values() for p in b["posts"]})
     for slug in slugs:
         same = {l: p for l in cfg["langs"] if l in blog for p in blog[l]["posts"] if p["slug"] == slug}
@@ -698,7 +709,8 @@ def entries(cfg, blog):
 
 def sitemap(cfg, blog, home_langs):
     homes = {l: abs_url(cfg, base(cfg, l)) for l in cfg["langs"] if l in home_langs}
-    rows = [(u, None, alt_pairs(cfg, homes)) for u in homes.values()] + entries(cfg, blog)
+    when = homedates.dates({homes[l]: f"{base(cfg, l)}index.html" for l in homes})
+    rows = [(u, when[u], alt_pairs(cfg, homes)) for u in homes.values()] + entries(cfg, blog)
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for url, lastmod, alts in rows:

@@ -2,6 +2,7 @@
 title: Appraisal Gap: What It Costs and How Buyers Close It
 description: An appraisal gap is the difference between your contract price and a lower appraised value. See the math on a $400,000 home and the options a buyer has.
 date: 2026-12-31
+updated: 2027-01-01
 slug: us-appraisal-gap-explained
 keywords: appraisal gap, low appraisal, appraisal gap coverage, reconsideration of value, appraisal contingency
 category: buying-and-deal-analysis

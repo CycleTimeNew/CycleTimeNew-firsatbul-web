@@ -2,6 +2,7 @@
 title: Canada's Mortgage Stress Test: The 5.25% and +2% Rule
 description: How the Canadian mortgage stress test sets your qualifying rate, how much borrowing room it removes in a worked example, and when a switch is exempt.
 date: 2026-12-31
+updated: 2027-01-01
 slug: ca-mortgage-stress-test
 category: mortgages-and-financing
 country: CA

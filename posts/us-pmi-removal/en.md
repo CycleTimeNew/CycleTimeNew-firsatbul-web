@@ -2,6 +2,7 @@
 title: PMI Removal: The 80 and 78 Percent Rules, With a Timeline
 description: When you can ask to cancel private mortgage insurance, when it must end on its own, how a new appraisal can help and why FHA insurance follows other rules.
 date: 2026-12-31
+updated: 2027-01-01
 slug: us-pmi-removal
 keywords: pmi removal, how to remove pmi, cancel private mortgage insurance, homeowners protection act, fha mip removal
 category: mortgage-and-financing

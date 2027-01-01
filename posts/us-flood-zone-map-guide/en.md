@@ -2,6 +2,7 @@
 title: Flood Zone Map: How to Look Up and Read a US Address
 description: How to find a US address on FEMA's official flood map, what zones A, V, X and D mean, when a lender requires insurance and what the map cannot tell you.
 date: 2026-12-31
+updated: 2027-01-01
 slug: us-flood-zone-map-guide
 keywords: flood zone map, fema flood map, flood zone x, flood zone ae, flood insurance requirement
 category: inspections-and-condition

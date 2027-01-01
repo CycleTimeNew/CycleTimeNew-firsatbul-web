@@ -2,6 +2,7 @@
 title: Canada's Foreign Buyer Ban: End Date, Rules, Exemptions
 description: Canada's ban on non-Canadians buying homes now runs until January 1, 2029. See which places and properties it covers, who is exempt and what is pending.
 date: 2026-12-31
+updated: 2027-01-01
 slug: ca-foreign-buyer-ban
 category: buying-and-deal-analysis
 country: CA

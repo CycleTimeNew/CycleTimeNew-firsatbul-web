@@ -2,6 +2,7 @@
 title: Cap Rate Explained: Formula, Example and Blind Spots
 description: Cap rate is net operating income divided by price. See a duplex worked line by line, how the rate moves value, and why it ignores your mortgage.
 date: 2026-12-31
+updated: 2027-01-01
 slug: us-cap-rate-explained
 keywords: cap rate, capitalization rate, cap rate formula, net operating income, rental property cap rate
 category: investment-and-tax

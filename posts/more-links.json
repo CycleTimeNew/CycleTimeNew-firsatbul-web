@@ -1,0 +1,89 @@
+{
+ "en": {
+  "au-building-and-pest-inspection-guide": {
+   "au-strata-reports-and-levies-explained": "An apartment also needs the strata records checked, not only the building."
+  },
+  "au-costs-of-buying-a-home-australia": {
+   "au-strata-reports-and-levies-explained": "Levies are a running cost the purchase budget should include."
+  },
+  "au-fixed-vs-variable-home-loans-australia": {
+   "au-offset-account-vs-redraw": "Offset and redraw are features to compare when choosing the loan type."
+  },
+  "au-property-auctions-and-clearance-rates": {
+   "au-cooling-off-period-by-state": "A bidder asks whether a purchase can still be cancelled afterwards."
+  },
+  "ca-closing-costs-buying-home-canada": {
+   "ca-property-tax-homeowners-canada": "The yearly bill that follows the one-time closing costs."
+  },
+  "ca-cmhc-mortgage-insurance-explained": {
+   "ca-mortgage-stress-test": "Both rules decide how much a buyer can borrow."
+  },
+  "ca-mortgage-stress-test": {
+   "ca-cmhc-mortgage-insurance-explained": "Both rules decide how much a buyer can borrow."
+  },
+  "ca-comparing-houses-for-sale-canadian-cities": {
+   "ca-buying-a-condo-vs-house-canada": "The home type is the next choice after the city."
+  },
+  "ca-condo-fees-what-do-they-cover": {
+   "ca-buying-a-condo-vs-house-canada": "Fees are a main difference between a condo and a house."
+  },
+  "ca-fixed-vs-variable-mortgage-rates-canada": {
+   "ca-mortgage-renewal-guide": "The same choice comes back at renewal."
+  },
+  "ca-mortgage-pre-approval-canada": {
+   "ca-mortgage-stress-test": "The stress test sets the pre-approved amount."
+  },
+  "en-cash-on-cash-and-payback": {
+   "us-cap-rate-explained": "The other common return figure for a rental, without the loan.",
+   "en-five-year-cost-of-a-cheap-house": "Holding costs that the return formula needs."
+  },
+  "en-deal-alert-filters": {
+   "is-a-listing-price-fair": "How to check a listing that an alert brings up."
+  },
+  "en-price-per-square-meter-benchmark": {
+   "en-neighborhood-comparison-scorecard": "Compares what the price per square meter leaves out."
+  },
+  "gb-epc-rating-explained": {
+   "gb-home-report-scotland": "Scottish buyers meet the energy rating inside the Home Report."
+  },
+  "gb-house-survey-types-explained": {
+   "gb-home-report-scotland": "In Scotland the seller's Home Report comes before a buyer's own survey."
+  },
+  "gb-first-time-buyer-stamp-duty-relief": {
+   "gb-shared-ownership-explained": "Another route that first-time buyers compare."
+  },
+  "gb-shared-ownership-explained": {
+   "gb-first-time-buyer-stamp-duty-relief": "Stamp duty is a question for a first share too."
+  },
+  "gb-landlord-responsibilities-renting-out-property": {
+   "gb-epc-rating-explained": "A landlord must know the energy rating rules."
+  },
+  "gb-leasehold-vs-freehold-explained": {
+   "gb-lease-extension-guide": "The next step for a buyer with a short lease."
+  },
+  "gb-making-an-offer-on-a-house-uk": {
+   "gb-gazumping-explained": "What can happen after an offer is accepted."
+  },
+  "us-fha-loan-first-time-home-buyer": {
+   "us-first-time-home-buyer-programs-checklist": "Programs that first-time buyers check next to an FHA loan.",
+   "us-mortgage-rates-30-year-fixed-explained": "How the rate on the usual 30-year term works."
+  },
+  "us-first-time-home-buyer-programs-checklist": {
+   "us-fha-loan-first-time-home-buyer": "The loan type many first-time buyers look at."
+  },
+  "us-houses-for-sale-below-market-value": {
+   "us-homes-for-sale-under-500k-budget-strategy": "How to search within a fixed budget."
+  },
+  "us-mortgage-calculator-monthly-payment": {
+   "us-rent-vs-buy-how-to-compare": "The monthly payment is the input for comparing with rent."
+  }
+ },
+ "de": {
+  "de-mietrendite-kaufpreisfaktor-amortisation": {
+   "de-kosten-nach-dem-kauf": "Running costs that the yield calculation needs."
+  },
+  "de-nebenkosten-beim-hauskauf": {
+   "de-eigenkapital-beim-immobilienkauf": "How much own money is needed once the extra costs are known."
+  }
+ }
+}

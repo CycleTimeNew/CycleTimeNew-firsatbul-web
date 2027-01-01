@@ -2,6 +2,7 @@
 title: Mietpreisbremse erklärt: Was gilt bei der Neuvermietung?
 description: Verstehen Sie, was die Mietpreisbremse in Deutschland bedeutet, wo sie gilt, welche Ausnahmen es gibt und welche Rechte Mieter bei einer Neuvermietung prüfen können.
 date: 2026-12-20
+updated: 2027-01-01
 slug: de-mietpreisbremse-erklaert
 category: miete-und-recht
 country: DE
@@ -9,8 +10,6 @@ trend_keyword: was ist die mietpreisbremse
 ---
 
 **Die Mietpreisbremse ist eine Regelung im deutschen Mietrecht, nach der die Miete bei der Wiedervermietung einer Wohnung in ausgewiesenen Gebieten mit angespanntem Wohnungsmarkt grundsätzlich nur begrenzt über der ortsüblichen Vergleichsmiete liegen darf.** Die Bundesländer bestimmen, in welchen Gebieten sie gilt.
-
-Suchanfragen wie „Mietpreisbremse Berlin“ oder „Mietpreisbremse Neubau“ zeigen, dass viele Mieter und Vermieter die Details verstehen möchten.
 
 ## Wo gilt die Mietpreisbremse?
 
