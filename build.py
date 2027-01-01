@@ -124,8 +124,8 @@ GUIDES = [
 def guides():
     items = "".join(f'<li><a href="/blog/{slug}/">{esc(text)}</a></li>' for slug, text in GUIDES)
     return f"""<section class="tile tile-parchment" id="guides">
-  <h2>Guides for home buyers</h2>
-  <p class="tagline center">What it costs, what to check and how to compare.</p>
+  <h2>From the blog: editorial guides</h2>
+  <p class="tagline center">General articles about buying a home in different countries. They are separate from the app, whose listings, prices and districts cover Türkiye.</p>
   <ul class="guide-list">{items}</ul>
   <p class="guide-all"><a href="/blog/">All guides</a></p>
 </section>
