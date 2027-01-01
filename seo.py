@@ -315,11 +315,12 @@ def build_videos(cfg, langs):
     for lang, vs in by_lang.items():
         u, b = ui(lang), blog.base(cfg, lang)
         hub = f"{url}/{b}videos/"
+        root = f"/{b}videos/"  # links start at the site root: see blog_root in blog.py
         depth = 1 if lang == cfg["default"] else 2
         up = "../" * depth
         home = home_link(cfg, lang, depth)
         cards = "".join(
-            f'<li><a class="video-card" href="{v["slug"]}/"><img src="{thumb(v)}" width="480" height="360" loading="lazy" alt="">'
+            f'<li><a class="video-card" href="{root}{v["slug"]}/"><img src="{thumb(v)}" width="480" height="360" loading="lazy" alt="">'
             f'<h2>{esc(clean_title(v["title"]))}</h2><time datetime="{v["published"][:10]}">'
             f'{blog.nice_date(datetime.date.fromisoformat(v["published"][:10]), lang)}</time></a></li>' for v in vs)
         lead = u["lead"].format(name=cfg["name"])
@@ -351,9 +352,9 @@ def build_videos(cfg, langs):
             more = ""
             if others:
                 more = (f'<aside class="more-posts"><h2>{esc(u["more"])}</h2><ul>' + "".join(
-                    f'<li><a href="../{o["slug"]}/">{esc(clean_title(o["title"]))}</a>'
+                    f'<li><a href="{root}{o["slug"]}/">{esc(clean_title(o["title"]))}</a>'
                     f'<time datetime="{o["published"][:10]}">{blog.nice_date(datetime.date.fromisoformat(o["published"][:10]), lang)}</time></li>'
-                    for o in others) + f'</ul><p><a href="../">{esc(u["all"])} ›</a></p></aside>')
+                    for o in others) + f'</ul><p><a href="{root}">{esc(u["all"])} ›</a></p></aside>')
             yt = f"https://www.youtube.com/{'shorts/' if v.get('short') else 'watch?v='}{v['id']}"
             cta = cfg["cta"].get(lang) or cfg["cta"].get("en")
             body = (f'<article class="post video-post"><header class="post-head"><p class="post-date">'
@@ -376,7 +377,7 @@ def build_videos(cfg, langs):
             blog.write(f'{b}videos/{v["slug"]}/index.html', blog.shell(
                 cfg, lang, vdepth, f'{title} — {cfg["name"]}', summary(v), page,
                 f'<link rel="alternate" hreflang="{lang}" href="{page}">\n',
-                [(cfg["name"], vhome), (u["videos"], "../"), (title, None)], body, ld, [],
+                [(cfg["name"], vhome), (u["videos"], root), (title, None)], body, ld, [],
                 f"{vup}{b}blog/feed.xml", "video.other"))
             rows.append((page, v))
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
