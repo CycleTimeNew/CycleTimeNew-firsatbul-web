@@ -55,7 +55,7 @@ When you compare offers, check whether the rate is fixed or variable, because th
 
 ## Mortgage calculation in Fırsat Bul
 
-Fırsat Bul, an iPhone and Android app for homes in Turkey, includes a mortgage calculator among its investor tools. While you look at a listing's asking price, comparable median value and estimated price gap, you can also work out the mortgage payment, the title deed fee and taxes, and a renovation budget in the same place. The calculations and data in the app are statistical estimates for information only, not investment advice. For a binding offer, talk to your bank.
+Fırsat Bul, an iPhone app for homes in Turkey, includes a mortgage calculator among its investor tools. While you look at a listing's asking price, comparable median value and estimated price gap, you can also work out the mortgage payment, the title deed fee and taxes, and a renovation budget in the same place. The calculations and data in the app are statistical estimates for information only, not investment advice. For a binding offer, talk to your bank.
 
 ## Frequently asked questions
 

@@ -42,7 +42,7 @@ Now suppose you are assessing a flat with 110 m² net area, offered at 5,500 uni
 
 ## Why Fırsat Bul uses the median
 
-Fırsat Bul, an iPhone and Android app for homes in Turkey, compares a listing with similar listings in the same district and estimates its market value from the median price per m² of those listings. The median keeps a few extreme prices from skewing the result. For each deal the app also shows how many similar listings it was compared with, whether the listing is also posted on other sites and how recent it is. When the same home is posted on several sites it appears as a single listing, which stops one home from being counted more than once. We look at that problem in [the same listing on multiple sites](../same-listing-on-multiple-sites/).
+Fırsat Bul, an iPhone app for homes in Turkey, compares a listing with similar listings in the same district and estimates its market value from the median price per m² of those listings. The median keeps a few extreme prices from skewing the result. For each deal the app also shows how many similar listings it was compared with, whether the listing is also posted on other sites and how recent it is. When the same home is posted on several sites it appears as a single listing, which stops one home from being counted more than once. We look at that problem in [the same listing on multiple sites](../same-listing-on-multiple-sites/).
 
 The data in the app are statistical estimates based on listing data, not investment advice.
 
