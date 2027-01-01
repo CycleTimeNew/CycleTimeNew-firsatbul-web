@@ -113,7 +113,7 @@ Check your discounts as well as your band. You can get [25% off](https://www.gov
 
 ## Changes already announced
 
-**England:** a separate [High Value Council Tax Surcharge](https://www.gov.uk/government/publications/high-value-council-tax-surcharge/high-value-council-tax-surcharge) is due from April 2028 on homes worth £2 million or more in 2026. It starts at £2,500 to £7,500 a year, depending on the value, and falls on the owner, not the tenant. It rises with CPI inflation from 2029-30. Some types of property are exempt or get a discount. A home left unoccupied and largely unfurnished for 12 months or more pays a 100% premium. The existing bands stay.
+**England:** a separate [High Value Council Tax Surcharge](https://www.gov.uk/government/publications/high-value-council-tax-surcharge/high-value-council-tax-surcharge) is due from April 2028 on homes worth £2 million or more in 2026. It starts at £2,500 to £7,500 a year, depending on the value, and falls on the owner, not the tenant. It rises with CPI inflation from 2029-30. Some types of property are exempt or get a discount. Within the surcharge, a home left unoccupied and largely unfurnished for 12 months or more is charged a 100% premium. The existing bands stay.
 
 **Wales:** a revaluation had been set for April 2028. In November 2026 ministers laid a [draft order](https://www.gov.wales/written-statement-laying-council-tax-revaluation-year-amendment-wales-order-2026) to move it to April 2032. The Senedd [approved it on 15 December 2026](https://record.senedd.wales/Plenary/16476), by 79 votes to 8 with 2 abstentions. We have not checked that the order has since been formally made.
 
