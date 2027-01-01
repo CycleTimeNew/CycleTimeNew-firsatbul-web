@@ -75,7 +75,21 @@
    "us-homes-for-sale-under-500k-budget-strategy": "How to search within a fixed budget."
   },
   "us-mortgage-calculator-monthly-payment": {
-   "us-rent-vs-buy-how-to-compare": "The monthly payment is the input for comparing with rent."
+   "us-rent-vs-buy-how-to-compare": "The monthly payment is the input for comparing with rent.",
+   "us-debt-to-income-ratio-mortgage": "From the payment to the price range.",
+   "us-escrow-shortage": "Why the tax and insurance part changes later."
+  },
+  "us-closing-costs-explained-for-buyers": {
+   "us-cash-to-close": "The full amount due on closing day."
+  },
+  "us-earnest-money-deposit-explained": {
+   "us-cash-to-close": "Where the deposit is credited."
+  },
+  "us-property-tax-basics-for-home-buyers": {
+   "us-escrow-shortage": "What a higher tax bill does to the mortgage payment."
+  },
+  "us-pmi-removal": {
+   "us-debt-to-income-ratio-mortgage": "PMI counts in the ratio lenders use."
   }
  },
  "de": {
