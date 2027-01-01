@@ -27,8 +27,6 @@ Examples of differences include:
 
 Ontario, British Columbia and Quebec each have their own systems. Quebec, for example, uses a process where tenants can contest proposed increases, and the tribunal may set guidelines. Rules in other provinces vary.
 
-Searches for "rent increase Ontario" and "rent increase BC" reflect interest in these provincial differences.
-
 ## What notice is required for a rent increase?
 
 Landlords generally must provide written notice within a required timeframe, often using an approved form. Notice requirements differ by province.

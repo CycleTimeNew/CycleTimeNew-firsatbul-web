@@ -10,7 +10,7 @@ trend_keyword: stamp duty
 
 **Stamp duty, also called transfer duty in some states, is a state or territory tax paid by the buyer when property is purchased in Australia.** Each state and territory sets its own rates, thresholds and concessions, so the amount due depends on where the property is located, the purchase price and the buyer's circumstances.
 
-Because stamp duty can be one of the largest upfront costs of buying, searches for "stamp duty calculator" and "how much stamp duty will I pay" are consistently popular across Australia.
+Stamp duty can be one of the largest upfront costs of buying.
 
 ## How is stamp duty calculated?
 

@@ -10,8 +10,6 @@ trend_keyword: houses for sale
 
 **Comparing houses for sale across Australian cities means evaluating prices and costs in different markets using consistent measures, such as property type, size, location and ongoing ownership costs.** Markets in Sydney, Melbourne, Brisbane, Perth and Adelaide can differ significantly.
 
-Searches for houses for sale often include city or state names, reflecting buyers' focus on local markets.
-
 ## Why do house prices vary between cities?
 
 Prices are influenced by population growth, employment, housing supply, land availability, infrastructure and interest rates. Cities experiencing strong demand or limited supply may have higher prices.

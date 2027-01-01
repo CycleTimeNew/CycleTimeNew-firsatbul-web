@@ -27,8 +27,6 @@ Factors that influence the bill include:
 
 States and localities fund services such as schools, infrastructure and public safety differently. Some rely more heavily on property taxes, while others rely more on other revenue sources. As a result, two homes with similar prices in different states can have very different tax bills.
 
-Searches for property tax in states such as Florida, Texas and California reflect this variation.
-
 ## How can buyers research property taxes?
 
 Local assessor or tax collector websites often provide property records, assessed values and tax histories. Listing information may also show recent tax amounts. Keep in mind that taxes may change after a sale if the property is reassessed.

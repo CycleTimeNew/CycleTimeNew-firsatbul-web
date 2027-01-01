@@ -10,8 +10,6 @@ trend_keyword: houses for sale
 
 **Comparing houses for sale across Canadian cities means evaluating prices and costs in different markets using consistent measures, such as price per square foot, property type and ongoing ownership costs.** Housing markets in cities like Calgary, Toronto, Vancouver, Ottawa and Edmonton can differ significantly.
 
-Searches for houses for sale often include city names, showing that buyers focus on specific local markets.
-
 ## Why do home prices vary between cities?
 
 Prices are influenced by supply, demand, employment, population growth, land availability and local regulations. Cities with limited land or strong demand may have higher prices, while others may offer more affordable options.

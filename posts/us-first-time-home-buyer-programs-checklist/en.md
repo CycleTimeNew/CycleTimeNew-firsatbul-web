@@ -10,7 +10,7 @@ trend_keyword: first time home buyer programs
 
 **First-time home buyer programs are federal, state and local initiatives that help eligible buyers purchase a home, often through down payment assistance, lower upfront costs or favorable loan terms.** Rules differ widely between programs and states, so preparation and careful reading of eligibility criteria are essential.
 
-Searches for "first time home buyer programs" combined with state names such as Texas, Florida and Arizona are common, which reflects how localized these programs are. A program that works well in one state may not exist, or may work differently, in another.
+A program that works well in one state may not exist, or may work differently, in another.
 
 ## What types of assistance are available?
 

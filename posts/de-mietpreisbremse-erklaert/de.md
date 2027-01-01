@@ -10,8 +10,6 @@ trend_keyword: was ist die mietpreisbremse
 
 **Die Mietpreisbremse ist eine Regelung im deutschen Mietrecht, nach der die Miete bei der Wiedervermietung einer Wohnung in ausgewiesenen Gebieten mit angespanntem Wohnungsmarkt grundsätzlich nur begrenzt über der ortsüblichen Vergleichsmiete liegen darf.** Die Bundesländer bestimmen, in welchen Gebieten sie gilt.
 
-Suchanfragen wie „Mietpreisbremse Berlin“ oder „Mietpreisbremse Neubau“ zeigen, dass viele Mieter und Vermieter die Details verstehen möchten.
-
 ## Wo gilt die Mietpreisbremse?
 
 Die Bundesländer können Gebiete mit angespanntem Wohnungsmarkt per Verordnung bestimmen. Die Regelungen sind zeitlich befristet und können verlängert oder geändert werden. Daher sollte die aktuelle Lage im jeweiligen Bundesland geprüft werden.
