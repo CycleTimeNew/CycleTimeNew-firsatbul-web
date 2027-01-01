@@ -58,11 +58,11 @@ That is a side effect, not advice to take the shorter term. You would face renew
 
 ## When the test does not apply
 
-The most useful exemption is the **straight switch at renewal**. Since November 21, 2024, OSFI has not prescribed the qualifying rate for a borrower who takes an existing stand-alone uninsured mortgage to a different federally regulated lender, as long as neither the loan nor the amortization grows. The new lender still assesses the application as it would any new loan. [OSFI's letter](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-exempts-uninsured-mortgage-straight-switches-prescribed-mqr-implements-portfolio-lti-limits) allows up to $3,000 to be added for the costs of the switch. The Department of Finance [made a matching change](https://www.canada.ca/en/department-finance/news/2024/12/straight-switches-and-portfolio-insurance.html) for low-ratio mortgages that lenders insure themselves.
+The most useful exemption is the **straight switch at renewal**. Since November 21, 2024, OSFI has not prescribed the qualifying rate for a borrower who takes an existing stand-alone uninsured mortgage to a different federally regulated lender, as long as neither the loan nor the amortization grows. The new lender still assesses the application as it would any new loan. [OSFI's letter](https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-exempts-uninsured-mortgage-straight-switches-prescribed-mqr-implements-portfolio-lti-limits) allows up to $3,000 to be added for the costs of the switch.
 
 Exempt does not mean automatic. The new lender still underwrites you and can say no. Our [mortgage renewal guide](/blog/ca-mortgage-renewal-guide/) covers the timing.
 
-Expect to be tested when you buy a home, refinance for a larger amount, extend the amortization or open a home equity line of credit with a bank. The [Financial Consumer Agency of Canada](https://www.canada.ca/en/financial-consumer-agency/services/mortgages/preparing-mortgage.html) confirms that banks apply it to refinancing and to lines of credit secured by a home.
+Expect to be tested when you buy a home. A switch in which the loan grows by more than those costs, or the amortization gets longer, falls outside the exemption too. For a refinance or a home equity line of credit, ask the lender which qualifying rate it will use.
 
 ## Could the test be scrapped?
 
