@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Ev və daşınmaz əmlak investisiyası üçün bazar dəyəri",
-    "description": "Fırsat Bul elanı eyni rayondakı oxşar elanlarla müqayisə edir, təxmini bazar dəyərini hesablayır və bazardan ucuz evləri sıralayır. iPhone tətbiqi.",
+    "description": "Fırsat Bul elanı eyni rayondakı oxşar elanlarla müqayisə edir, təxmini bazar dəyərini hesablayır və bazardan ucuz evləri sıralayır. iPhone və Android üçün.",
     "og": "Bir elana artıq pul ödəyirsən? Təklif verməzdən əvvəl təxmini bazar dəyərini gör."
   },
   "ui": {
     "nav_label": "Sayt",
     "download": "Yüklə",
-    "platforms": "iPhone üçün",
+    "platforms": "iPhone və Android",
     "language": "Dil"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Veb versiyası var?",
-        "a": "Xeyr. Fırsat Bul mobil tətbiqdir və App Store-dan yüklənir."
+        "a": "Xeyr. Fırsat Bul yalnız mobil tətbiqdir; App Store (iPhone) və Google Play (Android) vasitəsilə yüklənir."
       },
       {
         "q": "Şəxsi məlumatlar saxlanılır?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Növbəti elana təklif verməzdən\nəvvəl bax.",
-    "lead": "iPhone üçün App Store-da.",
+    "lead": "iPhone və Android üçün.",
     "free": "App Store-dan pulsuz yükləyin"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "Tətbiq",
         [
           "App Store",
+          "Google Play",
           "Fürsətlər",
           "Analiz"
         ]

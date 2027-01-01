@@ -11,6 +11,7 @@ with sitemap.xml and robots.txt. Run: python3 build.py
 import html, json, os, shutil, sys
 
 import blog
+import share
 import seo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -413,6 +414,7 @@ def main():
     for src, dst in (("partials/lang.js", "lang.js"), ("partials/middleware.js", "middleware.js")):
         js = open(src, encoding="utf-8").read()
         js = js.replace("__LANGS__", json.dumps(built)).replace("__COUNTRY__", json.dumps(COUNTRY, separators=(",", ":")))
+        js = js.replace("__STORE__", json.dumps(share.stores(site)))
         js = js.replace("__TZ__", json.dumps(TZ, separators=(",", ":")))
         open(dst, "w", encoding="utf-8").write(js)
     print(f"built {len(built)} languages" + (f"; missing: {', '.join(missing)}" if missing else ""))
@@ -429,6 +431,7 @@ def main():
         "graph_nodes": [seo.org_node(site, SITE_URL)],
         "site_description": (texts.get(DEFAULT) or {}).get("meta", {}).get("description", ""),
     }
+    share.build(site, SITE_URL, texts, RTL)
     blog.build(cfg, built)
     seo.build_videos(cfg, built)
 

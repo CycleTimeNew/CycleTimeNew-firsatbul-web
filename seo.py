@@ -70,6 +70,8 @@ def org_node(site, url):
     same = list(conf(site).get("same_as", []))
     if store_url(site):
         same.append(store_url(site))
+    if site["store"].get("android"):
+        same.append(site["store"]["android"])
     o = {"@type": "Organization", "@id": org_id(url), "name": site["brand"], "url": f"{url}/",
          "logo": logo_node(url), "founder": FOUNDER, "parentOrganization": HUB}
     if same:

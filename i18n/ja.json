@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — 住まいと不動産投資のための市場価値",
-    "description": "Fırsat Bul は物件を同じ区の類似物件と比較し、推定市場価値を算出して、相場より安い物件をランキングします。iPhoneアプリ。",
+    "description": "Fırsat Bul は物件を同じ区の類似物件と比較し、推定市場価値を算出して、相場より安い物件をランキングします。iPhoneとAndroidに対応。",
     "og": "その物件、払いすぎていませんか？ 申し込む前に推定市場価値をチェック。"
   },
   "ui": {
     "nav_label": "サイト",
     "download": "入手",
-    "platforms": "iPhone向け",
+    "platforms": "iPhoneとAndroid",
     "language": "言語"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Web版はありますか？",
-        "a": "いいえ。Fırsat Bul はモバイルアプリで、App Store からダウンロードできます。"
+        "a": "いいえ。Fırsat Bulはモバイルアプリ専用で、App Store（iPhone）とGoogle Play（Android）で入手できます。"
       },
       {
         "q": "個人データは保存されますか？",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "次の物件に申し込む前に、\nまずチェック。",
-    "lead": "iPhone向け、App Storeで配信中。",
+    "lead": "iPhoneとAndroidに対応。",
     "free": "App Storeから無料でダウンロード"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "アプリ",
         [
           "App Store",
+          "Google Play",
           "お得物件",
           "分析"
         ]

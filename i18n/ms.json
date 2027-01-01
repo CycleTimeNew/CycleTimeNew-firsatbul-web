@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Nilai Pasaran untuk Rumah dan Pelaburan Hartanah",
-    "description": "Fırsat Bul membandingkan sesuatu iklan dengan iklan serupa di daerah yang sama, menganggarkan nilai pasarannya dan menyusun rumah yang dijual di bawah harga pasaran. Aplikasi iPhone.",
+    "description": "Fırsat Bul membandingkan sesuatu iklan dengan iklan serupa di daerah yang sama, menganggarkan nilai pasarannya dan menyusun rumah yang dijual di bawah harga pasaran. Untuk iPhone dan Android.",
     "og": "Bayar terlalu mahal untuk sebuah rumah? Lihat anggaran nilai pasarannya sebelum membuat tawaran."
   },
   "ui": {
     "nav_label": "Laman",
     "download": "Muat turun",
-    "platforms": "Untuk iPhone",
+    "platforms": "iPhone dan Android",
     "language": "Bahasa"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Adakah versi web?",
-        "a": "Tidak. Fırsat Bul ialah aplikasi mudah alih dan dimuat turun dari App Store."
+        "a": "Tiada. Fırsat Bul hanyalah app mudah alih, tersedia di App Store (iPhone) dan Google Play (Android)."
       },
       {
         "q": "Adakah data peribadi disimpan?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Semak dahulu sebelum menawar\niklan seterusnya.",
-    "lead": "Di App Store untuk iPhone.",
+    "lead": "Untuk iPhone dan Android.",
     "free": "Muat turun percuma di App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "App",
         [
           "App Store",
+          "Google Play",
           "Peluang",
           "Analisis"
         ]

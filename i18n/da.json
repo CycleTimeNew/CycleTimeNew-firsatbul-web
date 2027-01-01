@@ -1,13 +1,13 @@
 {
   "meta": {
     "title": "Fırsat Bul — Markedsværdi for boliger og ejendomsinvestering",
-    "description": "Fırsat Bul sammenligner en annonce med lignende annoncer i samme distrikt, anslår markedsværdien og rangerer boliger under markedsprisen. En iPhone-app.",
+    "description": "Fırsat Bul sammenligner en annonce med lignende annoncer i samme distrikt, anslår markedsværdien og rangerer boliger under markedsprisen. Til iPhone og Android.",
     "og": "Betaler du for meget for en bolig? Se den anslåede markedsværdi, før du giver et bud."
   },
   "ui": {
     "nav_label": "Websted",
     "download": "Hent",
-    "platforms": "til iPhone",
+    "platforms": "iPhone og Android",
     "language": "Sprog"
   },
   "nav": [
@@ -105,7 +105,7 @@
       },
       {
         "q": "Findes der en webversion?",
-        "a": "Nej. Fırsat Bul er en mobilapp, der hentes i App Store."
+        "a": "Nej. Fırsat Bul er udelukkende en mobilapp og fås i App Store (iPhone) og Google Play (Android)."
       },
       {
         "q": "Gemmes personoplysninger?",
@@ -119,7 +119,7 @@
   },
   "download": {
     "h": "Tjek, før du giver bud\npå den næste bolig.",
-    "lead": "I App Store til iPhone.",
+    "lead": "Til iPhone og Android.",
     "free": "Gratis download i App Store"
   },
   "badges": {
@@ -136,6 +136,7 @@
         "App",
         [
           "App Store",
+          "Google Play",
           "Fund",
           "Analyse"
         ]
