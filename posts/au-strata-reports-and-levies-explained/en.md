@@ -2,6 +2,7 @@
 title: Strata Reports and Levies in Australia: What Apartment Buyers Should Check
 description: Learn what strata reports and levies involve in Australia, how owners corporations manage shared property, why special levies arise and which records to review.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-strata-reports-and-levies-explained
 category: ownership-costs
 country: AU
@@ -36,7 +37,7 @@ A strata report reviews financial records, levies, meeting minutes, by-laws, ins
 
 Levies add to ongoing ownership costs. High levies or upcoming special levies can affect affordability and resale value.
 
-When comparing apartments, consider both price and levies. Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels.
+When comparing apartments, consider both price and levies.
 
 See also our [building and pest inspection guide](/blog/au-building-and-pest-inspection-guide/) and overview of [buying costs](/blog/au-costs-of-buying-a-home-australia/).
 

@@ -2,6 +2,7 @@
 title: Down Payment Rules in Canada: Minimum Requirements Explained
 description: Understand minimum down payment rules in Canada, how requirements change with purchase price, which sources of funds may be accepted and how size affects insurance.
 date: 2026-12-20
+updated: 2027-01-02
 slug: ca-down-payment-rules-canada
 category: mortgages-and-financing
 country: CA
@@ -37,7 +38,7 @@ If the down payment is less than 20 percent, mortgage default insurance is gener
 
 A larger down payment can reduce the mortgage and insurance costs, but keeping reserves for closing costs, moving and emergencies is important. See our overview of [closing costs in Canada](/blog/ca-closing-costs-buying-home-canada/).
 
-When comparing homes, checking how each listing compares with similar properties nearby helps assess value. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+When comparing homes, checking how each listing compares with similar properties nearby helps assess value.
 
 **How can buyers prepare proof of down payment funds?**
 

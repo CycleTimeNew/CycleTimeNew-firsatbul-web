@@ -2,6 +2,7 @@
 title: Closing Costs Explained: What Home Buyers Typically Pay
 description: Understand what closing costs include for US home buyers, who pays which fees, how estimates work and practical ways to plan for cash needed at closing.
 date: 2026-12-20
+updated: 2027-01-02
 slug: us-closing-costs-explained-for-buyers
 category: mortgage-and-financing
 country: US
@@ -41,7 +42,7 @@ Knowing your [down payment](/blog/us-first-time-home-buyer-down-payment-options/
 
 Some fees can be shopped, such as certain title or settlement services. Buyers may also negotiate seller credits, subject to loan program limits. Assistance programs may help eligible buyers with closing costs; see our overview of [first-time home buyer programs](/blog/us-first-time-home-buyer-programs-checklist/).
 
-Price negotiation can also matter. If a listing is priced above similar homes nearby, negotiating the price or credits may help offset costs. Comparison tools like Fırsat Bul can help identify how a listing compares with similar homes in the area.
+Price negotiation can also matter. If a listing is priced above similar homes nearby, negotiating the price or credits may help offset costs.
 
 **What should you check on closing day?**
 

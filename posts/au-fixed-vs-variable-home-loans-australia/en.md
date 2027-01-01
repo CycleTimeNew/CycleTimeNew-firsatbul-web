@@ -2,6 +2,7 @@
 title: Fixed vs Variable Home Loans in Australia: How to Compare
 description: Compare fixed and variable home loans in Australia, including repayment stability, offset accounts, redraw features, break costs and factors to weigh.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-fixed-vs-variable-home-loans-australia
 category: first-home-buyers-and-financing
 country: AU
@@ -37,7 +38,7 @@ A split loan divides the loan into fixed and variable portions, combining certai
 
 Compare the comparison rate, fees and features, not just the headline rate. Consider how long you plan to keep the loan and whether flexibility matters.
 
-When buying, comparing properties with similar homes nearby helps assess value. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+When buying, comparing properties with similar homes nearby helps assess value.
 
 See also our article on [lender's mortgage insurance](/blog/au-lenders-mortgage-insurance-explained/) and our overview of [buying costs](/blog/au-costs-of-buying-a-home-australia/).
 

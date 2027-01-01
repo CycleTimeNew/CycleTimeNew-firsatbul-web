@@ -2,7 +2,7 @@
 title: Comparing Houses for Sale Across Canadian Cities: A Practical Approach
 description: Learn how to compare houses for sale across Canadian cities such as Calgary, Toronto and Vancouver by looking at price per square foot, property taxes and demand.
 date: 2026-12-20
-updated: 2027-01-01
+updated: 2027-01-02
 slug: ca-comparing-houses-for-sale-canadian-cities
 category: buying-and-deal-analysis
 country: CA
@@ -35,7 +35,7 @@ Closing costs can include land transfer taxes or fees, legal fees and adjustment
 
 ## How can tools help compare listings?
 
-Deal-finding tools such as Fırsat Bul compare listings with similar properties in the same area and highlight those priced below typical levels. This can help buyers identify listings worth a closer look in any city, while local research remains important.
+Deal-finding tools compare listings with similar properties in the same area and highlight those priced below typical levels. This can help buyers identify listings worth a closer look, while local research remains important. Fırsat Bul works this way for listings in Türkiye.
 
 Our article on [home inspections in Canada](/blog/ca-home-inspection-before-buying-canada/) explains how condition affects value.
 

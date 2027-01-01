@@ -2,6 +2,7 @@
 title: CMHC Mortgage Insurance Explained: When Is It Required in Canada?
 description: Learn what CMHC mortgage insurance is in Canada, when it is required, how premiums are calculated, who pays them and how a larger down payment changes things.
 date: 2026-12-20
+updated: 2027-01-02
 slug: ca-cmhc-mortgage-insurance-explained
 category: mortgages-and-financing
 country: CA
@@ -37,7 +38,7 @@ Adding the premium to the mortgage increases the loan amount and payments. A lar
 
 First-time buyers may also consider savings programs; see our article on [first-time home buyer programs in Canada](/blog/ca-first-time-home-buyer-programs-canada/).
 
-When evaluating a home, comparing it with similar properties nearby helps assess whether the price is reasonable. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+When evaluating a home, comparing it with similar properties nearby helps assess whether the price is reasonable.
 
 **How does mortgage insurance affect the approval process?**
 

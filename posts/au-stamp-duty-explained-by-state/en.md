@@ -2,7 +2,7 @@
 title: Stamp Duty in Australia Explained: How It Differs by State and Territory
 description: Understand how stamp duty works in Australia, why rates and concessions differ between states and territories, and how to budget for transfer duty when buying.
 date: 2026-12-20
-updated: 2027-01-01
+updated: 2027-01-02
 slug: au-stamp-duty-explained-by-state
 category: taxes-and-buying-costs
 country: AU
@@ -39,7 +39,7 @@ Payment deadlines vary by jurisdiction and contract terms. In many cases, duty i
 
 In addition to stamp duty, buyers should budget for conveyancing fees, building and pest inspections, loan fees, lender's mortgage insurance if applicable and moving costs. See our overview of [the costs of buying a home in Australia](/blog/au-costs-of-buying-a-home-australia/).
 
-When choosing a property, comparing it with similar homes nearby helps assess whether the price is fair. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+When choosing a property, comparing it with similar homes nearby helps assess whether the price is fair.
 
 **How can buyers estimate stamp duty early?**
 

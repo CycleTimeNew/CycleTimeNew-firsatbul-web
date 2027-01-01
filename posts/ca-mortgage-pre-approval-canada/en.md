@@ -2,6 +2,7 @@
 title: Mortgage Pre-Approval in Canada: Steps, Documents and Benefits
 description: Learn how mortgage pre-approval works in Canada, which documents lenders usually request, how the stress test affects borrowing and why it helps with offers.
 date: 2026-12-20
+updated: 2027-01-02
 slug: ca-mortgage-pre-approval-canada
 category: mortgages-and-financing
 country: CA
@@ -38,7 +39,7 @@ Pre-approval shows sellers that you are prepared and helps you set a realistic p
 
 Compare rate options; see our guide to [fixed vs variable mortgage rates in Canada](/blog/ca-fixed-vs-variable-mortgage-rates-canada/). Also review [down payment rules](/blog/ca-down-payment-rules-canada/).
 
-When viewing homes, Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, helping you assess value within your budget.
+When viewing homes, comparing each listing with similar properties in the same area helps you assess value within your budget.
 
 **What should buyers do after receiving pre-approval?**
 

@@ -2,6 +2,7 @@
 title: Sold House Prices in Australia: How to Use Comparable Sales
 description: Learn how to research sold house prices in Australia, choose relevant comparable sales, understand price guides and use evidence to assess value before offering.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-sold-house-prices-comparable-sales
 category: buying-and-deal-analysis
 country: AU
@@ -42,8 +43,6 @@ A price guide is an indicative price range provided by agents in some markets. R
 ## How can comparable sales support negotiations?
 
 If comparable sales suggest a property is priced above similar homes, buyers may negotiate. If priced below, it is worth understanding why, such as condition or location factors.
-
-Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, complementing comparable sales research.
 
 For auction buyers, see our guide to [property auctions and clearance rates](/blog/au-property-auctions-and-clearance-rates/).
 

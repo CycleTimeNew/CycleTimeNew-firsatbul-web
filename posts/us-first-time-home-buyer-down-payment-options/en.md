@@ -2,6 +2,7 @@
 title: First-Time Home Buyer Down Payment Options Explained
 description: Understand down payment options for first-time home buyers in the US, including low down payment loans, assistance programs, gifts and effects on monthly costs.
 date: 2026-12-20
+updated: 2027-01-02
 slug: us-first-time-home-buyer-down-payment-options
 category: mortgage-and-financing
 country: US
@@ -45,7 +46,7 @@ A [mortgage calculator](/blog/us-mortgage-calculator-monthly-payment/) can help 
 
 ## Should you put down as much as possible?
 
-Not always. Keeping a reserve for repairs, moving costs and unexpected expenses can be wise. Buying a home that needs work, for example, may require cash soon after closing. Balancing the down payment with a healthy emergency fund is often more sustainable than stretching every dollar into the purchase. When you compare candidate homes, a deal-finding app such as Fırsat Bul can show whether a listing is priced above or below similar homes nearby, which helps you judge how far your down payment will go.
+Not always. Keeping a reserve for repairs, moving costs and unexpected expenses can be wise. Buying a home that needs work, for example, may require cash soon after closing. Balancing the down payment with a healthy emergency fund is often more sustainable than stretching every dollar into the purchase. When you compare candidate homes, check whether each listing is priced above or below similar homes nearby. That helps you judge how far your down payment will go.
 
 **How can you build a down payment savings plan?**
 

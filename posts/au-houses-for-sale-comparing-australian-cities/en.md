@@ -2,7 +2,7 @@
 title: Comparing Houses for Sale Across Australian Cities
 description: Learn how to compare houses for sale across Australian cities such as Sydney, Melbourne, Brisbane and Perth by reviewing prices, property types and local demand.
 date: 2026-12-20
-updated: 2027-01-01
+updated: 2027-01-02
 slug: au-houses-for-sale-comparing-australian-cities
 category: buying-and-deal-analysis
 country: AU
@@ -33,7 +33,7 @@ Stamp duty, council rates and other costs vary by state and council. See our gui
 
 ## How can tools help compare listings?
 
-Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels. This can help buyers identify listings worth investigating, alongside local research.
+Comparison tools set a listing beside similar properties in the same area and highlight those priced below typical levels. This can help buyers identify listings worth investigating, alongside local research. Fırsat Bul works this way for listings in Türkiye.
 
 For investors, see our guide to [rental yield](/blog/au-rental-yield-how-to-calculate/). For buyers using comparable sales, see [sold house prices](/blog/au-sold-house-prices-comparable-sales/).
 

@@ -2,6 +2,7 @@
 title: Leasehold vs Freehold: What the Difference Means for Buyers
 description: Understand the difference between leasehold and freehold property in the UK, including lease length, ground rent, service charges and questions to ask before buying.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-leasehold-vs-freehold-explained
 category: tenure-and-legal
 country: GB
@@ -40,7 +41,7 @@ Reforms to leasehold law have been discussed and introduced in stages, so it is 
 
 Freehold ownership gives more control, but owners are responsible for maintenance of the building and land. Some estates have management charges for shared areas, sometimes called estate rentcharges or management fees. Reviewing these obligations is still important.
 
-Comparing similar properties nearby can also show whether a leasehold flat is priced in line with the market. Tools like Fırsat Bul help by comparing listings with comparable properties in the same area.
+Comparing similar properties nearby can also show whether a leasehold flat is priced in line with the market.
 
 For more on shared ownership arrangements, see our article on [shared ownership](/blog/gb-shared-ownership-explained/).
 

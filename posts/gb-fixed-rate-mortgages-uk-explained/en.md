@@ -2,6 +2,7 @@
 title: Fixed-Rate Mortgages in the UK: How They Work and What to Compare
 description: Understand fixed-rate mortgages in the UK, how fixed periods work, what happens when a deal ends, and the fees and features to compare when choosing a product.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-fixed-rate-mortgages-uk-explained
 category: mortgages-and-financing
 country: GB
@@ -37,7 +38,7 @@ Tracker mortgages follow a benchmark rate, often the Bank of England base rate, 
 
 Compare the overall cost, including fees, rather than the interest rate alone. Consider how long you plan to stay in the property and whether you might move or repay early. A mortgage adviser can help explain options.
 
-For first-time buyers, our guide to [deposits and mortgages](/blog/gb-first-time-buyer-deposit-and-mortgage/) covers preparation. When choosing a property, comparing listings with similar homes nearby helps judge value. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+For first-time buyers, our guide to [deposits and mortgages](/blog/gb-first-time-buyer-deposit-and-mortgage/) covers preparation. When choosing a property, comparing listings with similar homes nearby helps judge value.
 
 If you are buying an additional property to rent, see our article on [buy-to-let mortgages](/blog/gb-buy-to-let-mortgages-and-tax/).
 

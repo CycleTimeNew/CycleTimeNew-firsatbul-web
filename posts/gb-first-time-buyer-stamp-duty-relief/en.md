@@ -2,6 +2,7 @@
 title: First-Time Buyer Stamp Duty Relief: How It Works and Who Qualifies
 description: Learn how first-time buyer stamp duty relief works in England and Northern Ireland, what conditions typically apply and how to check eligibility before completion.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-first-time-buyer-stamp-duty-relief
 category: taxes-and-buying-costs
 country: GB
@@ -39,7 +40,7 @@ It is worth keeping records that support your first-time buyer status, particula
 
 Saving on stamp duty can free up money for other costs, such as surveys, legal fees, moving and furnishing. It can also help first-time buyers manage a smaller deposit more comfortably. Our article on [first-time buyer deposits and mortgages](/blog/gb-first-time-buyer-deposit-and-mortgage/) looks at how deposits affect borrowing.
 
-When choosing a property, comparing it with similar homes nearby helps ensure that the price reflects the local market. Fırsat Bul can support this by highlighting listings priced below comparable properties in the same area.
+When choosing a property, comparing it with similar homes nearby helps ensure that the price reflects the local market.
 
 **What situations can make eligibility less straightforward?**
 

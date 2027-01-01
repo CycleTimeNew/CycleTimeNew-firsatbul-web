@@ -2,6 +2,7 @@
 title: Rental Yield: How to Calculate Gross and Net Yield in Australia
 description: Learn how to calculate gross and net rental yield in Australia, which costs to include, why yields vary between locations and how purchase price affects returns.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-rental-yield-how-to-calculate
 category: investment-and-tax
 country: AU
@@ -32,7 +33,7 @@ Yields vary by location, property type and market conditions. Areas with lower p
 
 ## How does purchase price affect yield?
 
-A lower purchase price for the same rent increases yield. Comparing a property with similar properties nearby helps assess whether the price is reasonable. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+A lower purchase price for the same rent increases yield. Comparing a property with similar properties nearby helps assess whether the price is reasonable.
 
 Investors should also consider tax implications; see our guide to [negative gearing](/blog/au-negative-gearing-explained/). Buying costs also affect overall returns; see our overview of [the costs of buying a home in Australia](/blog/au-costs-of-buying-a-home-australia/).
 

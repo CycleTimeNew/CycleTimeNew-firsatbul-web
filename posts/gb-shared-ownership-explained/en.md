@@ -2,6 +2,7 @@
 title: Shared Ownership Explained: How Buying a Share of a Home Works
 description: Understand how shared ownership works in England, including buying a share, paying rent on the rest, staircasing, eligibility and the costs buyers should consider.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-shared-ownership-explained
 category: first-time-buyers-and-schemes
 country: GB
@@ -36,7 +37,7 @@ In addition to the mortgage and rent, shared owners may pay service charges and 
 
 Staircasing allows owners to buy additional shares, usually based on the property's current market value. This can reduce rent over time, but it involves valuation and legal costs. Some owners eventually buy the full share, depending on the lease.
 
-Comparing shared ownership prices with similar properties can be complex because you are buying a share. Still, understanding local market values helps assess the overall cost. Tools like Fırsat Bul can help compare property prices with similar homes in the same area.
+Comparing shared ownership prices with similar properties can be complex because you are buying a share. Still, understanding local market values helps assess the overall cost.
 
 For buyers considering a standard purchase, our article on [first-time buyer deposits and mortgages](/blog/gb-first-time-buyer-deposit-and-mortgage/) may also be helpful.
 

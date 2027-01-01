@@ -2,6 +2,7 @@
 title: 30-Year Fixed Mortgage Rates: What Home Buyers Should Understand
 description: A plain-English guide to 30-year fixed mortgage rates in the US, what influences them, how they differ from adjustable rates and how to compare loan offers fairly.
 date: 2026-12-20
+updated: 2027-01-02
 slug: us-mortgage-rates-30-year-fixed-explained
 category: mortgage-and-financing
 country: US
@@ -40,7 +41,7 @@ Using a [mortgage calculator](/blog/us-mortgage-calculator-monthly-payment/) can
 
 Yes. A higher rate increases the monthly payment for the same loan amount, which can reduce the price range that fits your budget. It is wise to leave room for [closing costs](/blog/us-closing-costs-explained-for-buyers/), taxes, insurance and maintenance.
 
-When shopping for a home, comparing listings with similar properties nearby helps you judge whether a price is reasonable relative to the market. Fırsat Bul, for example, compares listings with comparable homes in the same area and highlights those priced below the typical level.
+When shopping for a home, comparing listings with similar properties nearby helps you judge whether a price is reasonable relative to the market.
 
 **Should you pay points to lower your rate?**
 

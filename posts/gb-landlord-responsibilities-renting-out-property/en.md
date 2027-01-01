@@ -2,6 +2,7 @@
 title: Landlord Responsibilities When Renting Out a Property in the UK
 description: An overview of key landlord responsibilities in the UK, including safety checks, deposit protection, tenancy agreements and maintenance duties for rental owners.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-landlord-responsibilities-renting-out-property
 category: investment-and-renting
 country: GB
@@ -38,7 +39,7 @@ Landlords should also provide required documents, such as safety certificates an
 
 Landlords are usually responsible for structural repairs and maintaining installations for water, gas, electricity and heating. Tenants are generally responsible for minor upkeep and keeping the property clean.
 
-For investors, understanding responsibilities is part of assessing returns. Our article on [buy-to-let mortgages and tax](/blog/gb-buy-to-let-mortgages-and-tax/) covers financing and tax. When buying a rental property, comparing it with similar properties nearby helps assess price; Fırsat Bul can highlight listings priced below comparable properties in the same area.
+For investors, understanding responsibilities is part of assessing returns. Our article on [buy-to-let mortgages and tax](/blog/gb-buy-to-let-mortgages-and-tax/) covers financing and tax. When buying a rental property, comparing it with similar properties nearby helps assess price.
 
 If you are considering leasehold property, our guide to [service charges and ground rent](/blog/gb-leasehold-service-charges-ground-rent/) explains ongoing costs.
 

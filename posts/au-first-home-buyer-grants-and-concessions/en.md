@@ -2,6 +2,7 @@
 title: First Home Buyer Grants and Concessions in Australia: A Starter Guide
 description: Explore first home buyer grants, stamp duty concessions and deposit support schemes in Australia, how eligibility differs by state and what to check before applying.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-first-home-buyer-grants-and-concessions
 category: first-home-buyers-and-financing
 country: AU
@@ -40,7 +41,7 @@ See our article on [lender's mortgage insurance](/blog/au-lenders-mortgage-insur
 
 Consider the deposit, stamp duty, legal fees, inspections and moving costs, as well as ongoing costs such as loan repayments, council rates and maintenance. Keeping a buffer for unexpected expenses is sensible.
 
-When comparing homes, Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, which can help buyers focus on good value.
+When comparing homes, checking each listing against similar properties in the same area can help buyers focus on good value.
 
 **How should first home buyers prepare an application?**
 

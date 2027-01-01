@@ -2,6 +2,7 @@
 title: Building and Pest Inspections in Australia: What Buyers Should Know
 description: Learn what building and pest inspections cover in Australia, why they matter before buying, how reports are used in negotiations and which issues affect value.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-building-and-pest-inspection-guide
 category: inspections-and-condition
 country: AU
@@ -37,7 +38,7 @@ Reports describe findings and recommendations. Buyers may use significant issues
 
 A property priced below similar homes nearby may have condition issues. Inspections help explain price differences and estimate repair costs. Our guide to [sold house prices](/blog/au-sold-house-prices-comparable-sales/) explains how to compare values.
 
-Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, while inspections reveal the condition behind the price.
+Comparing a listing with similar properties in the same area puts its price in context, while inspections reveal the condition behind the price.
 
 For auction purchases, inspections should be completed before bidding; see our guide to [property auctions](/blog/au-property-auctions-and-clearance-rates/).
 

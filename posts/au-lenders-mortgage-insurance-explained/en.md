@@ -2,6 +2,7 @@
 title: Lender's Mortgage Insurance in Australia: When Does It Apply?
 description: Understand lender's mortgage insurance in Australia, when it applies, how it is calculated, who it protects and how larger deposits or guarantees may help avoid it.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-lenders-mortgage-insurance-explained
 category: first-home-buyers-and-financing
 country: AU
@@ -35,7 +36,7 @@ A larger deposit can reduce or avoid LMI. Some government guarantee schemes allo
 
 LMI protects the lender, not the borrower. It is different from mortgage protection insurance or home insurance.
 
-When choosing a property, comparing it with similar homes nearby helps assess value. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+When choosing a property, comparing it with similar homes nearby helps assess value.
 
 Also consider overall buying costs; see our overview of [the costs of buying a home in Australia](/blog/au-costs-of-buying-a-home-australia/).
 

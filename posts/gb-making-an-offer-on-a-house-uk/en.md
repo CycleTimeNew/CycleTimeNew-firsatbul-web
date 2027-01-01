@@ -2,6 +2,7 @@
 title: Making an Offer on a House in the UK: Steps and Negotiation Tips
 description: Learn how to make an offer on a house in the UK, what strengthens your position, how negotiations usually work and which checks to complete before exchange.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-making-an-offer-on-a-house-uk
 category: buying-and-deal-analysis
 country: GB
@@ -41,8 +42,6 @@ Surveys can reveal issues that affect value. If problems are found, buyers may r
 ## How can you judge whether an offer is fair?
 
 Compare the property with similar homes nearby, considering condition, size and location. If a listing is priced above comparable properties, there may be room to negotiate. If it is priced below, understand why.
-
-Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, which can support offer decisions.
 
 Also budget for buying costs; see our overview of [the cost of buying a house in the UK](/blog/gb-cost-of-buying-a-house-uk/).
 

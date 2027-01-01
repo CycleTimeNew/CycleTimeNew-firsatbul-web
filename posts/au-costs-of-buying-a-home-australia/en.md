@@ -2,6 +2,7 @@
 title: The Costs of Buying a Home in Australia: A Complete Budget Checklist
 description: Plan the full cost of buying a home in Australia, including stamp duty, conveyancing, inspections, loan fees, lender's mortgage insurance and moving expenses.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-costs-of-buying-a-home-australia
 category: taxes-and-buying-costs
 country: AU
@@ -40,7 +41,7 @@ Ongoing costs include loan repayments, council rates, water charges, insurance, 
 
 List expected costs and include a buffer. Compare quotes for conveyancing and inspections. Keep funds available for settlement.
 
-When choosing a property, Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, helping buyers assess value.
+When choosing a property, comparing it with similar properties in the same area helps assess value.
 
 If lender's mortgage insurance may apply, see our article on [lender's mortgage insurance](/blog/au-lenders-mortgage-insurance-explained/).
 

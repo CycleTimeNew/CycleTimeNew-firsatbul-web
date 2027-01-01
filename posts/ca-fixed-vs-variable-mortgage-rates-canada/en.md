@@ -2,6 +2,7 @@
 title: Fixed vs Variable Mortgage Rates in Canada: How to Compare
 description: Compare fixed and variable mortgage rates in Canada, including how each responds to market changes, payment stability, penalties and factors to weigh.
 date: 2026-12-20
+updated: 2027-01-02
 slug: ca-fixed-vs-variable-mortgage-rates-canada
 category: mortgages-and-financing
 country: CA
@@ -35,7 +36,7 @@ Breaking a fixed-rate mortgage early often involves an interest rate differentia
 
 Compare rates, terms, features, prepayment privileges and penalties. Consider how comfortable you are with payment changes. A mortgage professional can help explain options.
 
-For buyers planning a purchase, our guide to [down payment rules in Canada](/blog/ca-down-payment-rules-canada/) explains upfront requirements. When comparing homes, Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels.
+For buyers planning a purchase, our guide to [down payment rules in Canada](/blog/ca-down-payment-rules-canada/) explains upfront requirements.
 
 Also consider closing costs; see our overview of [closing costs in Canada](/blog/ca-closing-costs-buying-home-canada/).
 

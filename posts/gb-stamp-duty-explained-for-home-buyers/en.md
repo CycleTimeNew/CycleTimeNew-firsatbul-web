@@ -2,7 +2,7 @@
 title: Stamp Duty Explained: What UK Home Buyers Need to Know
 description: Understand how Stamp Duty Land Tax works for home buyers in England and Northern Ireland, what affects the amount due and how to plan for it in your budget.
 date: 2026-12-20
-updated: 2027-01-01
+updated: 2027-01-02
 slug: gb-stamp-duty-explained-for-home-buyers
 category: taxes-and-buying-costs
 country: GB
@@ -41,7 +41,7 @@ It also helps to understand whether the purchase price itself is reasonable. Com
 
 Stamp duty is based on the price paid, so a lower agreed price can slightly reduce the tax due. However, the saving is usually small compared with the price reduction itself, so negotiations should focus on the overall value of the property rather than the tax alone.
 
-Deal-finding tools such as Fırsat Bul compare listings with similar properties in the same area and highlight those priced below typical levels. This kind of comparison can support price discussions, although any estimate should be checked against local evidence.
+Comparing a listing with similar properties in the same area can support price discussions, although any estimate should be checked against local evidence.
 
 ## Frequently Asked Questions
 

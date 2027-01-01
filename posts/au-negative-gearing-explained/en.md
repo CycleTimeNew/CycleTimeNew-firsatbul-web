@@ -2,6 +2,7 @@
 title: Negative Gearing Explained: What Australian Property Investors Should Know
 description: Understand negative gearing in Australia, how rental losses may be treated for tax purposes, the risks involved and why investors should review current rules.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-negative-gearing-explained
 category: investment-and-tax
 country: AU
@@ -35,7 +36,7 @@ Rental yield compares rental income with the property value. Lower yields may in
 
 ## How can investors assess a property's price?
 
-Purchase price affects both yield and potential returns. Comparing a property with similar properties nearby helps assess whether it is fairly priced. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+Purchase price affects both yield and potential returns. Comparing a property with similar properties nearby helps assess whether it is fairly priced.
 
 Tax treatment can change, so reviewing current rules is important. Also consider financing costs; see our article on [the costs of buying a home in Australia](/blog/au-costs-of-buying-a-home-australia/).
 

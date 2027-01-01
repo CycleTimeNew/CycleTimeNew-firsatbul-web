@@ -2,6 +2,7 @@
 title: Leasehold Service Charges and Ground Rent: A Buyer's Guide
 description: Learn what leasehold service charges and ground rent cover in the UK, how they affect affordability and resale, and which documents buyers should review first.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-leasehold-service-charges-ground-rent
 category: tenure-and-legal
 country: GB
@@ -39,7 +40,7 @@ Our article on [leasehold vs freehold](/blog/gb-leasehold-vs-freehold-explained/
 
 Conveyancers usually obtain a leasehold information pack, which can include service charge accounts, budgets, insurance details and information about planned works. Reviewing these documents helps you understand current and future costs.
 
-Comparing similar flats nearby can also show whether the asking price reflects the costs and lease terms. Fırsat Bul compares listings with comparable properties in the same area, which can be a useful reference point.
+Comparing similar flats nearby can also show whether the asking price reflects the costs and lease terms.
 
 If you are exploring alternative routes to ownership, see our guide to [shared ownership](/blog/gb-shared-ownership-explained/).
 
