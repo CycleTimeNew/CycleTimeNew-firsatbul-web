@@ -1,13 +1,14 @@
 #!/usr/bin/env node
-/* Blog links must open the right page on an address typed or shared without its final slash.
+/* Blog and video links must open the right page on an address typed or shared without its final slash.
 
 On /blog/post (no slash) a browser resolves "../other-post/" one level too high, which opened a 404 page.
-Blog links therefore start at the site root. This test serves a built site locally, opens pages in a real
-browser in three forms (no slash, no slash + "?", slash), clicks their blog links and compares the page
+Blog and video links therefore start at the site root. This test serves a built site locally, opens pages in a real
+browser in three forms (no slash, no slash + "?", slash), clicks their blog and video links and compares the page
 that opens with the one the link means. It runs with and without Vercel's trailingSlash redirect, so the
 links do not depend on that setting. It does not run on Vercel and skips middleware.js.
 
-Needs Playwright:  node tests/blog_links.js [folder of another build]     BROWSER=webkit for another engine */
+Needs Playwright:  node tests/blog_links.js [folder of another build]     BROWSER=webkit for another engine,
+REDIRECT=off or on for one half (to run both halves at the same time) */
 const fs = require("fs"), http = require("http"), path = require("path"), playwright = require("playwright");
 
 const FIXED = ["/blog/maltodextrin-in-food", "/blog/taraweeh-prayer-guide",       // pages where the fault was seen in Safari
@@ -38,11 +39,10 @@ const server = http.createServer((req, res) => {
   const posts = fs.readdirSync(path.join(ROOT, "blog"), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => `/blog/${d.name}`).sort();
   const fixed = FIXED.filter((p) => posts.includes(p));
   const sample = posts.filter((_, i) => i % Math.ceil(posts.length / 4) === 0);
-  const addresses = [...new Set([...fixed, ...sample, "/blog", "/tr/blog", "/de", "/tr"])].flatMap((p) => [p, p + "?", p + "/"]);
-  // Every link on every blog page, without a browser: with and without the final slash it must mean the same page.
+  // Every link on every page, without a browser: with and without the final slash it must mean the same page.
   let failed = 0, pages = 0;
-  const blogs = ["blog", ...fs.readdirSync(ROOT).filter((d) => d !== "blog").map((d) => path.join(d, "blog"))].filter((d) => isFile(path.join(ROOT, d, "index.html")));
-  for (const dir of blogs.flatMap((b) => [b, ...fs.readdirSync(path.join(ROOT, b)).map((d) => path.join(b, d))])) {
+  const all = fs.readdirSync(ROOT, { recursive: true }).filter((f) => /[\\/]index\.html$/.test(f) && !/(^|[\\/])(\.|node_modules)/.test(f)).map(path.dirname).sort();
+  for (const dir of all) {
     const file = path.join(ROOT, dir, "index.html");
     if (!isFile(file)) continue;
     pages++;
@@ -50,13 +50,17 @@ const server = http.createServer((req, res) => {
     const wrong = [...fs.readFileSync(file, "utf8").matchAll(/<(?:a|link)\b[^>]*?\bhref="([^"#][^"]*)"/g)].filter((m) => where(m[1], "/") !== where(m[1], ""));
     if (wrong.length) { failed += wrong.length; if (failed < 400 && pages % 20 === 1) console.log(`/${dir}: ${wrong.length} links depend on the slash, e.g. ${wrong[0][1]}`); }
   }
-  console.log(`static: ${pages} blog pages, ${failed} links that depend on the final slash`);
+  console.log(`static: ${pages} pages, ${failed} links that depend on the final slash`);
 
+  const hubs = all.filter((d) => path.basename(d) === "videos").map((d) => "/" + d.split(path.sep).join("/"));
+  const videos = hubs.map((h) => h + "/" + fs.readdirSync(path.join(ROOT, h)).filter((d) => isFile(path.join(ROOT, h, d, "index.html"))).sort()[0]);
+  const addresses = [...new Set([...fixed, ...sample, "/blog", "/tr/blog", "/de", "/tr", ...hubs, ...videos])].flatMap((p) => [p, p + "?", p + "/"]);
   async function check(address) {
     const page = await context.newPage();
     page.setDefaultTimeout(9000);
     const clean = address.replace(/[/?]+$/, "");
-    const links = page.locator(clean.startsWith("/blog/") ? "aside.more-posts a" : clean.endsWith("blog") ? "a.post-row" : 'a[href$="blog/"]');
+    const links = page.locator(clean.endsWith("/blog") ? "a.post-row" : clean.endsWith("/videos") ? "a.video-card"
+      : /\/(blog|videos)\//.test(clean) ? "aside.more-posts a, nav.crumbs a:last-of-type" : 'a[href$="blog/"], a[href$="videos/"]');
     const open = () => page.goto(base + address, { waitUntil: "load" });
     const row = { address, clicks: [], faults: 0 };
     try {
@@ -82,7 +86,7 @@ const server = http.createServer((req, res) => {
     return row;
   }
 
-  for (redirect of [false, true]) {
+  for (redirect of { off: [false], on: [true] }[process.env.REDIRECT] || [false, true]) {
     const rows = [];
     let next = 0;
     await Promise.all([1, 2, 3, 4].map(async () => { while (next < addresses.length) { const i = next++; rows[i] = await check(addresses[i]); } }));

@@ -352,7 +352,7 @@ def page(lang, t):
     <p class="legal-note">{esc(f["note"])}</p>
     <div class="footer-cols">{footer_cols}</div>
     <div class="footer-bottom">
-      <p class="copyright">Copyright © <span id="year"></span> {esc(site["owner"])}. {esc(f["rights"])}{f' · <a href="/{"" if lang == DEFAULT else lang + "/"}blog/">{esc(blog.ui(lang)["blog"])}</a>' if lang in BLOG_LANGS else ""}{f' · <a href="videos/">{esc(seo.ui(lang)["videos"])}</a>' if lang in VIDEO_LANGS else ""}</p>
+      <p class="copyright">Copyright © <span id="year"></span> {esc(site["owner"])}. {esc(f["rights"])}{f' · <a href="/{"" if lang == DEFAULT else lang + "/"}blog/">{esc(blog.ui(lang)["blog"])}</a>' if lang in BLOG_LANGS else ""}{f' · <a href="/{"" if lang == DEFAULT else lang + "/"}videos/">{esc(seo.ui(lang)["videos"])}</a>' if lang in VIDEO_LANGS else ""}</p>
       <label class="lang-select"><span class="sr-only">{esc(t["ui"]["language"])}</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 0c2.5 2.4 3.8 5.4 3.8 9s-1.3 6.6-3.8 9m0-18C9.5 5.4 8.2 8.4 8.2 12s1.3 6.6 3.8 9M3.5 9h17M3.5 15h17"/></svg>
         <select id="langSelect" aria-label="{esc(t["ui"]["language"])}">{langs_opts}</select>
