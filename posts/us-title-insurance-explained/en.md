@@ -7,6 +7,7 @@ slug: us-title-insurance-explained
 keywords: title insurance, owners title insurance, lenders title insurance, title insurance cost
 category: taxes-and-closing-costs
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Title insurance protects against ownership problems that existed before you bought a home but surface later, such as a previous owner's unpaid taxes or an unknown claim. A lender's policy covers only the lender. To protect your own equity you need an owner's policy, which is optional and paid for once.**

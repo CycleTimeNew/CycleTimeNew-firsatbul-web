@@ -2,10 +2,12 @@
 title: Verhandeln mit Vergleichswerten: Eine Checkliste für das Kaufangebot
 description: Eröffnen, Ziel und Schmerzgrenze aus dem Median ableiten, Mängel in Euro setzen und ein kurzes schriftliches Angebot mit Frist formulieren.
 date: 2026-12-21
+updated: 2027-01-02
 slug: de-verhandeln-mit-vergleichswerten
 category: verhandlung
 country: DE
 trend_keyword: immobilienpreis verhandeln
+cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Verhandeln heißt, drei Preise vor dem Gespräch festzulegen: Eröffnung, Ziel und Schmerzgrenze. Alle drei hängen am Median vergleichbarer Angebote, nicht am Tonfall des Inserats.** Fehlt eine der drei Zahlen, zieht der Angebotspreis das Gespräch. Sie merken es daran, dass Sie „ein bisschen unter dem Inserat“ sagen, ohne zu wissen, wo der Median liegt.
@@ -65,7 +67,7 @@ Kommt ein Gegenvorschlag, rechnen Sie neu. Gefühlslage ist kein Input.
 - Darüber: nein. Auch wenn es „nur“ 5.000 Euro sind. 5.000 Euro sind genau der Puffer, den Sie gerade gestrichen haben.
 - Ein Nachlass von einem Phantasiepreis, der immer noch auf dem Median liegt, ist kein Geschenk. Bedanken, den Vergleichswert wiederholen, nicht den Prozentabstand zum ersten Inserat.
 
-[Fırsat Bul](/de/#firsat) nutzen Sie beim Vorbereiten des Median, nicht mitten im Satz. Am Telefon zählt das Blatt mit den drei Zahlen. Ein Score auf dem Handy ist keine Schmerzgrenze.
+Vergleichsinserate nutzen Sie beim Vorbereiten des Medians, nicht mitten im Satz. Am Telefon zählt das Blatt mit den drei Zahlen. Eine Zahl auf dem Handy ist keine Schmerzgrenze.
 
 Ein lebendes Angebot zur Zeit. Zwei Schmerzgrenzen auf dem Papier sind in Ordnung. Zwei Reservierungen „nur kurz“ sind der Moment, in dem die Checkliste aufhört zu gelten.
 

@@ -7,6 +7,7 @@ slug: us-earnest-money-deposit-explained
 keywords: earnest money, earnest money deposit, earnest money refund, good faith deposit house, contingency clauses
 category: buying-and-deal-analysis
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Earnest money is a deposit a US home buyer hands over soon after the contract is signed to show the offer is serious. It is credited toward the purchase at closing, and if the sale falls through, the contract decides whether it returns to you or goes to the seller.** The amount is negotiable. So are many of the deadlines before you sign. Once the contract is signed, missing one can cost you the deposit.

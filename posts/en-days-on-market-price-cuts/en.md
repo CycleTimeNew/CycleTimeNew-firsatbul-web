@@ -2,10 +2,12 @@
 title: Days on Market and Price Cuts: How to Read a Listing That Is Not Moving
 description: Interpret days on market, relists, and the size of a price cut so a stale listing becomes either a negotiation or a warning.
 date: 2026-12-21
+updated: 2027-01-02
 slug: en-days-on-market-price-cuts
 category: buying-and-deal-analysis
 country: INT
 trend_keyword: days on market
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Days on market is the count of days a listing has been publicly for sale, and a price cut is the seller's written admission that the last number did not clear.** Together they are timing evidence. They are not, by themselves, a discount. A home can sit for 80 days because it is overpriced by a little, because it is overpriced by a lot, or because something is wrong that every visitor has noticed and the photos have not.
@@ -22,7 +24,7 @@ A long count means the current price has failed a market test. It does not tell 
 - **Season.** A dark month produces dark counts. Compare with last year's same month if you can, or with homes that listed in the same week. A home that is slow in a slow week is not the same as a home that is slow in a rush.
 - **A changed asking price.** Forty days at one price and ten days at a new price are two experiments. The second experiment is the one you are being asked to join. Judge that price, not the ghost of the first.
 
-[Fırsat Bul](/#analiz) shows how fresh a listing is beside the median gap. Freshness without a gap is a new listing. A gap without freshness may be a stale price everyone else has already declined. You want to know which one you are holding.
+[Fırsat Bul](/#analiz) shows how fresh a listing is beside the median gap. Its store pages say its listings, prices and districts cover Türkiye. Freshness without a gap is a new listing. A gap without freshness may be a stale price everyone else has already declined. You want to know which one you are holding.
 
 ## Read the size of the cut
 

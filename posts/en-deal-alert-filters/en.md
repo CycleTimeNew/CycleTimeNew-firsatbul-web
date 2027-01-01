@@ -2,15 +2,17 @@
 title: Deal Alert Filters That Cut Noise and Keep a Real Discount
 description: Set geography, size, a median-gap threshold, and a daily review window so property alerts surface real discounts instead of every new listing.
 date: 2026-12-21
+updated: 2027-01-02
 slug: en-deal-alert-filters
 category: search-strategy
 country: INT
 trend_keyword: property deal alerts
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A deal alert is a filter that brings you listings already past a price-gap test you wrote down in advance.** An inbox of every new two-bed in a metro area is not an alert. It is a second job. The second job ends the way second jobs end: you skim, you miss the one gap that was real, and you bid on a headline that said "priced to sell."
 
-Fırsat Bul compares a listing with similar homes in the same district, estimates a value from the median price per square meter, and shows the gap and a score. The filter's job is to decide which of those gaps are allowed to interrupt you. The score does not replace the filter. If you lower the bar every quiet week, you do not have a bar.
+Fırsat Bul compares a listing with similar homes in the same district, estimates a value from the median price per square meter, and shows the gap and a score. Its store pages say its listings, prices and districts cover Türkiye. The filter's job is to decide which of those gaps are allowed to interrupt you. The score does not replace the filter. If you lower the bar every quiet week, you do not have a bar.
 
 ## Write the filter on one card
 

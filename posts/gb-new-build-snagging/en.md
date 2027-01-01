@@ -7,6 +7,7 @@ slug: gb-new-build-snagging
 category: surveys-and-condition
 country: GB
 keywords: new build snagging, snagging list, snagging survey, new homes quality code, new build warranty
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Snagging means finding the defects in a new home and getting the developer to put them right, ideally before you complete.** Under the New Homes Quality Code, a registered developer must allow a pre-completion inspection and should fix valid snags within 30 days where completion comes first. The developer's responsibility for smaller defects usually ends two years after completion, so written reports in that period matter.

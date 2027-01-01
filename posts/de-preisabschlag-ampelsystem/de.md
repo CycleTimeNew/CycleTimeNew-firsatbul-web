@@ -2,15 +2,17 @@
 title: Preisabschlag richtig lesen: Ein Ampelsystem für unterbewertete Angebote
 description: Ein Angebotspreis unter dem Median ist noch kein Schnäppchen. Grün, Gelb und Rot trennen Zeitdruck, behebbare Mängel und strukturelle Abschläge.
 date: 2026-12-21
+updated: 2027-01-02
 slug: de-preisabschlag-ampelsystem
 category: bewertung
 country: DE
 trend_keyword: immobilie unter wert
+cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Ein Preisabschlag ist der Abstand eines Angebots zum Median vergleichbarer Inserate. Unterbewertet ist das Angebot erst, wenn Sie den Abstand in einem Satz erklären können, der einer Prüfung standhält.** „Der Eigentümer muss schnell verkaufen“ ist ein Satz ohne Beleg. „Die Wohnung ist nicht teilungsgenehmigungsfähig vermietet und die Bank finanziert sie so nicht“ ist ein Satz mit Konsequenz. Das Ampelsystem sortiert diese Sätze.
 
-Zuerst messen. Liegt der Preis je Quadratmeter, gleiche Flächenart vorausgesetzt, rund acht bis zehn Prozent unter dem Median desselben Bezirks, verdient der Abstand eine Erklärung. Drei Prozent sind Verhandlungsrauschen. Wie der Median entsteht, zeigt der Beitrag zum [Quadratmeterpreis](/de/blog/de-quadratmeterpreis-immobilienkauf-vergleichen/). Wie Fırsat Bul ähnliche Inserate nebeneinanderlegt, steht in [Ist der Inseratspreis fair?](/de/blog/ist-der-inseratspreis-fair/). Hier geht es nur noch um die Farbe des Abstands.
+Zuerst messen. Liegt der Preis je Quadratmeter, gleiche Flächenart vorausgesetzt, rund acht bis zehn Prozent unter dem Median desselben Bezirks, verdient der Abstand eine Erklärung. Drei Prozent sind Verhandlungsrauschen. Wie der Median entsteht, zeigt der Beitrag zum [Quadratmeterpreis](/de/blog/de-quadratmeterpreis-immobilienkauf-vergleichen/). Wie man einen Inseratspreis prüft, steht in [Ist der Inseratspreis fair?](/de/blog/ist-der-inseratspreis-fair/). Hier geht es nur noch um die Farbe des Abstands.
 
 ## Grün: der Abschlag bleibt bei Ihnen
 
@@ -45,7 +47,7 @@ Rot heißt: der Käuferkreis oder die Nutzbarkeit ist eingeschränkt, und der Pr
 - Ein Preis 25 Prozent unter dem Median, und auf Nachfrage nach Unterlagen kommt keine. Das ist kein Schnäppchenreflex. Das ist eine Informationslücke. Lücken bleiben rot, bis Papier kommt.
 - Eine Lage, deren Abschlag Sie nicht in einem Satz von der Wohnung trennen können: Hochwasserzone, dauerhafter Gewerbelärm, ein Erschließungsproblem. Dann ist nicht die Wohnung günstig, sondern die Adresse bepreist. Die [Stadtteil-Scorecard](/de/blog/de-stadtteil-scorecard-mikrolage/) zwingt Sie, das getrennt aufzuschreiben.
 
-Rot streichen Sie nicht automatisch. Rot wartet auf Unterlagen. Kommen sie, darf die Farbe wechseln. Kommen sie nicht, bleibt die Anzahlung aus. [Fırsat Bul](/de/#analiz) zeigt den statistischen Abstand und die Zahl der Vergleichsobjekte. Es zeigt nicht das Grundbuch. Ein hoher Score ersetzt die Ampel nicht.
+Rot streichen Sie nicht automatisch. Rot wartet auf Unterlagen. Kommen sie, darf die Farbe wechseln. Kommen sie nicht, bleibt die Anzahlung aus. Ein Preisvergleich zeigt den statistischen Abstand. Er zeigt nicht das Grundbuch. Ein großer Abstand ersetzt die Ampel nicht.
 
 ## Dieselbe Stunde, dieselbe Reihenfolge
 

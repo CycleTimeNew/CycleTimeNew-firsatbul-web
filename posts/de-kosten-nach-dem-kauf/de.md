@@ -2,10 +2,12 @@
 title: Kosten nach dem Kauf: Instandhaltung, Rücklage und Leerstand einpreisen
 description: Was nach dem Notartermin weiterläuft: Rücklage, Sonderumlage, Instandhaltung, Leerstand und ein Fünfjahresvergleich, der einen Preisabschlag auffrisst oder übrig lässt.
 date: 2026-12-21
+updated: 2027-01-02
 slug: de-kosten-nach-dem-kauf
 category: kosten
 country: DE
 trend_keyword: instandhaltung immobilie
+cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Die Kosten nach dem Kauf sind alles, was der Preisabschlag in den ersten fünf Jahren wieder abgeben muss: aufgeschobene Instandhaltung, dünne Rücklage, Sonderumlage, Leerstand und höhere Versicherung.** Die [Kaufnebenkosten](/de/blog/de-nebenkosten-beim-hauskauf/) sind die Rechnung für den Übergang. Diese Rechnung beginnt am Tag danach. Eine Wohnung 35.000 Euro unter dem Median kann ein Fund sein. Sie kann auch die Anzahlung auf ein Dach, eine leere Rücklage und zwei Monate ohne Miete sein.
@@ -53,7 +55,7 @@ Keine Möbel, die Sie ohnehin kaufen. Keine Wertsteigerung als negative Kosten. 
 
 Finanzieren Sie, gehört die Mehrrate hierher, die nur wegen der Sanierung entsteht. Die Rate, die Sie für jede Wohnung in diesem Budget zahlen würden, ist Wohnkosten, nicht die Kosten des Abschlags. Ob die Miete die Rate trägt, zeigt die [Amortisation auf das eingesetzte Kapital](/de/blog/de-mietrendite-kaufpreisfaktor-amortisation/). Diese Fünfjahrestabelle brauchen Sie auch dann, wenn Sie selbst einziehen und es gar keine Rendite gibt, hinter der sich die Sonderumlage verstecken könnte.
 
-[Fırsat Bul](/de/#analiz) zeigt den Abstand zu ähnlichen Inseraten. Die Tabelle sagt, ob Sie ihn behalten. Rechnen Sie vor dem Angebot und noch einmal, nachdem die Besichtigung die Sanierungszeile verändert hat. Der zweite Durchgang zählt. Eine [Verhandlung](/de/blog/de-verhandeln-mit-vergleichswerten/), die die Fünfjahressumme nie wieder öffnet, verteidigt eine Schmerzgrenze aus Nostalgie.
+Der Preisvergleich zeigt den Abstand zu ähnlichen Inseraten. Die Tabelle sagt, ob Sie ihn behalten. Rechnen Sie vor dem Angebot und noch einmal, nachdem die Besichtigung die Sanierungszeile verändert hat. Der zweite Durchgang zählt. Eine [Verhandlung](/de/blog/de-verhandeln-mit-vergleichswerten/), die die Fünfjahressumme nie wieder öffnet, verteidigt eine Schmerzgrenze aus Nostalgie.
 
 In Österreich und der Schweiz heißen Rücklage, Nebenkosten und Steuer anders, und die Höhe folgt anderem Recht. Die Struktur der Tabelle bleibt: Abschlag auf eine Zeile, nur die Mehrkosten dieses Objekts, fünf Jahre, Summe gegen Preis.
 

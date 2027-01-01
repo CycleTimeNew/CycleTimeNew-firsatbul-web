@@ -2,10 +2,12 @@
 title: Mietrendite, Kaufpreisfaktor und Amortisation: Drei Kennzahlen, ein Rechenweg
 description: Bruttomietrendite, Nettomietrendite und Kaufpreisfaktor für Deutschland, Österreich und die Schweiz berechnen, inklusive Leerstand und nicht umlagefähiger Kosten.
 date: 2026-12-21
+updated: 2027-01-02
 slug: de-mietrendite-kaufpreisfaktor-amortisation
 category: rendite
 country: DE
 trend_keyword: mietrendite berechnen
+cta_note: Laut den Store-Seiten der App decken Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Die Bruttomietrendite setzt die Jahresnettokaltmiete ins Verhältnis zum Kaufpreis. Der Kaufpreisfaktor ist ihr Kehrwert: wie viele Jahresnettokaltmieten im Kaufpreis stecken. Die Amortisation in Jahren ist derselbe Faktor, solange Sie keine Kosten abziehen.** Sobald Hausgeld, Leerstand und Instandhaltung abgehen, wird aus dem Faktor eine längere, ehrlichere Zahl. Alle drei Kennzahlen beschreiben die Gegenwart. Keine sagt, ob der Preis in fünf Jahren höher steht.
@@ -69,7 +71,7 @@ Steigt der Zins nach der Zinsbindung, ändern Sie die Rate und rechnen neu. Der 
 2. **Mietpreisrecht nicht wegwischen.** Eine „mögliche“ Miete über dem, was bei Neuvermietung zulässig ist, ist kein Zähler. Der Beitrag zur [Mietpreisbremse](/de/blog/de-mietpreisbremse-erklaert/) erklärt den Rahmen. In Österreich und der Schweiz gelten andere Regeln. Nicht übertragen.
 3. **Preisniveau der Lage getrennt halten.** Ein niedriger Faktor in einer schwachen Nachfrage ist kein besserer Kauf als ein höherer Faktor in einer Lage, die Sie nach der [Stadtteil-Scorecard](/de/blog/de-stadtteil-scorecard-mikrolage/) wirklich nutzen wollen. Die [Preisentwicklung](/de/blog/de-immobilienpreise-entwicklung-verstehen/) erklärt den Markt, nicht diese eine Wohnung.
 
-[Fırsat Bul](/de/#analiz) stellt das Inserat neben ähnliche Angebote im selben Bezirk und zeigt den Abstand zum Median je Quadratmeter. Liegt der Kaufpreis über diesem Median, ist eine hübsche Rendite oft nur eine zu hoch angesetzte Miete. Rechnen Sie die Rendite erst, wenn der Preis den Vergleich übersteht.
+Stellen Sie das Inserat neben ähnliche Angebote im selben Bezirk und notieren Sie den Abstand zum Median je Quadratmeter. Liegt der Kaufpreis über diesem Median, ist eine hübsche Rendite oft nur eine zu hoch angesetzte Miete. Rechnen Sie die Rendite erst, wenn der Preis den Vergleich übersteht.
 
 ## Häufig gestellte Fragen
 

@@ -7,6 +7,7 @@ slug: au-offset-account-vs-redraw
 category: first-home-buyers-and-financing
 country: AU
 keywords: offset account, offset account vs redraw, mortgage offset account, redraw facility, is an offset account worth it
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **An offset account and a redraw facility save the same interest if the rate and the money are the same; they differ mainly in access, fees and deposit protection.** With an offset, the cash sits in a separate account linked to the loan. With redraw, you have made extra repayments, which lower the loan balance, and are asking to take some back. If the Financial Claims Scheme is activated for a failed institution, it covers an offset that is a separate deposit account at an eligible bank, building society or credit union. The $250,000 limit applies per account holder to the combined total of eligible deposits there, not to each account. Redraw that is not a separate deposit account is not covered.

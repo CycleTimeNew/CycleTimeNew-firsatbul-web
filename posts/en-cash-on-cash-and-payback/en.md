@@ -2,10 +2,12 @@
 title: Cash-on-Cash Return and Payback Period for a Rental Purchase
 description: Calculate cash-on-cash return and a simple payback period from rent, mortgage, vacancy, and the cash you actually wire, with a worked example.
 date: 2026-12-21
+updated: 2027-01-02
 slug: en-cash-on-cash-and-payback
 category: investment-and-tax
 country: INT
 trend_keyword: cash on cash return
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Cash-on-cash return is the annual pre-tax cash flow from a rental divided by the cash you put in. The payback period is how many years that cash flow takes to return that same cash.** Neither number is the property's total return. Appreciation, tax, and the principal your tenant's rent pays down sit outside both formulas. Leaving them outside is the point: you see whether the building pays you now.
@@ -66,7 +68,7 @@ A 12-year payback is not "good" and a 25-year payback is not "bad" until you com
 
 [Rent versus buy](/blog/us-rent-vs-buy-how-to-compare/) answers a housing question for someone who might live there. Cash-on-cash answers a different question: what the building returns on capital if someone else lives there. Running both on the same home is useful. Averaging them into one score is not.
 
-Price the purchase against similar listings before you trust the rent math. A high cash-on-cash on an overpriced unit disappears when rent was optimistic and the price was not. [Fırsat Bul](/#analiz) compares a listing with similar ones in the same district using median price per square meter. If the price gap is imaginary, the return built on that price is imaginary too.
+Price the purchase against similar listings before you trust the rent math. A high cash-on-cash on an overpriced unit disappears when rent was optimistic and the price was not. [Fırsat Bul](/#analiz) compares a listing with similar ones in the same district using median price per square meter. Its store pages say its listings, prices and districts cover Türkiye. If the price gap is imaginary, the return built on that price is imaginary too.
 
 ## A five-line screen
 

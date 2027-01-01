@@ -6,6 +6,7 @@ slug: us-cash-to-close
 keywords: cash to close, closing costs vs cash to close, what is cash to close, estimated cash to close, closing disclosure
 category: mortgage-and-financing
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Cash to close is the amount you have to pay on closing day. Closing costs are one part of it: the fees, plus some taxes, insurance and interest paid in advance. In short: down payment plus closing costs, minus the deposit you already paid, minus any seller credit, plus or minus small adjustments. The final figure is on page 3 of your Closing Disclosure, which you should receive at least three business days before closing.**
