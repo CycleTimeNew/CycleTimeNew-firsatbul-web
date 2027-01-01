@@ -363,6 +363,12 @@ def base(cfg, lang):
     return "" if lang == cfg["default"] else f"{lang}/"
 
 
+def blog_root(cfg, lang):
+    """'/blog/' or '/tr/blog/'. Links to blog pages start at the site root: "../other-post/" opened a 404
+    on an address without its final slash (/blog/post)."""
+    return f"/{base(cfg, lang)}blog/"
+
+
 def abs_url(cfg, path):
     return f'{cfg["site_url"]}/{path}'
 
@@ -547,7 +553,7 @@ def index_page(cfg, blog, lang):
     home_url = abs_url(cfg, base(cfg, lang))
     hrefs = {l: abs_url(cfg, f"{base(cfg, l)}blog/") for l in blog}
     rows = "".join(
-        f'<li><a class="post-row" href="{p["path"]}/"><time datetime="{p["date"].isoformat()}">{nice_date(p["date"], lang)}</time>'
+        f'<li><a class="post-row" href="{blog_root(cfg, lang)}{p["path"]}/"><time datetime="{p["date"].isoformat()}">{nice_date(p["date"], lang)}</time>'
         f'<h2>{esc(p["title"])}</h2><p>{esc(p["description"])}</p></a></li>'
         for p in posts)
     body = (f'<header class="blog-head"><h1>{esc(info["title"])}</h1><p class="blog-lead">{esc(info["description"])}</p></header>'
@@ -575,14 +581,15 @@ def index_page(cfg, blog, lang):
     options = [(l, up + f"{base(cfg, l)}blog/") for l in cfg["langs"] if l in blog]
     return shell(cfg, lang, depth, info["page_title"], info["description"], canonical,
                  alternates_for(cfg, hrefs), [(cfg["name"], home_rel(cfg, lang, up)), (u["blog"], None)],
-                 body, ld, options, "feed.xml", "website")
+                 body, ld, options, blog_root(cfg, lang) + "feed.xml", "website")
 
 
-def live_links(body, posts):
-    """A link to a sibling post that is not published (a draft, a future date) becomes plain text until it is."""
+def live_links(body, posts, root):
+    """[text](../other-post/) -> a link from the site root (see blog_root). A link to a sibling post that is not
+    published (a draft, a future date) becomes plain text until it is."""
     live = {p["path"] for p in posts}
     return re.sub(r"\[([^\]]+)\]\(\.\./([a-z0-9-]+)/?\)",
-                  lambda m: m.group(0) if m.group(2) in live else m.group(1), body)
+                  lambda m: f"[{m.group(1)}]({root}{m.group(2)}/)" if m.group(2) in live else m.group(1), body)
 
 
 def post_page(cfg, blog, post):
@@ -601,7 +608,7 @@ def post_page(cfg, blog, post):
     more = ""
     if others:
         more = (f'<aside class="more-posts"><h2>{esc(u["more"])}</h2><ul>' + "".join(
-            f'<li><a href="../{p["path"]}/">{esc(p["title"])}</a><time datetime="{p["date"].isoformat()}">{nice_date(p["date"], lang)}</time></li>'
+            f'<li><a href="{blog_root(cfg, lang)}{p["path"]}/">{esc(p["title"])}</a><time datetime="{p["date"].isoformat()}">{nice_date(p["date"], lang)}</time></li>'
             for p in others) + "</ul></aside>")
     when = f'<time datetime="{post["date"].isoformat()}">{nice_date(post["date"], lang)}</time>'
     if post["section"]:
@@ -613,7 +620,7 @@ def post_page(cfg, blog, post):
     icon = f'<img src="{up}{cfg["icon"]}" width="56" height="56" alt="">' if cfg.get("icon") else ""
     body = (f'<article class="post"><header class="post-head"><p class="post-date">{when}</p>'
             f'<h1>{esc(post["title"])}</h1><p class="post-lead">{esc(post["description"])}</p></header>'
-            f'<div class="prose">{markdown(live_links(post["body"], blog[lang]["posts"]))}</div></article>'
+            f'<div class="prose">{markdown(live_links(post["body"], blog[lang]["posts"], blog_root(cfg, lang)))}</div></article>'
             f'<div class="post-cta">{icon}<p><strong>{esc(cfg["name"])}</strong></p>'
             f'<a class="pill" href="{home}#{cfg["cta_anchor"]}">{esc(cta)}</a></div>{more}')
     words = len(plain(post["body"]).split())
@@ -658,8 +665,8 @@ def post_page(cfg, blog, post):
         })
     options = [(l, up + f"{base(cfg, l)}blog/{same[l]['path']}/") for l in cfg["langs"] if l in same]
     return shell(cfg, lang, depth, f'{post["title"]} — {cfg["name"]}', post["description"], canonical,
-                 alternates_for(cfg, hrefs), [(cfg["name"], home), (u["blog"], "../"), (post["title"], None)],
-                 body, ld, options, "../feed.xml", "article", post["image"])
+                 alternates_for(cfg, hrefs), [(cfg["name"], home), (u["blog"], blog_root(cfg, lang)), (post["title"], None)],
+                 body, ld, options, blog_root(cfg, lang) + "feed.xml", "article", post["image"])
 
 
 def feed(cfg, blog, lang):
