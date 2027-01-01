@@ -102,6 +102,8 @@ TZ = {
 }
 
 DEFAULT = "en"  # served at the site root
+# One link to the developer's site, only on the home page at the site root (no other language or page).
+DEVELOPER_LINK = '  <p class="developer-link"><a href="https://dortkol.app/">More apps by Dörtkol Apps</a></p>\n'
 
 site = json.load(open("site.json", encoding="utf-8"))
 SITE_URL = site.get("site_url", "").rstrip("/")
@@ -342,7 +344,7 @@ def page(lang, t):
   <p class="lead">{esc(t["download"]["lead"])}</p>
   {apple}
   <p class="free-download">{esc(t["download"]["free"])}</p>
-</section>
+{DEVELOPER_LINK if lang == DEFAULT else ""}</section>
 
 </main>
 
