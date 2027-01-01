@@ -1,6 +1,6 @@
 ---
 title: HELOC vs Home Equity Loan: How the Two Compare
-description: A home equity loan is a fixed lump sum. A HELOC is a credit line with a rate that moves. Payments worked through, the three-day right to cancel and the tax rule.
+description: A home equity loan is one lump sum, usually at a fixed rate. A HELOC is a credit line, usually at a variable rate. Example payments, cancelling and the tax rule.
 date: 2027-01-01
 slug: us-heloc-vs-home-equity-loan
 category: mortgage-and-financing
@@ -8,17 +8,17 @@ country: US
 keywords: heloc vs home equity loan, home equity line of credit, home equity loan, heloc pros and cons, heloc draw period
 ---
 
-**A home equity loan pays you one lump sum, usually at a fixed rate, and you repay it in equal payments. A home equity line of credit (HELOC) lets you borrow, repay and borrow again up to a limit, usually at a rate that moves. Choose by whether you know the full cost today. With both, your home is the collateral, and you could lose it if you cannot pay.**
+**A home equity loan pays you one lump sum, usually at a fixed rate. A home equity line of credit (HELOC) lets you borrow, repay and borrow again up to a limit, usually at a rate that moves. With both, your home is the collateral, and you could lose it if you cannot pay.**
 
-If you already have a mortgage, either one is a [second mortgage](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/). You pay it on top of the first.
+If you already have a mortgage, either one is a [second mortgage](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/). You pay it on top of the first. The Consumer Financial Protection Bureau (CFPB) says a home equity loan [usually has a fixed rate](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/), but [some are adjustable](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/).
 
 ## Side by side
 
-[table: Home equity loan and HELOC compared, based on Consumer Financial Protection Bureau guidance, checked January 2027]
+[table: Home equity loan and HELOC compared. Based on CFPB guidance, checked January 2027; the last two rows are our own summary]
 | | Home equity loan | HELOC |
 |---|---|---|
 | How you get the money | All at once | As you need it, up to a limit |
-| Interest rate | Usually fixed | Usually variable |
+| Interest rate | Usually fixed, can be adjustable | Usually variable |
 | Payment | The same each month on a fixed rate | Changes with the balance and the rate |
 | You pay interest on | The full amount from day one | Only what you have drawn |
 | If you need more later | Apply for a new loan | Draw again, while the draw period lasts |
@@ -46,6 +46,8 @@ The HELOC looks about $99 a month cheaper at the start. None of that $283 reduce
 
 The loan costs more each month from the first day, and every payment cuts the balance. Over the 15 years the interest comes to about $28,800.
 
+On the same made-up terms the HELOC costs more interest in total: about $77,300. That assumes you draw all $40,000 on day one, pay only interest for 10 years, repay over the next 20, and the rate stays at 8.5%. Much of the difference comes from owing the money for 30 years instead of 15. Repay principal earlier and the figure falls.
+
 Now change one fact. Suppose the work is done in stages and you draw only $15,000 in the first year. The HELOC charges interest on $15,000. The loan charges it on the full $40,000. That is the case a credit line was made for.
 
 ## Which fits which job
@@ -54,13 +56,13 @@ Now change one fact. Suppose the work is done in stages and you draw only $15,00
 
 **A HELOC** suits costs that arrive in pieces or may not arrive at all: a renovation in phases, or a reserve you hope not to use.
 
-**Neither** suits a payment you could only make if everything goes well. Turning card debt into debt on your home may lower the rate, and it raises the stakes. Missing a card payment hurts your credit. Missing these can cost you the house. The Consumer Financial Protection Bureau (CFPB) suggests [speaking to a credit counselor](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/) before using one to pay off debts.
+**Neither** suits a payment you could only make if everything goes well. Turning card debt into debt on your home may lower the rate, and it raises the stakes. Missing a card payment hurts your credit. Missing these can cost you the house. The CFPB suggests [speaking to a credit counselor](https://www.consumerfinance.gov/ask-cfpb/what-is-a-home-equity-loan-en-106/) before using one to pay off debts.
 
 ## What a lender can and cannot change
 
 Federal rules limit what can happen to a HELOC after you sign. A lender [cannot simply end the plan and demand full repayment](https://www.law.cornell.edu/cfr/text/12/1026.40) unless there has been fraud, missed payments or something that harms its security, with one narrow exception for bank executives. The variable rate has to follow a public index the lender does not control.
 
-A lender can freeze the line or cut the limit in listed situations. They include a significant fall in the home's value below its appraised value, a change in your finances that makes the lender reasonably doubt you can keep up, and a default on the agreement. So an undrawn HELOC is not the same as savings.
+A lender can freeze the line or cut the limit in listed situations. They include a significant fall in the home's value below its appraised value, a change in your finances that makes the lender reasonably doubt you can keep up, and a default on a material obligation in the agreement. So an undrawn HELOC is not the same as savings.
 
 ## Three days to change your mind
 
@@ -70,28 +72,34 @@ The CFPB gives this example, written for a refinance but counted the same way: i
 
 For a HELOC, the right covers [opening the plan and raising the limit](https://www.law.cornell.edu/cfr/text/12/1026.15). It does not come back each time you draw within the limit. The rules are written for a main home, so do not count on them for a second home or rental.
 
+The federal rule has other limits. It does not cover a loan used to buy the home or to build it in the first place, or credit from a state agency. If the same lender refinances a loan it already holds on your home, the right covers only the new money. You can also give the right up, in a signed and dated statement, if you need the money for a genuine personal financial emergency.
+
+All of this is federal. State law can add limits or rights, and this page does not cover them. Ask the lender or a housing counselor which rules apply in your state.
+
 ## Is the interest deductible?
 
-Only if the money went into the home that secures the loan. The [IRS](https://www.irs.gov/publications/p936) says interest on home equity loans and lines is deductible when the funds are used to buy, build or substantially improve that home, and other limits are met. Pay for a car or a card balance with it and the interest is not deductible, whatever the loan is called.
+Only if the money went into the home that secures the loan. The [IRS](https://www.irs.gov/publications/p936) says interest on home equity loans and lines is deductible when the funds are used to buy, build or substantially improve that home, and other limits are met. Use it for a personal car or a card balance and the interest is not deductible as home mortgage interest, whatever the loan is called.
 
-These rules come from the 2025 edition, the latest we could check in January 2027. Confirm the figures for a 2026 return. For 2025 returns, loans taken out after December 15, 2017 count toward a $750,000 limit that includes your main mortgage ($375,000 if married filing separately). You also have to itemize. If you plan to claim it, keep the contractor's invoices and pay them straight from the loan.
+The 2025 edition and the [draft 2026 edition](https://www.irs.gov/pub/irs-dft/p936--dft.pdf) give the same limits. They apply to the total of the loans used to buy, build or improve your main home and a second home, not to each loan. For debt taken on after December 15, 2017 the limit is $750,000, or $375,000 if married filing separately. Older debt has a higher limit, and under [the statute](https://www.law.cornell.edu/uscode/text/26/163) it reduces the room left for a new loan.
+
+You also have to itemize, and the IRS has rules on how close together the work and the loan must be. Keep records of what the money paid for and when. The 2026 edition was still a draft when we checked in January 2027, so read the final version, or ask a tax professional, before you file.
 
 ## Costs to put in the comparison
 
 Ask each lender for these in writing:
 
 - Application, appraisal, title and closing fees.
-- For a HELOC: annual fee, minimum draw, a required first draw, and any fee for closing the line early.
+- For a HELOC: any introductory rate, how long it lasts and the rate after it, annual fee, minimum draw, a required first draw, and any fee for closing the line early.
 - The index and margin, and the highest rate the plan allows.
-- For a loan: any prepayment penalty.
+- For a loan: whether the rate is fixed or adjustable, and any prepayment penalty.
 
-Then compare the loan with a cash-out refinance. Refinancing replaces your whole mortgage, so it rarely makes sense if your current rate is well below today's. Our page on [30-year mortgage rates](/blog/us-mortgage-rates-30-year-fixed-explained/) explains how those rates are quoted, and the one on [debt-to-income ratio](/blog/us-debt-to-income-ratio-mortgage/) shows how a new payment affects what you can borrow.
+Then compare the loan with a cash-out refinance. Refinancing replaces your whole mortgage, so you would lose your current rate, low or high. Our page on [30-year mortgage rates](/blog/us-mortgage-rates-30-year-fixed-explained/) explains what moves those rates, and the one on [debt-to-income ratio](/blog/us-debt-to-income-ratio-mortgage/) shows how a new payment affects what you can borrow. If you still pay mortgage insurance, note that a servicer may ask for proof that there is no second lien before [removing PMI](/blog/us-pmi-removal/).
 
-## A quick decision
+## Questions to answer first
 
-1. Do you have a firm price? If yes, start with the loan.
-2. Will the cost come in stages over more than a few months? If yes, look at the HELOC.
-3. Could you still pay if the rate rose by two points and the draw period had ended? If no, borrow less.
+1. Do you have a firm price? A lump sum matches one. Fees and rates can still change the answer.
+2. Will the cost come in stages? A credit line charges interest only on what you have drawn.
+3. Could you still pay if the rate rose by two points and the draw period had ended? If not, the amount is a risk to your home.
 
 ---
 
