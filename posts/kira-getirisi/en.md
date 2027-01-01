@@ -2,7 +2,6 @@
 title: Rental yield calculation - gross vs net yield and payback
 description: How to calculate gross and net rental yield on a Turkish property, what the payback period tells you and what it hides. With a hypothetical worked example.
 date: 2026-12-21
-updated: 2027-01-02
 slug: rental-yield-and-payback
 keywords: rental yield calculation, gross vs net yield, payback period property, rental yield turkey, buy to let turkey
 section: Mortgages and yield
@@ -63,7 +62,7 @@ Advertised rents in an area may not match the rents actually agreed. The price y
 
 ## Rental yield in Fırsat Bul
 
-Fırsat Bul, an iPhone and Android app for homes in Turkey, shows long-term rental yield and payback period by area among its investor tools. While you look at a listing's asking price, comparable median value and estimated price gap, you can also work out mortgage payments and purchase costs in the same app. The data are statistical estimates based on listing data, not investment advice.
+Fırsat Bul, an iPhone app for homes in Turkey, shows long-term rental yield and payback period by area among its investor tools. While you look at a listing's asking price, comparable median value and estimated price gap, you can also work out mortgage payments and purchase costs in the same app. The data are statistical estimates based on listing data, not investment advice.
 
 ## Frequently asked questions
 

@@ -2,7 +2,6 @@
 title: Mortgage payment calculation - the formula and total interest
 description: How a monthly mortgage payment is calculated, why a longer term costs more interest, which extra costs apply in Turkey and what limits the loan amount.
 date: 2026-12-21
-updated: 2027-01-02
 slug: mortgage-payment-calculation
 keywords: mortgage payment formula, mortgage calculator, monthly mortgage payment, mortgage in turkey, total interest
 section: Mortgages and yield

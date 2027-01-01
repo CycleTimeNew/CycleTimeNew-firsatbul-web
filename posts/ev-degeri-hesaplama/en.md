@@ -2,7 +2,6 @@
 title: How to estimate home value in Turkey with comparable listings
 description: What is a Turkish home worth? How to estimate value from comparable listings, why the median price per square metre works and where the method stops.
 date: 2026-12-21
-updated: 2027-01-02
 slug: how-to-estimate-home-value
 keywords: estimate home value, what is my home worth, comparable listings, property valuation turkey, home value turkey
 section: Valuation

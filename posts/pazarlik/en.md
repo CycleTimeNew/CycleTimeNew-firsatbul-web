@@ -2,7 +2,6 @@
 title: How to negotiate a house price in Turkey with comparables
 description: Set an opening offer, a target and a ceiling from comparable listings, write a respectful offer and learn what moves the price of a home in Turkey.
 date: 2026-12-21
-updated: 2027-01-02
 slug: how-to-negotiate-house-price
 keywords: how to negotiate house price, negotiate property price turkey, opening offer house, house price negotiation, offer message
 section: Valuation
@@ -49,7 +48,7 @@ Language that belittles the seller, runs down the home or applies pressure tends
 
 ## The Negotiation Assistant in Fırsat Bul
 
-Fırsat Bul, an iPhone and Android app for homes in Turkey, compares a listing with similar listings in the same district and shows the asking price, the comparable median value and the estimated price gap on one screen. Its Negotiation Assistant, part of the Fırsat Bul Pro subscription, gives an opening offer, a target price and a ceiling based on similar listings, with a ready-made message. You do not have to send the message as it is; you can adjust it to your own style.
+Fırsat Bul, an iPhone app for homes in Turkey, compares a listing with similar listings in the same district and shows the asking price, the comparable median value and the estimated price gap on one screen. Its Negotiation Assistant, part of the Fırsat Bul Pro subscription, gives an opening offer, a target price and a ceiling based on similar listings, with a ready-made message. You do not have to send the message as it is; you can adjust it to your own style.
 
 The app also shows whether a listing is posted on other sites and how recent it is, which helps you judge the room to negotiate. The data are statistical estimates based on listing data, not investment advice. The final decision rests on your budget and, where needed, professional advice.
 

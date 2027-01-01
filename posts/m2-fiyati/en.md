@@ -2,7 +2,6 @@
 title: Price per square metre - gross vs net area in Turkish listings
 description: How to calculate price per square metre, why gross (brüt) and net area must never be mixed, and why the median beats the average. With a worked example.
 date: 2026-12-21
-updated: 2027-01-02
 slug: price-per-square-metre
 keywords: price per square meter, gross vs net area, brüt net, price per sqm turkey, median price per square metre
 section: Valuation
