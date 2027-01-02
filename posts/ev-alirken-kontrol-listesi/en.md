@@ -1,11 +1,10 @@
 ---
 title: House buying checklist - what to check when buying in Turkey
 description: A practical viewing checklist for Turkish homes, from damp, cracks, plumbing and wiring to building fees, the title deed record and unpaid debts.
-date: 2026-12-21
+date: 2027-01-02
 slug: house-buying-checklist
 keywords: house viewing checklist, what to check when buying a house, apartment viewing checklist turkey, buying a flat in turkey checklist
 section: Title deeds and buying
-draft: true
 ---
 What you check when buying a house falls into three groups: the condition of the home itself, the state of the building and its management, and the legal side, such as the title deed and any debts. You cannot see everything in a thirty-minute viewing, but a checklist stops you from skipping the questions that matter most.
 
@@ -23,7 +22,7 @@ Go in daylight if you can, and do not rush. Light, sound and smell tell you a lo
 
 **Damp and mould.** Look at the bottom of walls, around window frames, behind wardrobes and on the bathroom ceiling. Fresh paint is sometimes there to hide a stain. A musty smell is a sign worth noting.
 
-**Cracks.** Fine hairline cracks in plaster are not the same as cracks in beams, columns or where walls meet the structure. If you see a crack in a load-bearing element, ask a structural engineer. A visual check is never enough to judge a building's structure.
+**Cracks.** Note where you see cracks: in the plaster, in beams or columns, or where walls meet the structure. If a crack is, or might be, in a load-bearing element, ask a structural engineer. A visual check is never enough to judge a building's structure.
 
 **Plumbing.** Turn on the taps and check water pressure and colour. Watch how the sink and shower drain. Water stains on the ceiling, or on the ceiling of the flat below, are a warning.
 
@@ -45,15 +44,15 @@ The state of shared areas, stairwells and the basement, and whether the lift wor
 
 In Turkey, earthquake risk is part of every home purchase. Building age is a starting signal, because the seismic codes changed over the years, but on its own it says little about a particular building. We explain this in [building age and earthquake codes](../building-age-and-earthquake-codes/).
 
-You can ask the seller or the building management for the building permit, the approved project and any structural assessment that has been done. A reliable opinion on a building's condition can only come from a qualified structural engineer. Turkey's compulsory earthquake insurance (DASK) is also part of the title deed process; check the current rules with official sources.
+You can ask the seller or the building management for the building permit, the approved project and any structural assessment that has been done. A reliable opinion on a building's condition can only come from a qualified structural engineer. Ask, too, whether the home has Turkey's compulsory earthquake insurance (DASK).
 
 ## Title deed and debts
 
 Once you like the home, the paperwork begins. The key questions are the title type (condominium, construction servitude or shared), whether there is a mortgage, seizure or other annotation on the title, and whether the building has its occupancy permit.
 
-Make sure the seller really is the owner. If someone else is acting for the seller, find out under what authority. The transfer itself takes place at the land registry office, and land registry matters are handled by the [General Directorate of Land Registry and Cadastre](https://www.tkgm.gov.tr/). If you see a note on the title that you do not understand, ask a lawyer. Foreign buyers in particular benefit from an independent Turkish lawyer, and nothing in this article is legal advice.
+Make sure the seller really is the owner. If someone else is acting for the seller, find out under what authority. Check the payment and transfer steps with the land registry or a lawyer, and do not rely on a privately signed paper alone. If you see a note on the title that you do not understand, ask a lawyer. Foreign buyers in particular benefit from an independent Turkish lawyer, and nothing in this article is legal advice.
 
-If you plan to take out a loan, the questions in [mortgage eligible property](../mortgage-eligible-property/) are useful at this stage.
+If you plan to take out a loan, ask the bank at this stage whether it has conditions on the title type or the occupancy permit.
 
 ## Fırsat Bul's inspection checklist and renovation budget
 
@@ -77,7 +76,7 @@ The most useful ones are about the monthly building fee and any unpaid fees, the
 
 ### Is a crack in the wall dangerous?
 
-You cannot tell from a photo or a short visit. Hairline cracks in plaster are different from cracks in load-bearing elements. Get a structural engineer's opinion on any crack that worries you.
+You cannot tell from a photo or a short visit. It may not be possible to see whether a crack is only in the plaster or in a load-bearing element. Get a structural engineer's opinion on any crack that worries you.
 
 ### What should I look for on a Turkish title deed?
 

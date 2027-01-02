@@ -1,11 +1,10 @@
 ---
-title: Checkliste Wohnungskauf - worauf du bei der Besichtigung achtest
+title: Wohnungskauf in der Türkei - Checkliste für die Besichtigung
 description: Eine praktische Checkliste für die Wohnungsbesichtigung in der Türkei, von Feuchtigkeit, Rissen und Leitungen bis zu Hausgeld, Grundbuch und Schulden.
-date: 2026-12-21
+date: 2027-01-02
 slug: checkliste-wohnungskauf
 keywords: checkliste wohnungsbesichtigung, checkliste wohnungskauf, wohnung kaufen türkei worauf achten, besichtigung wohnung türkei
 section: Grundbuch und Kauf
-draft: true
 ---
 Worauf du beim Wohnungskauf achten solltest, lässt sich in drei Bereiche teilen: den Zustand der Wohnung selbst, den Zustand des Gebäudes und seiner Verwaltung und die rechtliche Seite, also Grundbuch und mögliche Schulden. In einer halben Stunde Besichtigung siehst du nicht alles. Mit einer Checkliste vergisst du aber die wichtigsten Fragen nicht.
 
@@ -23,7 +22,7 @@ Geh möglichst bei Tageslicht und nimm dir Zeit. Licht, Geräusche und Geruch ve
 
 **Feuchtigkeit und Schimmel.** Schau dir die unteren Wandbereiche an, die Fensterlaibungen, die Wände hinter Schränken und die Decke im Bad. Frische Farbe kann manchmal einen Fleck verdecken. Muffiger Geruch ist ein Hinweis, den du notieren solltest.
 
-**Risse.** Feine Haarrisse im Putz sind etwas anderes als Risse in Trägern, Stützen oder an den Anschlüssen zur Tragkonstruktion. Siehst du einen Riss in einem tragenden Bauteil, frag einen Bauingenieur. Ein Blick reicht nie aus, um die Statik eines Gebäudes zu beurteilen.
+**Risse.** Notiere, wo du Risse siehst: im Putz, in Trägern oder Stützen oder an den Anschlüssen zur Tragkonstruktion. Ist ein Riss in einem tragenden Bauteil oder bist du unsicher, frag einen Bauingenieur. Ein Blick reicht nie aus, um die Statik eines Gebäudes zu beurteilen.
 
 **Wasserleitungen.** Dreh die Wasserhähne auf, achte auf Druck und Farbe des Wassers und darauf, wie Waschbecken und Dusche abfließen. Wasserflecken an der Decke, auch in der Wohnung darunter, sind ein Warnsignal.
 
@@ -45,21 +44,21 @@ Der Zustand von Treppenhaus, Keller und Gemeinschaftsflächen und ob der Aufzug 
 
 In der Türkei gehört das Thema Erdbeben zu jedem Wohnungskauf. Das Baujahr ist ein erster Anhaltspunkt, weil sich die Erdbebenvorschriften im Lauf der Jahre geändert haben. Über ein einzelnes Gebäude sagt es allein aber wenig. Mehr dazu liest du in [Baujahr und Erdbebensicherheit in der Türkei](../baujahr-und-erdbebensicherheit-tuerkei/).
 
-Du kannst Verkäufer oder Verwaltung nach Baugenehmigung, genehmigtem Bauplan und einer eventuell durchgeführten statischen Untersuchung fragen. Eine verlässliche Einschätzung des Gebäudes kann nur ein qualifizierter Bauingenieur geben. Auch die türkische Pflicht-Erdbebenversicherung (DASK) begegnet dir beim Grundbuchtermin; die aktuellen Regeln prüfst du am besten bei offiziellen Stellen.
+Du kannst Verkäufer oder Verwaltung nach Baugenehmigung, genehmigtem Bauplan und einer eventuell durchgeführten statischen Untersuchung fragen. Eine verlässliche Einschätzung des Gebäudes kann nur ein qualifizierter Bauingenieur geben. Frag auch, ob die türkische Pflicht-Erdbebenversicherung (DASK) besteht.
 
 ## Grundbuch und Schulden
 
 Gefällt dir die Wohnung, beginnt der Papierkram. Die wichtigsten Fragen: Welche Art von Eintrag gibt es (Wohnungseigentum, Eintrag aus der Bauphase oder Bruchteilseigentum), sind Hypothek, Pfändung oder Vermerke eingetragen, und hat das Gebäude eine Nutzungsgenehmigung?
 
-Stell sicher, dass der Verkäufer wirklich der Eigentümer ist. Handelt jemand anderes für ihn, kläre, mit welcher Vollmacht. Die Übertragung selbst findet beim Grundbuchamt statt, zuständig ist die [Generaldirektion für Grundbuch und Kataster](https://www.tkgm.gov.tr/). Verstehst du einen Eintrag nicht, frag einen Anwalt. Als ausländischer Käufer lohnt sich ein unabhängiger Anwalt in der Türkei besonders. Dieser Beitrag ist keine Rechtsberatung.
+Stell sicher, dass der Verkäufer wirklich der Eigentümer ist. Handelt jemand anderes für ihn, kläre, mit welcher Vollmacht. Lass dir die Schritte für Zahlung und Übertragung vom Grundbuchamt oder einem Anwalt bestätigen und verlass dich nicht allein auf ein privat unterschriebenes Papier. Verstehst du einen Eintrag nicht, frag einen Anwalt. Als ausländischer Käufer lohnt sich ein unabhängiger Anwalt in der Türkei besonders. Dieser Beitrag ist keine Rechtsberatung.
 
-Wenn du finanzieren willst, helfen dir an dieser Stelle die Fragen aus [kreditwürdige Immobilie in der Türkei](../kreditfaehige-immobilie-tuerkei/).
+Wenn du finanzieren willst, frag die Bank jetzt, ob sie Bedingungen an Grundbuchart oder Nutzungsgenehmigung stellt.
 
 ## Prüfliste und Renovierungsbudget in Fırsat Bul
 
 In Fırsat Bul findest du in der Analyse eines Inserats Kaufnebenkosten, eine Prüfliste und ein Renovierungsbudget an einem Ort. Wenn du die Prüfliste bei der Besichtigung öffnest und Punkt für Punkt durchgehst, vergisst du in der Aufregung nichts Wichtiges.
 
-Schätzt du die Kosten für die Mängel grob ab, siehst du vor dem Angebot die Gesamtkosten. Wie du dabei vorgehst, erklärt [Renovierungskosten planen](../renovierungskosten-planen/). Mit Fırsat Bul Pro zeigt der Risikobericht außerdem Warnungen zu Bruchteilseigentum, Bewohnbarkeitsbescheinigung, Finanzierbarkeit und auffälligen Preisen. Die Daten in der App sind statistische Schätzungen auf Basis von Inseratsdaten und keine Anlageberatung.
+Schätzt du die Kosten für die Mängel grob ab, siehst du vor dem Angebot die Gesamtkosten. Wie du dabei vorgehst, erklärt [Renovierungskosten planen](../renovierungskosten-planen/). Mit Fırsat Bul Pro zeigt der Risikobericht außerdem Warnungen zu Bruchteilseigentum, Nutzungsgenehmigung (Bewohnbarkeitsbescheinigung), Finanzierbarkeit und auffälligen Preisen. Die Daten in der App sind statistische Schätzungen auf Basis von Inseratsdaten und keine Anlageberatung.
 
 ## Kurz sortieren vor dem Angebot
 
@@ -77,7 +76,7 @@ Am hilfreichsten sind Fragen nach Hausgeld und offenen Beträgen, Heizungsart, l
 
 ### Ist ein Riss in der Wand gefährlich?
 
-Das lässt sich weder auf einem Foto noch bei einem kurzen Besuch sagen. Haarrisse im Putz sind etwas anderes als Risse in tragenden Bauteilen. Lass jeden Riss, der dich beunruhigt, von einem Bauingenieur ansehen.
+Das lässt sich weder auf einem Foto noch bei einem kurzen Besuch sagen. Ob ein Riss nur im Putz oder in einem tragenden Bauteil sitzt, lässt sich mit bloßem Auge möglicherweise nicht erkennen. Lass jeden Riss, der dich beunruhigt, von einem Bauingenieur ansehen.
 
 ### Worauf achte ich im türkischen Grundbuch?
 

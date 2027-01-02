@@ -1,11 +1,10 @@
 ---
 title: Ev fiyatını altın ve dolar cinsinden okumak - neyi gösterir
 description: Konut fiyatlarına gram altın ve dolar bazında bakmak enflasyonlu dönemde neden yaygın, nasıl hesaplanır ve bu karşılaştırmanın sınırları neler.
-date: 2026-12-21
+date: 2027-01-02
 slug: ev-fiyatini-altin-ve-dolarla-okumak
 keywords: ev fiyatı altın cinsinden, konut fiyatları dolar bazında, ev fiyatı gram altın, konut fiyatı dolar karşılığı
 section: Değerleme
-draft: true
 ---
 Ev fiyatını altın ya da dolar cinsinden okumak, liranın değerinin hızla değiştiği dönemlerde fiyatları daha sabit bir ölçüyle karşılaştırma çabasıdır. Hesabı basittir: Evin lira fiyatını, aynı gündeki bir gram altının ya da bir doların lira karşılığına bölersiniz. Ama ortaya çıkan sayı evin değerinden çok, evin altına ya da dolara göre nerede durduğunu gösterir. Bu fark, sonucu doğru okumak için önemlidir.
 
@@ -15,7 +14,7 @@ Bu yazıda bu yöntemin neden yaygın olduğunu, nasıl hesaplandığını ve ha
 
 Enflasyonun yüksek olduğu dönemlerde lira cinsinden fiyatlar hızla yükselir. Bir evin iki yıl önceki fiyatıyla bugünkü fiyatını lira olarak karşılaştırmak, gerçekte ne kadar değiştiğini anlamayı zorlaştırır. Çünkü aradaki farkın bir kısmı sadece paranın değer kaybıdır.
 
-Türkiye'de birikimini uzun süredir altın ya da döviz olarak tutan pek çok aile var. Bu yüzden birçok kişi büyük alımları, özellikle evi, kafasında altın ya da dolarla tartar. "Bu ev kaç gram altın eder" ya da "dolar bazında ucuz mu" soruları buradan doğar. Yurt dışında yaşayan ve kazancı döviz olan alıcılar için de bu bakış doğal bir başlangıç noktasıdır.
+Birikimini altın ya da döviz olarak tutan biri, büyük alımları, özellikle evi, kafasında altın ya da dolarla tartabilir. "Bu ev kaç gram altın eder" ya da "dolar bazında ucuz mu" soruları buradan doğar. Yurt dışında yaşayan ve kazancı döviz olan alıcılar için de bu bakış doğal bir başlangıç noktasıdır.
 
 ## Hesap nasıl yapılır
 
@@ -41,19 +40,19 @@ Bu karşılaştırmayı faydalı kılan şey, aynı zamanda sınırlarını da b
 
 **Geçmiş bir yön göstermez.** Bir dönemde altın cinsinden ucuzlamış görünen konutların sonra ne yapacağını bu hesap söylemez. Bu yazıda da, Fırsat Bul'da da bir fiyat tahmini yapılmaz.
 
-Enflasyondan arındırılmış bir bakış isteyenler için Türkiye İstatistik Kurumu'nun yayımladığı enflasyon verileri ve Merkez Bankası'nın konut fiyat endeksi de genel bir çerçeve sunar.
+Enflasyondan arındırılmış bir bakış isteyenler için Türkiye İstatistik Kurumu'nun yayımladığı enflasyon verileri ve Merkez Bankası'nın [konut fiyat endeksi](https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Reel+Sektor+Istatistikleri/Konut+Fiyat+Endeksi/) de genel bir çerçeve sunar.
 
 ## Fırsat Bul'da altın ve dolar karşılığı
 
 Fırsat Bul'da bir ilanın analizinde ilan fiyatı, emsal medyan değeri ve tahmini fiyat farkı tek ekranda görünür. Değeri gram altın ve dolar karşılığıyla da okuyabilirsiniz. Böylece aynı ilanı hem lira hem de alıştığınız ölçüyle görürsünüz.
 
-Ancak asıl karşılaştırma yine aynı ilçedeki benzer ilanlarla yapılır. Tahmini piyasa değeri, benzer ilanların ortanca m² fiyatından hesaplanır. Bir evin altın ya da dolar karşılığını görmek, onun bölgedeki emsallerine göre nerede durduğunu söylemez; bunun için [bir ev ilanının fiyatı adil mi](../ev-ilani-fiyati-adil-mi/) ve [ev değeri nasıl hesaplanır](../ev-degeri-nasil-hesaplanir/) yazılarına göz atabilirsiniz. Sunulan veriler ilan verilerine dayalı istatistiksel tahminlerdir; yatırım tavsiyesi değildir.
+Ancak asıl karşılaştırma yine aynı ilçedeki benzer ilanlarla yapılır. Tahmini piyasa değeri, benzer ilanların ortanca m² fiyatından hesaplanır. Bir evin altın ya da dolar karşılığını görmek, onun bölgedeki emsallerine göre nerede durduğunu söylemez; bunun için [bir ev ilanının fiyatı adil mi](../ev-ilani-fiyati-adil-mi/) ve [metrekare birim fiyatı kıyaslama](../tr-metrekare-birim-fiyat-kiyaslama/) yazılarına göz atabilirsiniz. Sunulan veriler ilan verilerine dayalı istatistiksel tahminlerdir; yatırım tavsiyesi değildir.
 
 ## Ne zaman işe yarar
 
 Altın ve dolar karşılığı, özellikle şu durumlarda faydalı bir ek bakış sunar: Birikiminizi altın ya da döviz olarak tutuyorsanız ve bir evin buna göre ne anlama geldiğini görmek istiyorsanız. Yurt dışında yaşıyor ve gelirinizi döviz olarak kazanıyorsanız. Ya da aynı evin farklı dönemlerdeki ilan fiyatlarını kabaca karşılaştırmak istiyorsanız.
 
-Alım maliyetini hesaplarken ise tapu harcı ve diğer masraflar lira üzerinden belirlenir. Bu masrafları [tapu harcı nedir](../tapu-harci-nedir/) yazısında genel hatlarıyla anlattık.
+Alım maliyetini hesaplarken tapu harcı ve diğer masrafları ayrıca ekleyin; güncel harç tutarını tapu müdürlüğüne sorun. Bu masrafları [tapu harcı nedir](../tapu-harci-nedir/) yazısında genel hatlarıyla anlattık.
 
 ## Sık sorulan sorular
 

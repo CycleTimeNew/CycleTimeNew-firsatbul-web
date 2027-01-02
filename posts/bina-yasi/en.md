@@ -1,11 +1,10 @@
 ---
 title: Building age and earthquake codes in Turkey - what age tells you
 description: How Turkey's seismic codes changed, why a building's age is only a rough signal, and who can actually assess a building before you buy a flat there.
-date: 2026-12-21
+date: 2027-01-02
 slug: building-age-and-earthquake-codes
 keywords: building age turkey earthquake, turkey earthquake building code, post-2000 buildings turkey, earthquake risk buying property turkey
 section: Risks and checks
-draft: true
 ---
 A building's age gives a rough idea of which era's earthquake rules it may have been designed under, but on its own it says nothing reliable about how the building would behave in an earthquake. Two buildings from the same year can differ greatly because of ground conditions, materials, workmanship, inspection and later alterations. Only a qualified structural engineer or an authorised body can assess a building's condition with any confidence.
 
@@ -19,13 +18,12 @@ There is a reasonable basis for this. The seismic codes were updated over time, 
 
 ## A short history of Turkey's seismic codes
 
-Turkey has had rules for buildings in earthquake zones for a long time, and they have been comprehensively revised several times. In broad terms:
+Turkey has had rules for buildings in earthquake zones for a long time, and they have been revised over the years. The two most recent codes appeared in the Official Gazette as follows:
 
-- A code that took effect in the late 1990s, usually called the "1998 code", brought more detailed rules for reinforced concrete buildings.
-- A new seismic code was published in 2007.
-- The Turkey Building Earthquake Code was published in 2018 and took effect at the start of 2019. It is used together with an updated earthquake hazard map.
+- The [regulation on buildings in earthquake zones (in Turkish)](https://www.resmigazete.gov.tr/eskiler/2007/03/20070306-3.htm) was published on 6 March 2007 and took effect the same day.
+- The [Turkey Building Earthquake Code (in Turkish)](https://www.resmigazete.gov.tr/eskiler/2018/03/20180318M1-2.htm) was published on 18 March 2018, took effect on 1 January 2019 and replaced the 2007 code.
 
-The building inspection system was also reorganised in the early 2000s. For detailed and current information, see official sources such as the [Ministry of Environment, Urbanisation and Climate Change](https://www.csb.gov.tr/).
+In 2001 Turkey also passed a [building inspection law, no. 4708 (in Turkish)](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf). For an older building, ask a structural engineer which code applied when it was built.
 
 ## Why age is only a rough signal
 
@@ -47,19 +45,19 @@ If you are seriously considering a flat, there are a few steps you can take to l
 
 Ask the seller or the building management for the building permit, the approved project and the occupancy permit. Ask whether the building has had a structural assessment or an official risk assessment. Look at the visible state of columns and beams in shared areas, the car park and the basement, but do not treat your own impression as an assessment.
 
-The soundest step is to get an opinion from an independent, qualified structural engineer. If an official risk assessment of the building is needed, it is carried out by organisations licensed by the ministry, and the process is usually started by the owners. If you are buying from abroad, arrange this through someone you trust locally or through your lawyer, rather than relying on the seller's word.
+The soundest step is to get an opinion from an independent, qualified structural engineer. For the official risk assessment, see [Law no. 6306 (in Turkish)](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6306.pdf); to find out who can carry it out and how, ask the municipality or a lawyer. If you are buying from abroad, arrange this through someone you trust locally or through your lawyer, rather than relying on the seller's word.
 
-For general information on earthquake hazard in a region, you can consult the hazard map published by [AFAD](https://www.afad.gov.tr/), Turkey's disaster management authority. The map shows regional hazard, not the condition of individual buildings.
+For general information on earthquake hazard in a region, you can consult the Turkey Earthquake Hazard Map, adopted by a decision in the [Official Gazette of 18 March 2018 (in Turkish)](https://www.resmigazete.gov.tr/eskiler/2018/03/20180318M1.htm). The map shows regional hazard, not the condition of individual buildings.
 
 ## A short note on urban transformation
 
-A law on transforming areas and buildings at risk from disasters took effect in 2012; the process is widely known in Turkey as *kentsel dönüşüm*, urban transformation. Buying a flat in a building that has been designated as risky, or that is going through this process, can have specific legal and financial consequences. Get advice from a lawyer and the relevant municipality before you decide. Nothing here is legal advice.
+A law on transforming areas and buildings at risk from disasters was published in 2012; the process is widely known in Turkey as *kentsel dönüşüm*, urban transformation. Buying a flat in a building that has been designated as risky, or that is going through this process, can have specific legal and financial consequences. Get advice from a lawyer and the relevant municipality before you decide. Nothing here is legal advice.
 
 ## The building age filter in Fırsat Bul
 
 In Fırsat Bul, your search criteria include building age alongside district, rooms and budget, so you can narrow your search to a particular construction period. The estimated market value comes from the median price per m² of similar listings in the same district; our article on [whether a listing price is fair](../is-a-listing-price-fair/) explains how to read it.
 
-The app makes no judgement at all about how a building would perform in an earthquake. The building age comes from the listing and depends on what the seller entered. The data shown are statistical estimates based on listing data, not investment advice. For other questions to ask on a viewing, see the [house buying checklist](../house-buying-checklist/), and for the occupancy permit, see [occupancy permit in Turkey](../occupancy-permit-turkey/).
+The app makes no judgement at all about how a building would perform in an earthquake. The building age comes from the listing and depends on what the seller entered. The data shown are statistical estimates based on listing data, not investment advice. For other questions to ask on a viewing, see the [house buying checklist](../house-buying-checklist/).
 
 ## Frequently asked questions
 
@@ -69,11 +67,11 @@ The construction year alone does not tell you. Buildings from after 2000 may hav
 
 ### When did Turkey's earthquake building code change?
 
-In broad terms, new codes were published in the late 1990s, in 2007 and most recently in 2018. The Turkey Building Earthquake Code took effect at the start of 2019. Check official sources for current details.
+The two most recent codes were published in 2007 and 2018. The Turkey Building Earthquake Code took effect on 1 January 2019. Check official sources for current details.
 
 ### How can I find out if a building is considered risky?
 
-Official risk assessments are carried out by organisations licensed by the ministry. Ask the seller, the building management and the municipality whether an assessment has been done, and get an independent structural engineer's opinion.
+Ask the seller, the building management and the municipality whether an official risk assessment has been done, how one works and who can carry it out. Also get an independent structural engineer's opinion.
 
 ### Does Fırsat Bul show whether a building is earthquake safe?
 

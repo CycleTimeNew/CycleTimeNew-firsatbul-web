@@ -1,11 +1,10 @@
 ---
 title: Renovierungskosten planen - Budget für eine Wohnung in der Türkei
 description: So planst du Renovierungskosten Schritt für Schritt mit Leistungsliste, vergleichbaren Angeboten und Reserve und beziehst sie in dein Kaufangebot ein.
-date: 2026-12-21
+date: 2027-01-02
 slug: renovierungskosten-planen
 keywords: renovierungskosten berechnen, renovierungsbudget planen, wohnung renovieren türkei, puffer renovierung
 section: Grundbuch und Kauf
-draft: true
 ---
 Ein solides Renovierungsbudget besteht aus drei Teilen: einer klaren Liste der Arbeiten, vergleichbaren Angeboten dafür und einer Reserve für Überraschungen. Baust du das Budget in dieser Reihenfolge auf, bekommst du eine realistischere Gesamtsumme und läufst weniger Gefahr, dass dir mitten in der Arbeit das Geld ausgeht.
 
@@ -43,19 +42,19 @@ Bist du während der Renovierung im Ausland, überleg dir, wer vor Ort den Forts
 
 Bei Renovierungen taucht fast immer etwas Unerwartetes auf. Ein altes Rohr hinter der Wand, Feuchtigkeit unter dem Boden oder ein übersehenes Elektrikproblem können das Budget belasten.
 
-Einen Teil der Summe als Reserve zurückzuhalten, ist deshalb üblich. Eine verbreitete Faustregel in Renovierungsratgebern sind 10 bis 20 Prozent der Gesamtsumme. Bei älteren Gebäuden oder umfangreichen Arbeiten kann mehr sinnvoll sein. Bleibt die Reserve übrig, ist das eine angenehme Überraschung.
+Halte deshalb einen Teil der Summe als Reserve zurück. Einen Prozentsatz, der für jedes Projekt passt, gibt es nicht: Richte dich nach dem Umfang der Arbeiten, dem Alter des Gebäudes und dem, was hinter Wänden und unter Böden auftauchen kann, und frag die Handwerker nach diesem Risiko. Bleibt die Reserve übrig, ist das eine angenehme Überraschung.
 
 ## Rechtliche und technische Grenzen
 
-Nicht jede Änderung ist frei möglich. Alles, was die Tragkonstruktion berührt, also Stützen, Träger oder tragende Wände, braucht die Einschätzung eines Bauingenieurs und kann genehmigungspflichtig sein. Unkontrollierte Eingriffe in tragende Bauteile können ernste Risiken schaffen.
+Bevor du Stützen, Träger oder tragende Wände anfasst, zieh einen Bauingenieur hinzu und frag die Gemeinde, ob eine Genehmigung nötig ist. Unkontrollierte Eingriffe in tragende Bauteile können ernste Risiken schaffen.
 
-Auch Änderungen an Fassade, Balkon oder Gemeinschaftsflächen können die Zustimmung der Gemeinde und der anderen Eigentümer im Haus erfordern. Frag bei der Gemeinde und der Hausverwaltung nach, was gilt. Dieser Beitrag ist keine Rechts- oder Bauberatung.
+Frag bei Arbeiten an Gemeinschaftsflächen, Fassade oder Balkon vorher bei der Gemeinde und der Hausverwaltung nach, welche Zustimmungen und Genehmigungen nötig sind. Dieser Beitrag ist keine Rechts- oder Bauberatung.
 
 ## Das Renovierungsbudget in Fırsat Bul
 
 In Fırsat Bul findest du in der Analyse eines Inserats Kaufnebenkosten, eine Prüfliste und ein Renovierungsbudget an einem Ort. Zu den Investoren-Tools gehören außerdem Kreditrate, Grundbuchgebühr und Steuern. So kannst du Renovierung und Kaufnebenkosten zum Preis addieren und die Gesamtkosten auf einen Blick sehen.
 
-Die Gesamtkosten zu kennen, hilft auch beim Verhandeln. Gefundene Mängel und die geschätzten Renovierungskosten kannst du nutzen, um dein Angebot zu begründen; mehr dazu in [Immobilienpreis verhandeln](../immobilienpreis-verhandeln/). Die Daten in der App sind statistische Schätzungen auf Basis von Inseratsdaten und keine Anlageberatung.
+Die Gesamtkosten zu kennen, hilft auch beim Verhandeln. Gefundene Mängel und die geschätzten Renovierungskosten kannst du nutzen, um dein Angebot zu begründen; mehr dazu in [Immobilienpreis verhandeln](../de-verhandeln-mit-vergleichswerten/). Die Daten in der App sind statistische Schätzungen auf Basis von Inseratsdaten und keine Anlageberatung.
 
 ## Das Budget während der Arbeiten halten
 
@@ -69,11 +68,11 @@ Schreib eine detaillierte Liste der Arbeiten, hol für jede Arbeit mit demselben
 
 ### Wie viel Puffer sollte ich für eine Renovierung einplanen?
 
-Eine verbreitete Faustregel sind 10 bis 20 Prozent der Gesamtsumme. Bei älteren Gebäuden und umfangreichen Arbeiten kann eine größere Reserve sinnvoll sein.
+Einen festen Prozentsatz gibt es nicht. Richte dich nach Umfang, Alter des Gebäudes und möglichen Überraschungen; bei älteren Gebäuden und umfangreichen Arbeiten kann eine größere Reserve sinnvoll sein.
 
 ### Worauf achte ich bei der Renovierung einer älteren Wohnung?
 
-Elektrik, Wasserleitungen, Feuchtigkeit und Dämmung sind meist die größten Posten. Bei allem, was die Tragkonstruktion betrifft, hol die Meinung eines Bauingenieurs ein und kläre, welche Genehmigungen nötig sind.
+Achte besonders auf Elektrik, Wasserleitungen, Feuchtigkeit und Dämmung. Bei allem, was die Tragkonstruktion betrifft, hol die Meinung eines Bauingenieurs ein und kläre, welche Genehmigungen nötig sind.
 
 ### Wie beziehe ich Renovierungskosten in mein Kaufangebot ein?
 

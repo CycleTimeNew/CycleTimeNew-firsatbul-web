@@ -1,11 +1,10 @@
 ---
 title: Renovation budget planning for buying a home in Turkey
 description: How to plan a renovation budget step by step with a scope list, comparable quotes and a reserve, and how to factor it into your offer on a home.
-date: 2026-12-21
+date: 2027-01-02
 slug: renovation-budget
 keywords: renovation budget planning, renovation cost estimate, renovating an apartment in turkey, renovation contingency
 section: Title deeds and buying
-draft: true
 ---
 A sound renovation budget has three parts: a clear list of the work to be done, comparable quotes for that work, and a reserve for surprises. Build the budget in that order and you get a more realistic total, with less risk of running out of money halfway through.
 
@@ -43,19 +42,19 @@ If you are abroad during the work, think about who will check progress on site. 
 
 Renovations almost always turn up something unexpected. An old pipe behind a wall, damp under a floor or an electrical issue nobody saw can strain the budget.
 
-Setting part of the total aside as a reserve is standard practice. A common rule of thumb in renovation guides is to keep 10 to 20 percent of the total in reserve. In older buildings or for extensive work, a larger share can make sense. If the reserve goes unused, that is a pleasant surprise.
+So set part of the total aside as a reserve. No single percentage fits every job: base it on the scope of the work, the age of the building and what may turn up behind walls and under floors, and ask the tradespeople about that risk. If the reserve goes unused, that is a pleasant surprise.
 
 ## Legal and technical limits
 
-Not every change can be made freely. Any work that touches the building's structure, such as columns, beams or load-bearing walls, needs a structural engineer's opinion and may require a permit. Uncontrolled changes to load-bearing elements can create serious risks.
+Before any work that touches columns, beams or load-bearing walls, consult a structural engineer and ask the municipality whether a permit is needed. Uncontrolled changes to load-bearing elements can create serious risks.
 
-Changes to the façade, balconies or shared areas may also need approval from the municipality and from the other owners in the building. Ask the municipality and the building management what applies. Nothing here is legal or technical advice.
+For work on shared parts, the façade or balconies, ask the municipality and the building management beforehand which consents and permits apply. Nothing here is legal or technical advice.
 
 ## The renovation budget in Fırsat Bul
 
 In Fırsat Bul, a listing's analysis brings together purchase costs, an inspection checklist and a renovation budget. The app's investor tools also cover mortgage payments, the title deed fee and taxes. You can add renovation and purchase costs to the price and see the total in one place.
 
-Knowing the total also helps when you negotiate. You can use the faults you found and the estimated renovation cost to explain your offer; we cover this in [how to negotiate a house price](../how-to-negotiate-house-price/). The data in the app are statistical estimates based on listing data, not investment advice.
+Knowing the total also helps when you negotiate. You can use the faults you found and the estimated renovation cost to explain your offer; we cover this in [how to negotiate a house price](../en-offer-checklist-from-comps/). The data in the app are statistical estimates based on listing data, not investment advice.
 
 ## Keeping to the budget during the work
 
@@ -69,11 +68,11 @@ Write a detailed list of the work, get more than one quote for each job using th
 
 ### How big should a renovation contingency be?
 
-A common rule of thumb is 10 to 20 percent of the total. For older buildings and extensive work, a larger reserve can be sensible.
+No single percentage fits every job. Base it on the scope, the age of the building and possible surprises; for older buildings and extensive work, a larger reserve can be sensible.
 
 ### What should I watch for when renovating an older flat?
 
-Wiring, plumbing, damp and insulation are usually the biggest items. For anything to do with the structure, get a structural engineer's opinion and find out which permits are needed.
+Pay particular attention to wiring, plumbing, damp and insulation. For anything to do with the structure, get a structural engineer's opinion and find out which permits are needed.
 
 ### How do I factor renovation costs into an offer?
 
