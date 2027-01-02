@@ -2,6 +2,7 @@
 title: Buying property in Turkey as a foreigner - the steps explained
 description: Eligible nationalities, restricted zones, tax number, appraisal report and title deed transfer. A plain guide for foreigners buying a home in Turkey.
 date: 2026-12-21
+updated: 2027-01-02
 slug: buying-property-in-turkey-as-a-foreigner
 keywords: buying property in turkey as a foreigner, turkey real estate, can foreigners buy property in turkey, appraisal report turkey, turkish title deed
 section: Title deeds and buying
@@ -40,7 +41,7 @@ That is why we give no figure here. If citizenship is part of your plan, get the
 
 Buyers from abroad often do not know a neighbourhood well enough to tell whether a price is high or low for the area. Comparing a listing with similar homes in the same district is the most solid way to find out. Our guide on [how to estimate a home's value](../how-to-estimate-home-value/) shows the method step by step, including the gross and net areas you will see in Turkish listings.
 
-Fırsat Bul, an iPhone app, does this comparison for you. It compares a listing with similar listings in the same district and estimates the market value from the median price per m² of those listings. It also shows the value in grams of gold and US dollars, which many foreign buyers find easier to read than Turkish lira. Its risk report gives warnings for shared title deeds, occupancy permits, mortgage eligibility and unusual prices. The data are statistical estimates based on listing data, not investment advice.
+Fırsat Bul, an iPhone and Android app, does this comparison for you. It compares a listing with similar listings in the same district and estimates the market value from the median price per m² of those listings. It also shows the value in grams of gold and US dollars, which many foreign buyers find easier to read than Turkish lira. Its risk report gives warnings for shared title deeds, occupancy permits, mortgage eligibility and unusual prices. The data are statistical estimates based on listing data, not investment advice.
 
 ## Buying from a distance
 

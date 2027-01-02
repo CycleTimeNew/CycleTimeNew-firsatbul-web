@@ -6,6 +6,7 @@ slug: us-mortgage-points-explained
 keywords: mortgage points, discount points, buying down interest rate, mortgage points break even, are mortgage points deductible
 category: mortgage-and-financing
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A mortgage point is an upfront fee equal to 1 percent of the loan, paid to get a lower interest rate. Points pay off only if you keep the loan past the break-even month, which is the cost divided by the monthly savings.** In the example below that takes about five years, long enough for a move or a refinance to wipe out the benefit.

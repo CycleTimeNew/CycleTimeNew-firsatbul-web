@@ -7,6 +7,7 @@ slug: ca-mortgage-stress-test
 category: mortgages-and-financing
 country: CA
 keywords: mortgage stress test, mortgage stress test canada, minimum qualifying rate, osfi stress test, gds tds ratio
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **To pass Canada's mortgage stress test you must qualify at the higher of 5.25% or your contract rate plus 2 percentage points.** You still pay the contract rate. The higher number is only used to check whether your income could carry the loan, and it was unchanged at the end of December 2026.

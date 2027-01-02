@@ -6,6 +6,7 @@ slug: gb-lease-extension-guide
 category: tenure-and-legal
 country: GB
 keywords: lease extension, lease extension cost, marriage value, section 42 notice, 990 year lease extension
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A qualifying flat owner in England or Wales can add 90 years to the lease and cut the ground rent to zero by paying the landlord a premium.** If 80 years or less remain, the premium also includes half of the "marriage value", which can raise it sharply. The promised 990-year extensions and the end of marriage value were passed by Parliament in 2024 but were still not in force when we checked on 30 December 2026.

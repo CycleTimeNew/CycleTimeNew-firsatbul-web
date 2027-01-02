@@ -2,10 +2,12 @@
 title: Stadtteil-Scorecard: Mikrolage vergleichen, bevor der Preis entscheidet
 description: Zwei Lagen mit denselben zehn Fragen bewerten: Wegzeit, Lärm, Hochwasser, Neubau und Wiederverkauf. Der Stadtmedian ist dafür zu grob.
 date: 2026-12-21
+updated: 2027-01-02
 slug: de-stadtteil-scorecard-mikrolage
 category: lage
 country: DE
 trend_keyword: stadtteil vergleichen
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Eine Stadtteil-Scorecard stellt zwei Lagen dieselben zehn Fragen, vergibt Punkte von 1 bis 5 und liest die Summe neben dem Quadratmeterpreis.** Der Median eines Bezirks ist richtig und trotzdem blind für die Straße. Eine Bahnstation, die auf der Karte acht Gehminuten entfernt ist, kann im Nieselregen fünfzehn sein. Ein Kran zwei Blocks weiter ist kein Gefühl, er ist künftiges Angebot.
@@ -56,7 +58,7 @@ Schulen notieren Sie als Weg und als Frage, ob ein Platz realistisch ist, wenn K
 
 Was die Karte ablehnt: Herkunft der Nachbarschaft, das Wort „kommt noch“, ein Ersatz für Grundbuch, Energieausweis oder Versicherung. Sie hindert Sie nur daran, den Median der ganzen Stadt für eine einzelne Haustür zu halten.
 
-[Fırsat Bul](/de/#firsat) vergleicht das Inserat mit ähnlichen Angeboten im selben Bezirk. Die Scorecard erklärt, warum eine Haustür in diesem Bezirk vom Median abweichen darf. Links der Abstand, rechts die Summe. Widersprechen sie sich, gehen Sie noch einmal hin, bevor Sie bieten.
+Vergleichen Sie das Inserat mit ähnlichen Angeboten im selben Bezirk. Die Scorecard erklärt, warum eine Haustür in diesem Bezirk vom Median abweichen darf. Links der Abstand, rechts die Summe. Widersprechen sie sich, gehen Sie noch einmal hin, bevor Sie bieten.
 
 ## Häufig gestellte Fragen
 

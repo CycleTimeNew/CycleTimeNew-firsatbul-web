@@ -7,6 +7,7 @@ slug: gb-home-report-scotland
 category: buying-and-deal-analysis
 country: GB
 keywords: home report scotland, home report, single survey, offers over, home report cost
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A Home Report is the pack a seller in Scotland must have ready before most homes go on the market: a single survey with a valuation, an energy report and a property questionnaire.** The seller arranges and normally pays for it. It has to be recent on the day the home is first marketed, with nothing in it older than 12 weeks, but it has no fixed expiry date after that.

@@ -2,10 +2,12 @@
 title: Haus kaufen: Checkliste für Besichtigung, Prüfung und Finanzierung
 description: Eine Checkliste für den Hauskauf in Deutschland: Besichtigung, Bausubstanz, Energieausweis, Grundstück, Unterlagen, Finanzierung und Nebenkosten im Überblick.
 date: 2026-12-20
+updated: 2027-01-02
 slug: de-haus-kaufen-checkliste
 category: kaufprozess
 country: DE
 trend_keyword: haus kaufen
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Ein Haus zu kaufen ist eine langfristige Entscheidung, bei der Käufer neben Preis und Lage auch Bausubstanz, Grundstück, energetischen Zustand und laufende Kosten sorgfältig prüfen sollten.** Eine Checkliste hilft, wichtige Aspekte systematisch zu bewerten.
@@ -35,7 +37,7 @@ Ermitteln Sie Eigenkapital, mögliche Kreditkonditionen und monatliche Belastung
 
 ## Wie lässt sich der Kaufpreis bewerten?
 
-Vergleichen Sie ähnliche Häuser in der Umgebung. Fırsat Bul vergleicht Inserate mit ähnlichen Angeboten in derselben Gegend und hebt solche hervor, die unter dem typischen Niveau liegen.
+Vergleichen Sie den Preis mit dem ähnlicher Häuser in der Umgebung.
 
 Auch der [Notartermin](/de/blog/de-notartermin-beim-immobilienkauf/) ist ein wichtiger Schritt im Kaufprozess.
 

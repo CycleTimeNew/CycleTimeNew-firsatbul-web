@@ -2,6 +2,7 @@
 title: Title deed fee in Turkey - how it works and who pays it
 description: How the Turkish title deed fee (tapu harcı) is calculated, what the declared value and the property tax value mean, and which other costs to plan for.
 date: 2026-12-21
+updated: 2027-01-02
 slug: title-deed-fee-turkey
 keywords: title deed tax turkey, title deed fee turkey, property purchase costs turkey, tapu harci, buying costs turkey
 section: Title deeds and buying
@@ -52,7 +53,7 @@ Which of these apply to you, and how much they come to, is worth finding out bef
 
 ## Seeing the whole budget before you offer
 
-Knowing your total cost before you make an offer lets you negotiate calmly. Fırsat Bul, an iPhone app for homes in Turkey, includes investor tools for mortgage payments, title deed fee and taxes, and a renovation budget. You can look at a listing's asking price next to its comparable median value and estimate the purchase costs in the same place.
+Knowing your total cost before you make an offer lets you negotiate calmly. Fırsat Bul, an iPhone and Android app for homes in Turkey, includes investor tools for mortgage payments, title deed fee and taxes, and a renovation budget. You can look at a listing's asking price next to its comparable median value and estimate the purchase costs in the same place.
 
 The figures in the app are statistical estimates for information only. They are not investment, legal or tax advice. For exact amounts, ask the land registry, your bank and, where needed, a tax adviser.
 

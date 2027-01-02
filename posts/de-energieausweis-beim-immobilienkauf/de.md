@@ -2,10 +2,12 @@
 title: Energieausweis beim Immobilienkauf: Was Käufer wissen sollten
 description: Erfahren Sie, was ein Energieausweis aussagt, welche Arten es gibt, warum er beim Immobilienkauf wichtig ist und wie Kennwerte Kaufentscheidungen beeinflussen.
 date: 2026-12-20
+updated: 2027-01-02
 slug: de-energieausweis-beim-immobilienkauf
 category: gebaeude-und-zustand
 country: DE
 trend_keyword: energieausweis immobilienkauf
+cta_note: Laut den Store-Seiten der App decken die Inserate, Preise und Bezirke die Türkei ab.
 ---
 
 **Der Energieausweis ist ein Dokument, das die energetische Qualität eines Gebäudes beschreibt und Käufern sowie Mietern hilft, den Energiebedarf oder Energieverbrauch einzuschätzen.** Bei Verkauf oder Vermietung muss er Interessenten in der Regel vorgelegt werden.
@@ -34,7 +36,7 @@ Energieausweise sind in der Regel für einen bestimmten Zeitraum gültig. Prüfe
 
 Die Energieeffizienz kann die Nachfrage und den Wert beeinflussen, insbesondere bei steigenden Energiekosten. Siehe unseren Beitrag zur [Entwicklung der Immobilienpreise](/de/blog/de-immobilienpreise-entwicklung-verstehen/).
 
-Fırsat Bul vergleicht Inserate mit ähnlichen Angeboten in derselben Gegend und hebt solche hervor, die unter dem typischen Niveau liegen. Der Energieausweis ergänzt diese Einschätzung um Informationen zum Gebäudezustand.
+Ähnliche Angebote in derselben Gegend helfen, einen Preis einzuordnen. Der Energieausweis ergänzt diese Einschätzung um Informationen zum Gebäudezustand.
 
 Siehe auch unsere [Checkliste für den Hauskauf](/de/blog/de-haus-kaufen-checkliste/).
 
