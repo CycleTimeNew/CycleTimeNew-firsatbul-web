@@ -22,6 +22,8 @@
 
 /* Post */
 .post-date { font-size: 14px; letter-spacing: -0.224px; color: var(--ink-48); margin-bottom: 12px; }
+.post-byline { font-size: 14px; letter-spacing: -0.224px; color: var(--ink-48); margin: 0 0 12px; }
+.post-byline a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .post-section { color: var(--primary); font-weight: 600; }
 .post-head h1 { font-size: 40px; font-weight: 600; line-height: 1.1; letter-spacing: -0.28px; }
 .post-lead { font-size: 24px; font-weight: 300; line-height: 1.5; color: var(--ink-80); margin-top: 20px; padding-bottom: 32px; border-bottom: 1px solid var(--hairline); }

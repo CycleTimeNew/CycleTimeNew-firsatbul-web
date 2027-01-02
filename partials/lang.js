@@ -42,5 +42,6 @@
     if (!pick && ok(spoken[0])) pick = spoken[0];
     for (var j = 0; j < browser.length && !pick; j++) if (ok(browser[j])) pick = browser[j];
   }
-  if (pick && pick !== "en") location.replace(pick + "/" + location.hash);
+  // The root URL is the English home and an hreflang target, so it is not rewritten here.
+  if (ok(chosen) && chosen !== "en") location.replace(chosen + "/" + location.hash);
 })();
