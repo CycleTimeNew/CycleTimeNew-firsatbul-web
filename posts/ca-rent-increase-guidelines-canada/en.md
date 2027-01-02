@@ -2,11 +2,12 @@
 title: Rent Increase Guidelines in Canada: How Rules Differ by Province
 description: Understand how rent increase guidelines work in Canada, why rules differ between provinces such as Ontario, BC and Quebec, and what notice requirements apply.
 date: 2026-12-20
-updated: 2027-01-01
+updated: 2027-01-02
 slug: ca-rent-increase-guidelines-canada
 category: renting-and-tenant-rules
 country: CA
 trend_keyword: rent increase guideline
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Rent increase guidelines are limits or frameworks set by some provinces that determine how much and how often landlords can raise rent for many residential tenancies.** Rules vary significantly across Canada, and some provinces do not set a fixed annual guideline.
@@ -36,7 +37,7 @@ Landlords generally must provide written notice within a required timeframe, oft
 
 Rising rents can influence decisions about renting versus buying. Comparing the cost of renting with the cost of owning, including mortgage payments, property taxes and maintenance, can help. Our guide to [comparing houses for sale across Canadian cities](/blog/ca-comparing-houses-for-sale-canadian-cities/) offers tips for evaluating purchase options.
 
-Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, which can help prospective buyers assess value.
+Comparing a listing with similar properties in the same area can help prospective buyers assess value.
 
 For investors, rental income and costs matter; see our article on [condo fees](/blog/ca-condo-fees-what-do-they-cover/).
 

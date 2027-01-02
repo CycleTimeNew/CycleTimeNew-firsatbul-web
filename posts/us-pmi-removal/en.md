@@ -7,6 +7,7 @@ slug: us-pmi-removal
 keywords: pmi removal, how to remove pmi, cancel private mortgage insurance, homeowners protection act, fha mip removal
 category: mortgage-and-financing
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **On most conventional US home loans you can ask in writing to cancel PMI when the balance reaches 80 percent of the home's original value, and the servicer must end it when the balance is scheduled to reach 78 percent, provided you are current.** A rise in your home's value may get you there sooner, but that route follows the loan owner's rules, not the federal statute.

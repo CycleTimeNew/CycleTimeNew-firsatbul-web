@@ -2,11 +2,12 @@
 title: Stamp Duty in Australia Explained: How It Differs by State and Territory
 description: Understand how stamp duty works in Australia, why rates and concessions differ between states and territories, and how to budget for transfer duty when buying.
 date: 2026-12-20
-updated: 2027-01-01
+updated: 2027-01-02
 slug: au-stamp-duty-explained-by-state
 category: taxes-and-buying-costs
 country: AU
 trend_keyword: stamp duty
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Stamp duty, also called transfer duty in some states, is a state or territory tax paid by the buyer when property is purchased in Australia.** Each state and territory sets its own rates, thresholds and concessions, so the amount due depends on where the property is located, the purchase price and the buyer's circumstances.
@@ -39,7 +40,7 @@ Payment deadlines vary by jurisdiction and contract terms. In many cases, duty i
 
 In addition to stamp duty, buyers should budget for conveyancing fees, building and pest inspections, loan fees, lender's mortgage insurance if applicable and moving costs. See our overview of [the costs of buying a home in Australia](/blog/au-costs-of-buying-a-home-australia/).
 
-When choosing a property, comparing it with similar homes nearby helps assess whether the price is fair. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+When choosing a property, comparing it with similar homes nearby helps assess whether the price is fair.
 
 **How can buyers estimate stamp duty early?**
 

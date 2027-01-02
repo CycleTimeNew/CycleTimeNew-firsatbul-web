@@ -2,10 +2,12 @@
 title: House Survey Types Explained: Which Level of Survey Do You Need?
 description: Understand the main types of house survey in the UK, from condition reports to building surveys, and how findings can influence negotiations, repairs and mortgages.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-house-survey-types-explained
 category: surveys-and-condition
 country: GB
 trend_keyword: house survey
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A house survey is an inspection of a property's condition carried out by a qualified surveyor, helping buyers understand defects, risks and potential repair costs before completing a purchase.** Surveys vary in detail, from basic condition reports to comprehensive building surveys.
@@ -36,7 +38,7 @@ Mortgage valuations are different from surveys. A valuation is for the lender an
 
 A property priced below similar homes nearby may have condition issues. Survey findings help explain price differences and estimate repair costs. Our guide to [sold house prices](/blog/gb-sold-house-prices-how-to-check-comparables/) explains how to compare values.
 
-Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, while surveys reveal the condition behind the price.
+Comparing a listing with similar properties in the same area puts its price in context, while surveys reveal the condition behind the price.
 
 Also consider buying costs; see our overview of [the cost of buying a house in the UK](/blog/gb-cost-of-buying-a-house-uk/).
 

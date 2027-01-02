@@ -5,6 +5,7 @@ date: 2027-01-01
 slug: us-heloc-vs-home-equity-loan
 category: mortgage-and-financing
 country: US
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 keywords: heloc vs home equity loan, home equity line of credit, home equity loan, heloc pros and cons, heloc draw period
 ---
 
@@ -72,13 +73,13 @@ The CFPB gives this example, written for a refinance but counted the same way: i
 
 For a HELOC, the right covers [opening the plan and raising the limit](https://www.law.cornell.edu/cfr/text/12/1026.15). It does not come back each time you draw within the limit. The rules are written for a main home, so do not count on them for a second home or rental.
 
-The federal rule has other limits. It does not cover a loan used to buy the home or to build it in the first place, or credit from a state agency. If the same lender refinances a loan it already holds on your home, the right covers only the new money. You can also give the right up, in a signed and dated statement, if you need the money for a genuine personal financial emergency.
+The federal rule has other limits. It does not cover a loan used to buy the home or to build it in the first place, or credit from a state agency. For a loan, if the same lender refinances one it already holds on your home, the right [covers only the new money](https://www.law.cornell.edu/cfr/text/12/1026.23). You can also give the right up, in a signed and dated statement, if you need the money for a genuine personal financial emergency.
 
 All of this is federal. State law can add limits or rights, and this page does not cover them. Ask the lender or a housing counselor which rules apply in your state.
 
 ## Is the interest deductible?
 
-Only if the money went into the home that secures the loan. The [IRS](https://www.irs.gov/publications/p936) says interest on home equity loans and lines is deductible when the funds are used to buy, build or substantially improve that home, and other limits are met. Use it for a personal car or a card balance and the interest is not deductible as home mortgage interest, whatever the loan is called.
+Only to the extent the money went into the home that secures the loan. The [IRS](https://www.irs.gov/publications/p936) says interest on home equity loans and lines is deductible when the funds are used to buy, build or substantially improve that home, and other limits are met. Use it for a personal car or a card balance and the interest is not deductible as home mortgage interest, whatever the loan is called.
 
 The 2025 edition and the [draft 2026 edition](https://www.irs.gov/pub/irs-dft/p936--dft.pdf) give the same limits. They apply to the total of the loans used to buy, build or improve your main home and a second home, not to each loan. For debt taken on after December 15, 2017 the limit is $750,000, or $375,000 if married filing separately. Older debt has a higher limit, and under [the statute](https://www.law.cornell.edu/uscode/text/26/163) it reduces the room left for a new loan.
 
@@ -93,7 +94,7 @@ Ask each lender for these in writing:
 - The index and margin, and the highest rate the plan allows.
 - For a loan: whether the rate is fixed or adjustable, and any prepayment penalty.
 
-Then compare the loan with a cash-out refinance. Refinancing replaces your whole mortgage, so you would lose your current rate, low or high. Our page on [30-year mortgage rates](/blog/us-mortgage-rates-30-year-fixed-explained/) explains what moves those rates, and the one on [debt-to-income ratio](/blog/us-debt-to-income-ratio-mortgage/) shows how a new payment affects what you can borrow. If you still pay mortgage insurance, note that a servicer may ask for proof that there is no second lien before [removing PMI](/blog/us-pmi-removal/).
+Then compare the loan with a cash-out refinance. Refinancing replaces your whole mortgage, so you would lose your current rate, low or high. Our page on [30-year mortgage rates](/blog/us-mortgage-rates-30-year-fixed-explained/) explains what moves those rates, and the one on [debt-to-income ratio](/blog/us-debt-to-income-ratio-mortgage/) shows how a new payment affects what you can borrow. If you still pay mortgage insurance, note that a servicer may ask for proof that there is no second lien when you ask to [cancel PMI](/blog/us-pmi-removal/) early.
 
 ## Questions to answer first
 

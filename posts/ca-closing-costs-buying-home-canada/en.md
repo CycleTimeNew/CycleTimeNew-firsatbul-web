@@ -2,10 +2,12 @@
 title: Closing Costs When Buying a Home in Canada: What to Expect
 description: Plan for closing costs when buying a home in Canada, including land transfer taxes, legal fees, title insurance, adjustments and inspections, and how to budget.
 date: 2026-12-20
+updated: 2027-01-02
 slug: ca-closing-costs-buying-home-canada
 category: taxes-and-closing-costs
 country: CA
 trend_keyword: closing costs canada
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Closing costs are the expenses paid to complete a home purchase in Canada, in addition to the down payment, and commonly include land transfer taxes, legal fees, title insurance and adjustments.** They vary by province, municipality and property.
@@ -39,7 +41,7 @@ Some provinces and cities offer land transfer tax refunds for eligible first-tim
 
 Ask your lawyer for an estimate of closing costs. Keep funds available and confirm how payments will be made. Review the statement of adjustments carefully.
 
-When choosing a home, comparing it with similar properties nearby helps assess value. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+When choosing a home, comparing it with similar properties nearby helps assess value.
 
 A [home inspection](/blog/ca-home-inspection-before-buying-canada/) is another cost worth considering before finalizing a purchase.
 

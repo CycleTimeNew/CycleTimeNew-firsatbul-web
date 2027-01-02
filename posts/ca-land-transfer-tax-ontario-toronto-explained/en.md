@@ -2,10 +2,12 @@
 title: Land Transfer Tax in Ontario and Toronto: What Home Buyers Should Know
 description: Understand how land transfer tax works in Ontario and Toronto, how it is calculated in brackets, which rebates may apply to first-time buyers and how to budget.
 date: 2026-12-20
+updated: 2027-01-02
 slug: ca-land-transfer-tax-ontario-toronto-explained
 category: taxes-and-closing-costs
 country: CA
 trend_keyword: land transfer tax ontario
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Land transfer tax is a provincial tax paid by the buyer when property ownership is transferred, and in Toronto an additional municipal land transfer tax applies on top of the provincial amount.** It is one of the largest closing costs for many home buyers in Ontario.
@@ -39,7 +41,7 @@ Land transfer tax is usually paid on closing through the buyer's real estate law
 
 Closing costs in Canada can also include legal fees, title insurance, adjustments for property taxes and utilities, and home inspection costs. Planning for all of these helps buyers avoid surprises. See our overview of [closing costs when buying a home in Canada](/blog/ca-closing-costs-buying-home-canada/).
 
-When comparing homes, it also helps to know whether a listing is priced fairly. Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, which can support budgeting and negotiation.
+When comparing homes, it also helps to know whether a listing is priced fairly. Checking it against similar properties in the same area can support budgeting and negotiation.
 
 **What should buyers know about timing and paperwork?**
 
