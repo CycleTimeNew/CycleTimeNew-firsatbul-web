@@ -224,8 +224,8 @@ def check_post(rel, text, graph, post):
     if post.get("keywords") and posting.get("keywords") != ", ".join(post["keywords"]):
         fail(f"{rel}: keywords do not match the post")
     author = posting.get("author") or {}
-    if author.get("@type") != "Organization" or author.get("@id") != ORG or author.get("name") not in visible(text):
-        fail(f"{rel}: author is not the publisher shown on the page")
+    if author.get("name") != "Fatih Selim Dörtkol" or "Fatih Selim Dörtkol" not in visible(text):
+        fail(f"{rel}: author is not the person shown on the page")
     pub = posting.get("publisher") or {}
     if pub.get("name") != BRAND or pub.get("@id") != ORG or not isinstance(pub.get("logo"), dict):
         fail(f"{rel}: publisher is not {BRAND} with a logo")

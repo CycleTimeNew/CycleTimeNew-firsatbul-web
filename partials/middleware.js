@@ -53,8 +53,5 @@ export default function middleware(request) {
   if (!pick && BUILT.includes(spoken[0])) pick = spoken[0];
   if (!pick) pick = browser.find((l) => BUILT.includes(l)) || "en";
 
-  if (pick === "en") return; // serve the root page, which is English
-  const url = new URL(request.url);
-  url.pathname = `/${pick}/`;
-  return Response.redirect(url, 307);
+  return; // English root stays a 200; hreflang points at this URL
 }

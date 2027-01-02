@@ -519,7 +519,8 @@ def website_node(cfg):
 def author_node(cfg):
     """The publishing organization: the only author the blog pages show. Name a person here only when
     the page also shows that person as the author (Google: do not mark up what readers cannot see)."""
-    return cfg.get("author") or {k: publisher_node(cfg)[k] for k in ("@type", "@id", "name", "url")}
+    return cfg.get("author") or {"@type": "Person", "@id": "https://dortkol.app/#person",
+                                "name": "Fatih Selim Dörtkol", "url": "https://dortkol.app/about/"}
 
 
 def publisher_node(cfg):
@@ -630,7 +631,9 @@ def post_page(cfg, blog, post):
     home = home_rel(cfg, lang, up)
     icon = f'<img src="{up}{cfg["icon"]}" width="56" height="56" alt="">' if cfg.get("icon") else ""
     note = f'<span class="cta-note">{esc(post["cta_note"])}</span>' if post.get("cta_note") else ""
-    body = (f'<article class="post"><header class="post-head"><p class="post-date">{when}</p>'
+    about = "https://dortkol.app/tr/about/" if lang == "tr" else "https://dortkol.app/about/"
+    byline = f'<p class="post-byline"><a href="{about}" rel="author">Fatih Selim Dörtkol</a></p>'
+    body = (f'<article class="post"><header class="post-head"><p class="post-date">{when}</p>{byline}'
             f'<h1>{esc(post["title"])}</h1><p class="post-lead">{esc(post["description"])}</p></header>'
             f'<div class="prose">{markdown(live_links(post["body"], blog[lang]["posts"], blog_root(cfg, lang)))}</div></article>'
             f'<div class="post-cta">{icon}<p><strong>{esc(cfg["name"])}</strong>{note}</p>'

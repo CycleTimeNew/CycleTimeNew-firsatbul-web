@@ -13,6 +13,7 @@ import html, json, os, shutil, sys
 import blog
 import share
 import seo
+import howto
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ROOT)
@@ -121,16 +122,43 @@ GUIDES = [
 ]
 
 
-def guides():
+def guides(lang):
+    if lang == "tr":
+        items = [
+            ("/tr/nasil/ilan-piyasa-degeri/", "Bir ilanın tahmini piyasa değerini okumak"),
+            ("/tr/nasil/firsat-ara/", "Kriterle fırsat aramak"),
+            ("/tr/nasil/firsat-kartlari/", "Fırsat kartlarıyla elemek ve kaydetmek"),
+            ("/tr/blog/ev-ilani-fiyati-adil-mi/", "Ev ilanı fiyatı adil mi?"),
+            ("/tr/blog/tr-metrekare-birim-fiyat-kiyaslama/", "Metrekare fiyatı"),
+            ("/tr/blog/tr-firsat-alarmi-filtreleri/", "Fırsat alarmı filtreleri"),
+        ]
+        lis = "".join(f'<li><a href="{href}">{esc(text)}</a></li>' for href, text in items)
+        return f'<section class="tile tile-parchment" id="guides"><h2>Nasıl yapılır ve blog</h2><ul class="guide-list">{lis}</ul><p class="guide-all"><a href="/tr/blog/">Tüm yazılar</a></p></section>\n'
+    if lang != DEFAULT:
+        return ""
     items = "".join(f'<li><a href="/blog/{slug}/">{esc(text)}</a></li>' for slug, text in GUIDES)
+    extra = "".join(f'<li><a href="/how-to/{slug}/">{esc(text)}</a></li>' for slug, text in (
+        ("read-a-listing-estimate", "Read a listing’s estimated market value"),
+        ("search-for-deals", "Search deals with district and budget filters"),
+        ("deal-cards", "Sort deals with the card stack"),
+    ))
     return f"""<section class="tile tile-parchment" id="guides">
   <h2>From the blog: editorial guides</h2>
   <p class="tagline center">General articles about buying a home in different countries. They may mention Fırsat Bul. Its store pages say its listings, prices and districts cover Türkiye.</p>
-  <ul class="guide-list">{items}</ul>
+  <ul class="guide-list">{extra}{items}</ul>
   <p class="guide-all"><a href="/blog/">All guides</a></p>
 </section>
 
 """
+
+
+def page_meta(lang):
+    about = "https://dortkol.app/tr/about/" if lang == "tr" else "https://dortkol.app/about/"
+    if lang == "tr":
+        label = 'Yayımlanma <time datetime="2026-12-11">11 Aralık 2026</time> · Güncelleme <time datetime="2027-01-02">2 Ocak 2027</time>'
+    else:
+        label = 'Published <time datetime="2026-12-11">11 December 2026</time> · Updated <time datetime="2027-01-02">2 January 2027</time>'
+    return f'<p class="page-meta">{label} · <a href="{about}" rel="author">Fatih Selim Dörtkol</a></p>\n'
 
 
 def esc(s):
@@ -362,7 +390,7 @@ def page(lang, t):
   <div class="faq">{faq}</div>
 </section>
 
-{guides() if lang == DEFAULT else ""}<section class="tile tile-black" id="indir">
+{guides(lang)}{page_meta(lang)}<section class="tile tile-black" id="indir">
   <img src="{icon}" width="96" height="96" alt="" class="app-icon app-icon-dark">
   <h2 class="hero-size" data-reveal>{rich(t["download"]["h"])}</h2>
   <p class="lead">{esc(t["download"]["lead"])}</p>
@@ -460,6 +488,7 @@ def main():
     share.build(site, SITE_URL, texts, RTL)
     blog.build(cfg, built)
     seo.build_videos(cfg, built)
+    howto.build(site)
 
 
 if __name__ == "__main__":
