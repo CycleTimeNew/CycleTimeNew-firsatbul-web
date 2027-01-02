@@ -90,7 +90,8 @@
    "us-escrow-shortage": "What a higher tax bill does to the mortgage payment."
   },
   "us-pmi-removal": {
-   "us-debt-to-income-ratio-mortgage": "PMI counts in the ratio lenders use."
+   "us-debt-to-income-ratio-mortgage": "PMI counts in the ratio lenders use.",
+   "us-heloc-vs-home-equity-loan": "Another thing owners do once they have equity."
   },
   "gb-cost-of-buying-a-house-uk": {
    "gb-council-tax-bands-explained": "A yearly cost that depends on the home's band."
@@ -101,6 +102,12 @@
   },
   "gb-sold-house-prices-how-to-check-comparables": {
    "gb-council-tax-bands-explained": "Comparing bands in the same street."
+  },
+  "us-debt-to-income-ratio-mortgage": {
+   "us-heloc-vs-home-equity-loan": "Two loans that add a second monthly payment."
+  },
+  "us-mortgage-rates-30-year-fixed-explained": {
+   "us-heloc-vs-home-equity-loan": "Borrowing more without replacing your first mortgage."
   }
  },
  "de": {
