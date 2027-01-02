@@ -22,7 +22,7 @@ Gezmeye mümkünse gündüz gidin ve aceleye getirmeyin. Işık, ses ve koku ço
 
 **Nem ve küf.** Duvar diplerine, pencere kenarlarına, dolap arkalarına ve banyo tavanına bakın. Taze boya, bazen altındaki lekeyi örtmek için yapılmış olabilir. Rutubet kokusu da önemli bir işarettir.
 
-**Çatlaklar.** Gördüğünüz çatlakların yerini not edin: sıvada mı, kirişte, kolonda ya da duvar birleşim yerlerinde mi? Taşıyıcı elemanlarda bir çatlak görürseniz bunu mutlaka bir inşaat mühendisine danışın. Gözle yapılan bir kontrol, binanın taşıyıcı sistemi hakkında karar vermeye yetmez.
+**Çatlaklar.** Gördüğünüz çatlakların yerini not edin: sıvada mı, kirişte, kolonda ya da duvar birleşim yerlerinde mi? Taşıyıcı elemanda bir çatlak görürseniz ya da emin olamazsanız mutlaka bir inşaat mühendisine danışın. Gözle yapılan bir kontrol, binanın taşıyıcı sistemi hakkında karar vermeye yetmez.
 
 **Tesisat.** Muslukları açın, suyun basıncına ve rengine bakın. Lavabo ve duş giderlerinin nasıl aktığını gözleyin. Tavanda ya da alt kattaki komşunun tavanında su lekesi varsa sorun.
 

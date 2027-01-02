@@ -22,7 +22,7 @@ Geh möglichst bei Tageslicht und nimm dir Zeit. Licht, Geräusche und Geruch ve
 
 **Feuchtigkeit und Schimmel.** Schau dir die unteren Wandbereiche an, die Fensterlaibungen, die Wände hinter Schränken und die Decke im Bad. Frische Farbe kann manchmal einen Fleck verdecken. Muffiger Geruch ist ein Hinweis, den du notieren solltest.
 
-**Risse.** Notiere, wo du Risse siehst: im Putz, in Trägern oder Stützen oder an den Anschlüssen zur Tragkonstruktion. Siehst du einen Riss in einem tragenden Bauteil, frag einen Bauingenieur. Ein Blick reicht nie aus, um die Statik eines Gebäudes zu beurteilen.
+**Risse.** Notiere, wo du Risse siehst: im Putz, in Trägern oder Stützen oder an den Anschlüssen zur Tragkonstruktion. Ist ein Riss in einem tragenden Bauteil oder bist du unsicher, frag einen Bauingenieur. Ein Blick reicht nie aus, um die Statik eines Gebäudes zu beurteilen.
 
 **Wasserleitungen.** Dreh die Wasserhähne auf, achte auf Druck und Farbe des Wassers und darauf, wie Waschbecken und Dusche abfließen. Wasserflecken an der Decke, auch in der Wohnung darunter, sind ein Warnsignal.
 
@@ -76,7 +76,7 @@ Am hilfreichsten sind Fragen nach Hausgeld und offenen Beträgen, Heizungsart, l
 
 ### Ist ein Riss in der Wand gefährlich?
 
-Das lässt sich weder auf einem Foto noch bei einem kurzen Besuch sagen. Ob ein Riss nur im Putz oder in einem tragenden Bauteil sitzt, lässt sich mit bloßem Auge oft nicht erkennen. Lass jeden Riss, der dich beunruhigt, von einem Bauingenieur ansehen.
+Das lässt sich weder auf einem Foto noch bei einem kurzen Besuch sagen. Ob ein Riss nur im Putz oder in einem tragenden Bauteil sitzt, lässt sich mit bloßem Auge möglicherweise nicht erkennen. Lass jeden Riss, der dich beunruhigt, von einem Bauingenieur ansehen.
 
 ### Worauf achte ich im türkischen Grundbuch?
 

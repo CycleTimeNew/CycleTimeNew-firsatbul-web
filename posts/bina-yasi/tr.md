@@ -27,7 +27,7 @@ Bunun yanında 2001'de [4708 sayılı Yapı Denetimi Hakkında Kanun](https://ww
 
 ## Bina yaşı neden sadece kaba bir işarettir
 
-Bir binanın yapım yılı, hangi kuralların yürürlükte olduğu dönemde inşa edildiği hakkında fikir verir. Ama binanın bugünkü durumunu belirleyen başka pek çok etken vardır:
+Bir binanın yapım yılı, inşa edildiği dönemde hangi kuralların yürürlükte olduğu hakkında fikir verir. Ama binanın bugünkü durumunu belirleyen başka pek çok etken vardır:
 
 **Zemin.** Aynı mahallede bile zemin koşulları farklı olabilir. Zemin, bir binanın deprem sırasındaki davranışını önemli ölçüde etkiler.
 
@@ -45,7 +45,7 @@ Bir evi ciddi olarak düşünüyorsanız, binanın durumu hakkında bilgi edinme
 
 Satıcıdan ya da bina yönetiminden yapı ruhsatını, onaylı projeyi ve iskân bilgisini isteyebilirsiniz. Binada daha önce bir inceleme ya da risk tespiti yapılıp yapılmadığını sorun. Ortak alanlarda, otoparkta ve bodrumda kolon ve kirişlerin görünen durumuna dikkat edin, ama bu gözlemi bir değerlendirme yerine koymayın.
 
-En sağlıklı yol, bağımsız ve yetkin bir inşaat mühendisinden görüş almaktır. Resmî risk tespiti [6306 sayılı Kanun](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6306.pdf) kapsamındaki ayrı bir süreçtir; kimin, nasıl yapabileceğini ilgili belediyeye ya da bir avukata sorun.
+En sağlıklı yol, bağımsız ve yetkin bir inşaat mühendisinden görüş almaktır. Resmî risk tespiti için [6306 sayılı Kanun](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6306.pdf) metnine bakabilirsiniz; tespiti kimin, nasıl yapabileceğini ilgili belediyeye ya da bir avukata sorun.
 
 Bölgenin deprem tehlikesi hakkında genel bilgi için [18 Mart 2018 tarihli Resmî Gazete'de](https://www.resmigazete.gov.tr/eskiler/2018/03/20180318M1.htm) yayımlanan Türkiye Deprem Tehlike Haritası'na bakılabilir. Bu harita bölgesel bir tehlikeyi gösterir, tek tek binaların durumunu göstermez.
 
@@ -71,7 +71,7 @@ Son iki yönetmelik 2007'de ve 2018'de yayımlandı. Türkiye Bina Deprem Yönet
 
 ### Bir binanın riskli olup olmadığı nasıl öğrenilir?
 
-Resmî risk tespitinin nasıl ve kim tarafından yapılabileceğini ilgili belediyeye sorun. Daha önce tespit yapılıp yapılmadığını satıcıya, bina yönetimine ve belediyeye sorabilirsiniz. Bağımsız bir inşaat mühendisinin görüşü de önemli bir adımdır.
+Daha önce resmî risk tespiti yapılıp yapılmadığını satıcıya, bina yönetimine ve belediyeye sorun; tespitin nasıl ve kim tarafından yapılabileceğini de belediyeden öğrenebilirsiniz. Bağımsız bir inşaat mühendisinin görüşü de önemli bir adımdır.
 
 ### Fırsat Bul binanın depreme dayanıklı olup olmadığını gösterir mi?
 

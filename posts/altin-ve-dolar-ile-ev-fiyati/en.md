@@ -52,7 +52,7 @@ The real comparison, though, is still with similar listings in the same district
 
 The gold and dollar view is a useful extra angle if you hold savings in gold or foreign currency and want to see what a home means in those terms, if you live abroad and earn in another currency, or if you want a rough comparison of the same home's asking price at different times.
 
-Fırsat Bul shows values in grams of gold and US dollars, not in euros or pounds. If you think in euros, you can convert the lira price yourself at the same day's rate. Remember to add the purchase costs, such as the title deed fee, and ask the land registry for the current amounts. Our guide to the [title deed fee in Turkey](../title-deed-fee-turkey/) explains these costs in general terms.
+Fırsat Bul shows values in grams of gold and US dollars, not in euros or pounds. If you think in euros, you can convert the lira price yourself at the same day's rate. Remember to add the purchase costs, such as the title deed fee, and ask the land registry for the current fee. Our guide to the [title deed fee in Turkey](../title-deed-fee-turkey/) explains these costs in general terms.
 
 ## Frequently asked questions
 

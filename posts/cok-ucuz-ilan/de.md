@@ -63,7 +63,7 @@ Die Warnungen beruhen auf Inseratsdaten. Sie prüfen nicht, ob ein Inserat echt 
 
 ## Ein echtes Schnäppchen erkennen
 
-Nicht jedes Inserat unter Marktpreis ist verdächtig. Manchmal ist eine Wohnung günstig, weil schnell verkauft werden muss, ein Erbe aufgeteilt wird oder der Verkäufer sich schnell entscheiden will. Den Unterschied macht eine klare, überprüfbare Erklärung für den Preis, eine Wohnung, die du wirklich besichtigen kannst, und ein Verkauf, der transparent über offizielle Stellen läuft.
+Nicht jedes Inserat unter Marktpreis ist verdächtig. Manchmal ist eine Wohnung günstig, weil schnell verkauft werden muss, ein Erbe aufgeteilt wird oder der Verkäufer eine schnelle Entscheidung möchte. Den Unterschied macht eine klare, überprüfbare Erklärung für den Preis, eine Wohnung, die du wirklich besichtigen kannst, und ein Verkauf, der transparent über offizielle Stellen läuft.
 
 ## Häufige Fragen
 

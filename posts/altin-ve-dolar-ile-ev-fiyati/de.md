@@ -52,7 +52,7 @@ Der eigentliche Vergleich läuft aber weiter über ähnliche Inserate im selben 
 
 Der Blick in Gold und Dollar ist eine nützliche Ergänzung, wenn du Ersparnisse in Gold oder Devisen hast und sehen willst, was eine Wohnung in diesen Größen bedeutet, wenn du im Ausland lebst und in einer anderen Währung verdienst, oder wenn du den Angebotspreis derselben Wohnung zu verschiedenen Zeitpunkten grob vergleichen willst.
 
-Fırsat Bul zeigt Werte in Gramm Gold und US-Dollar, nicht in Euro oder Franken. Denkst du in Euro, rechnest du den Lira-Preis selbst mit dem Kurs desselben Tages um. Rechne auch die Kaufnebenkosten wie die Grundbuchgebühr ein und frag beim Grundbuchamt nach den aktuellen Beträgen. Einen allgemeinen Überblick gibt der Beitrag zur [Grunderwerbsteuer in der Türkei](../grunderwerbsteuer-tuerkei-tapu/).
+Fırsat Bul zeigt Werte in Gramm Gold und US-Dollar, nicht in Euro oder Franken. Denkst du in Euro, rechnest du den Lira-Preis selbst mit dem Kurs desselben Tages um. Rechne auch die Kaufnebenkosten wie die Grundbuchgebühr ein und frag beim Grundbuchamt nach der aktuellen Gebühr. Einen allgemeinen Überblick gibt der Beitrag zur [Grunderwerbsteuer in der Türkei](../grunderwerbsteuer-tuerkei-tapu/).
 
 ## Häufige Fragen
 

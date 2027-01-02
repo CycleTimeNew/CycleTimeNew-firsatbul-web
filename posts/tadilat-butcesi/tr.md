@@ -46,7 +46,7 @@ Bu yüzden toplam bütçenin bir kısmını yedek olarak ayırın. Herkese uyan 
 
 ## Yasal ve teknik sınırlar
 
-Kolon, kiriş ya da taşıyıcı duvara dokunan bir işe başlamadan önce mutlaka bir inşaat mühendisine danışın ve izin gerekip gerekmediğini belediyeye sorun. Taşıyıcı elemanlara izinsiz ve kontrolsüz müdahale ciddi riskler doğurabilir.
+Kolon, kiriş ya da taşıyıcı duvara dokunan bir işe başlamadan önce mutlaka bir inşaat mühendisine danışın ve izin gerekip gerekmediğini belediyeye sorun. Taşıyıcı elemanlara kontrolsüz müdahale ciddi riskler doğurabilir.
 
 Ortak yerlere, dış cepheye ya da balkona dokunan işlerde hangi onay ve izinlerin gerektiğini önceden belediyenize ve bina yönetimine sorun. Bu yazı hukuki ya da teknik bir tavsiye değildir.
 

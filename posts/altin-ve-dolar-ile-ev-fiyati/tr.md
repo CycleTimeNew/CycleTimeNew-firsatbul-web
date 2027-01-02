@@ -52,7 +52,7 @@ Ancak asıl karşılaştırma yine aynı ilçedeki benzer ilanlarla yapılır. T
 
 Altın ve dolar karşılığı, özellikle şu durumlarda faydalı bir ek bakış sunar: Birikiminizi altın ya da döviz olarak tutuyorsanız ve bir evin buna göre ne anlama geldiğini görmek istiyorsanız. Yurt dışında yaşıyor ve gelirinizi döviz olarak kazanıyorsanız. Ya da aynı evin farklı dönemlerdeki ilan fiyatlarını kabaca karşılaştırmak istiyorsanız.
 
-Alım maliyetini hesaplarken tapu harcı ve diğer masrafları ayrıca ekleyin; güncel tutarları tapu müdürlüğüne sorun. Bu masrafları [tapu harcı nedir](../tapu-harci-nedir/) yazısında genel hatlarıyla anlattık.
+Alım maliyetini hesaplarken tapu harcı ve diğer masrafları ayrıca ekleyin; güncel harç tutarını tapu müdürlüğüne sorun. Bu masrafları [tapu harcı nedir](../tapu-harci-nedir/) yazısında genel hatlarıyla anlattık.
 
 ## Sık sorulan sorular
 

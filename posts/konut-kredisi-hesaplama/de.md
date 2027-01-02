@@ -1,6 +1,6 @@
 ---
 title: Kreditrate berechnen - Annuitätendarlehen einfach erklärt
-description: So berechnest du die monatliche Kreditrate, warum eine längere Laufzeit mehr Zinsen kostet und welche Zusatzkosten in der Türkei dazukommen können und was du die Bank fragen solltest.
+description: So berechnest du die monatliche Kreditrate, warum eine längere Laufzeit mehr Zinsen kostet, welche Zusatzkosten möglich sind und was du die Bank fragen solltest.
 date: 2027-01-02
 slug: kreditrate-berechnen
 keywords: kreditrate berechnen, annuitätendarlehen, monatliche rate berechnen, immobilienkredit türkei, gesamtzinsen
@@ -68,7 +68,7 @@ Die Rate sinkt, die Gesamtzinsen steigen deutlich. In unserem ausgedachten Beisp
 
 ### Warum weicht mein Ergebnis vom Bankangebot ab?
 
-Das Angebot kann Versicherungen, Gebühren und gesetzliche Abgaben enthalten. Vergleiche die Gesamtkosten und den jährlichen Gesamtkostensatz (yıllık maliyet oranı).
+Das Angebot kann Versicherungen, Gebühren und etwaige Abgaben enthalten. Vergleiche die Gesamtkosten und den jährlichen Gesamtkostensatz (yıllık maliyet oranı).
 
 ### Bekomme ich als Ausländer einen Kredit in der Türkei?
 
