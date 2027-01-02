@@ -22,7 +22,7 @@ Geh möglichst bei Tageslicht und nimm dir Zeit. Licht, Geräusche und Geruch ve
 
 **Feuchtigkeit und Schimmel.** Schau dir die unteren Wandbereiche an, die Fensterlaibungen, die Wände hinter Schränken und die Decke im Bad. Frische Farbe kann manchmal einen Fleck verdecken. Muffiger Geruch ist ein Hinweis, den du notieren solltest.
 
-**Risse.** Feine Haarrisse im Putz sind etwas anderes als Risse in Trägern, Stützen oder an den Anschlüssen zur Tragkonstruktion. Siehst du einen Riss in einem tragenden Bauteil, frag einen Bauingenieur. Ein Blick reicht nie aus, um die Statik eines Gebäudes zu beurteilen.
+**Risse.** Notiere, wo du Risse siehst: im Putz, in Trägern oder Stützen oder an den Anschlüssen zur Tragkonstruktion. Siehst du einen Riss in einem tragenden Bauteil, frag einen Bauingenieur. Ein Blick reicht nie aus, um die Statik eines Gebäudes zu beurteilen.
 
 **Wasserleitungen.** Dreh die Wasserhähne auf, achte auf Druck und Farbe des Wassers und darauf, wie Waschbecken und Dusche abfließen. Wasserflecken an der Decke, auch in der Wohnung darunter, sind ein Warnsignal.
 
@@ -58,7 +58,7 @@ Wenn du finanzieren willst, frag die Bank jetzt, ob sie Bedingungen an Grundbuch
 
 In Fırsat Bul findest du in der Analyse eines Inserats Kaufnebenkosten, eine Prüfliste und ein Renovierungsbudget an einem Ort. Wenn du die Prüfliste bei der Besichtigung öffnest und Punkt für Punkt durchgehst, vergisst du in der Aufregung nichts Wichtiges.
 
-Schätzt du die Kosten für die Mängel grob ab, siehst du vor dem Angebot die Gesamtkosten. Wie du dabei vorgehst, erklärt [Renovierungskosten planen](../renovierungskosten-planen/). Mit Fırsat Bul Pro zeigt der Risikobericht außerdem Warnungen zu Bruchteilseigentum, Bewohnbarkeitsbescheinigung, Finanzierbarkeit und auffälligen Preisen. Die Daten in der App sind statistische Schätzungen auf Basis von Inseratsdaten und keine Anlageberatung.
+Schätzt du die Kosten für die Mängel grob ab, siehst du vor dem Angebot die Gesamtkosten. Wie du dabei vorgehst, erklärt [Renovierungskosten planen](../renovierungskosten-planen/). Mit Fırsat Bul Pro zeigt der Risikobericht außerdem Warnungen zu Bruchteilseigentum, Nutzungsgenehmigung (Bewohnbarkeitsbescheinigung), Finanzierbarkeit und auffälligen Preisen. Die Daten in der App sind statistische Schätzungen auf Basis von Inseratsdaten und keine Anlageberatung.
 
 ## Kurz sortieren vor dem Angebot
 
@@ -76,7 +76,7 @@ Am hilfreichsten sind Fragen nach Hausgeld und offenen Beträgen, Heizungsart, l
 
 ### Ist ein Riss in der Wand gefährlich?
 
-Das lässt sich weder auf einem Foto noch bei einem kurzen Besuch sagen. Haarrisse im Putz sind etwas anderes als Risse in tragenden Bauteilen. Lass jeden Riss, der dich beunruhigt, von einem Bauingenieur ansehen.
+Das lässt sich weder auf einem Foto noch bei einem kurzen Besuch sagen. Ob ein Riss nur im Putz oder in einem tragenden Bauteil sitzt, lässt sich mit bloßem Auge oft nicht erkennen. Lass jeden Riss, der dich beunruhigt, von einem Bauingenieur ansehen.
 
 ### Worauf achte ich im türkischen Grundbuch?
 

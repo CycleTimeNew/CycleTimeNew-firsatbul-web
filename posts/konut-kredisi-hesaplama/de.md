@@ -1,12 +1,12 @@
 ---
 title: Kreditrate berechnen - Annuitätendarlehen einfach erklärt
-description: So berechnest du die monatliche Kreditrate, warum eine längere Laufzeit mehr Zinsen kostet und welche Zusatzkosten und Regeln zur vorzeitigen Rückzahlung in der Türkei gelten.
+description: So berechnest du die monatliche Kreditrate, warum eine längere Laufzeit mehr Zinsen kostet und welche Zusatzkosten in der Türkei dazukommen können und was du die Bank fragen solltest.
 date: 2027-01-02
 slug: kreditrate-berechnen
 keywords: kreditrate berechnen, annuitätendarlehen, monatliche rate berechnen, immobilienkredit türkei, gesamtzinsen
 section: Kredit und Rendite
 ---
-Die meisten Immobilienkredite werden in gleichen Monatsraten zurückgezahlt, als Annuitätendarlehen. Kreditbetrag, monatlicher Zinssatz und Laufzeit ergeben zusammen in einer Formel eine Rate, die jeden Monat gleich bleibt. Am Anfang besteht die Rate zum größten Teil aus Zinsen, mit der Zeit wächst der Tilgungsanteil. Eine längere Laufzeit senkt die Rate, erhöht aber die Gesamtzinsen deutlich.
+Die meisten Immobilienkredite werden in gleichen Monatsraten zurückgezahlt, als Annuitätendarlehen. Kreditbetrag, monatlicher Zinssatz und Laufzeit ergeben zusammen in einer Formel eine Rate, die jeden Monat gleich bleibt. Am Anfang ist der Zinsanteil der Rate am größten, mit der Zeit wächst der Tilgungsanteil. Eine längere Laufzeit senkt die Rate, erhöht aber die Gesamtzinsen deutlich.
 
 Hier erklären wir die Formel mit einem ausgedachten Beispiel, zeigen, welche Kosten in der Türkei zur Rate dazukommen können, und nennen Fragen, die du deiner Bank stellen kannst. Zinsen und Regeln ändern sich oft. Aktuelle Informationen bekommst du bei deiner Bank und bei offiziellen Stellen.
 
@@ -35,7 +35,7 @@ Die echten Kosten eines Kredits sind mehr als die Zinsen. Je nach Bank und Kredi
 - die Gebühr für das Bewertungsgutachten der Bank,
 - Bankgebühren wie eine Bearbeitungsgebühr,
 - Gebäudeversicherung, die Pflicht-Erdbebenversicherung (DASK) und in manchen Fällen eine Lebensversicherung,
-- Steuern oder Fondsabgaben, die nach den Vorschriften auf den Kredit anfallen können,
+- etwaige Steuern oder Abgaben auf den Kredit (frag deine Bank),
 - die Eintragung der Hypothek beim Grundbuchamt.
 
 Lass dir von der Bank vor der Unterschrift alle Bedingungen schriftlich geben. Beim Vergleich von Angeboten sind die Gesamtkosten aussagekräftiger als der Zinssatz allein. Die übrigen Kaufnebenkosten erklärt der Beitrag zur [Grunderwerbsteuer in der Türkei](../grunderwerbsteuer-tuerkei-tapu/).
@@ -44,7 +44,7 @@ Lass dir von der Bank vor der Unterschrift alle Bedingungen schriftlich geben. B
 
 Wie viel eine Bank für eine Wohnung leiht, hängt von ihrer eigenen Prüfung und von den Regeln ab, die am Tag des Antrags gelten. Weil sich diese Regeln ändern können, nennen wir hier keine Prozentsätze. Frag deine Bank nach der Obergrenze, die für dich gilt.
 
-Einkommen, Kredithistorie und der Gutachtenwert der Wohnung können Zusage und Höhe beeinflussen. Lebst du im Ausland oder bist du kein türkischer Staatsbürger, entscheidet die jeweilige Bank, ob und zu welchen Bedingungen sie dir einen Kredit gibt. Frag deshalb früh nach. Frag auch, ob die Bank Bedingungen an Grundbuchart oder Nutzungsgenehmigung stellt.
+Einkommen, Kredithistorie und der Gutachtenwert der Wohnung können Zusage und Höhe beeinflussen. Lebst du im Ausland oder bist du kein türkischer Staatsbürger, frag türkische Banken früh, ob und zu welchen Bedingungen sie in deinem Fall einen Kredit geben. Frag auch, ob die Bank Bedingungen an Grundbuchart oder Nutzungsgenehmigung stellt.
 
 ## Die Kreditentscheidung
 
@@ -68,8 +68,8 @@ Die Rate sinkt, die Gesamtzinsen steigen deutlich. In unserem ausgedachten Beisp
 
 ### Warum weicht mein Ergebnis vom Bankangebot ab?
 
-Das Angebot kann Versicherungen, Gebühren und gesetzliche Abgaben enthalten. Vergleiche die Gesamtkosten und den effektiven Jahreskostensatz.
+Das Angebot kann Versicherungen, Gebühren und gesetzliche Abgaben enthalten. Vergleiche die Gesamtkosten und den jährlichen Gesamtkostensatz (yıllık maliyet oranı).
 
 ### Bekomme ich als Ausländer einen Kredit in der Türkei?
 
-Das hängt von der Bank und ihren Bedingungen ab. Frag türkische Banken direkt nach Voraussetzungen, Unterlagen und Grenzen.
+Das lässt sich nicht allgemein beantworten. Frag türkische Banken direkt nach Voraussetzungen, Unterlagen und Grenzen.

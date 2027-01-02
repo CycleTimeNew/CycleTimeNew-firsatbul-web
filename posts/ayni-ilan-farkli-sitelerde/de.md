@@ -16,9 +16,9 @@ Der häufigste Grund: Der Eigentümer arbeitet mit mehreren Maklerbüros gleichz
 
 Der zweite Grund ist der Zeitpunkt. Senkt der Eigentümer den Preis, erfährt es vielleicht ein Makler, während das Inserat eines anderen beim alten Preis bleibt. Manchmal wird ein Inserat auch nie gelöscht und steht monatelang mit veralteten Angaben online.
 
-Der dritte Grund ist das Neueinstellen. Manche Inserate werden gelöscht und neu eingestellt, damit sie in den Suchergebnissen wieder oben erscheinen. So ein Inserat wirkt neu, obwohl die Wohnung schon lange angeboten wird.
+Der dritte Grund ist das Neueinstellen. Manche Inserate werden gelöscht und neu eingestellt, damit sie in den Suchergebnissen wieder oben erscheinen. So ein Inserat wirkt neu, obwohl die Wohnung vielleicht schon lange angeboten wird.
 
-Gerade dieser Fall ist für Käufer interessant. Eine Wohnung, die lange auf dem Markt ist, kann über Marktniveau angeboten sein, oder es gibt etwas, das Interessenten zögern lässt. Wenn du weißt, wie lange ein Inserat wirklich online ist, kannst du die Wohnung und dein Angebot besser einschätzen. Siehst du dieselbe Wohnung vor Monaten zu einem anderen Preis, darfst du den Verkäufer ruhig freundlich darauf ansprechen.
+Gerade dieser Fall ist für Käufer interessant. Eine Wohnung, die lange auf dem Markt ist, kann über Marktniveau angeboten sein, oder es gibt etwas, das Interessenten zögern lässt. Wenn du weißt, wie lange ein Inserat wirklich online ist, kannst du die Wohnung und dein Angebot besser einschätzen. Siehst du, dass dieselbe Wohnung vor Monaten zu einem anderen Preis inseriert war, darfst du den Verkäufer ruhig freundlich darauf ansprechen.
 
 ## Warum der Preis abweicht
 

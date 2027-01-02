@@ -45,7 +45,7 @@ If you are seriously considering a flat, there are a few steps you can take to l
 
 Ask the seller or the building management for the building permit, the approved project and the occupancy permit. Ask whether the building has had a structural assessment or an official risk assessment. Look at the visible state of columns and beams in shared areas, the car park and the basement, but do not treat your own impression as an assessment.
 
-The soundest step is to get an opinion from an independent, qualified structural engineer. If an official risk assessment of the building is needed, [Law no. 6306 (in Turkish)](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6306.pdf) says it is carried out by organisations licensed by the Urban Transformation Presidency (Kentsel Dönüşüm Başkanlığı). If you are buying from abroad, arrange this through someone you trust locally or through your lawyer, rather than relying on the seller's word.
+The soundest step is to get an opinion from an independent, qualified structural engineer. An official risk assessment is a separate process under [Law no. 6306 (in Turkish)](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6306.pdf); ask the municipality or a lawyer who can carry it out and how. If you are buying from abroad, arrange this through someone you trust locally or through your lawyer, rather than relying on the seller's word.
 
 For general information on earthquake hazard in a region, you can consult the Turkey Earthquake Hazard Map, adopted by a decision in the [Official Gazette of 18 March 2018 (in Turkish)](https://www.resmigazete.gov.tr/eskiler/2018/03/20180318M1.htm). The map shows regional hazard, not the condition of individual buildings.
 
@@ -71,7 +71,7 @@ The two most recent codes were published in 2007 and 2018. The Turkey Building E
 
 ### How can I find out if a building is considered risky?
 
-Official risk assessments are carried out by organisations licensed by the Urban Transformation Presidency. Ask the seller, the building management and the municipality whether an assessment has been done, and get an independent structural engineer's opinion.
+Ask the municipality how an official risk assessment works and who can carry it out. Ask the seller, the building management and the municipality whether an assessment has been done, and get an independent structural engineer's opinion.
 
 ### Does Fırsat Bul show whether a building is earthquake safe?
 

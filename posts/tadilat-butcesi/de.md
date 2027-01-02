@@ -46,9 +46,9 @@ Halte deshalb einen Teil der Summe als Reserve zurück. Einen Prozentsatz, der f
 
 ## Rechtliche und technische Grenzen
 
-Nicht jede Änderung ist frei möglich. Alles, was die Tragkonstruktion berührt, also Stützen, Träger oder tragende Wände, braucht die Einschätzung eines Bauingenieurs und kann genehmigungspflichtig sein. Unkontrollierte Eingriffe in tragende Bauteile können ernste Risiken schaffen.
+Bevor du Stützen, Träger oder tragende Wände anfasst, zieh einen Bauingenieur hinzu und frag die Gemeinde, ob eine Genehmigung nötig ist. Unkontrollierte Eingriffe in tragende Bauteile können ernste Risiken schaffen.
 
-Arbeiten an Gemeinschaftsflächen, Fassade oder Balkon können die Zustimmung der anderen Eigentümer und eine Genehmigung der Gemeinde erfordern. Frag bei der Gemeinde und der Hausverwaltung nach, was gilt. Dieser Beitrag ist keine Rechts- oder Bauberatung.
+Frag bei Arbeiten an Gemeinschaftsflächen, Fassade oder Balkon vorher bei der Gemeinde und der Hausverwaltung nach, welche Zustimmungen und Genehmigungen nötig sind. Dieser Beitrag ist keine Rechts- oder Bauberatung.
 
 ## Das Renovierungsbudget in Fırsat Bul
 
@@ -72,7 +72,7 @@ Einen festen Prozentsatz gibt es nicht. Richte dich nach Umfang, Alter des Gebä
 
 ### Worauf achte ich bei der Renovierung einer älteren Wohnung?
 
-Elektrik, Wasserleitungen, Feuchtigkeit und Dämmung sind meist die größten Posten. Bei allem, was die Tragkonstruktion betrifft, hol die Meinung eines Bauingenieurs ein und kläre, welche Genehmigungen nötig sind.
+Achte besonders auf Elektrik, Wasserleitungen, Feuchtigkeit und Dämmung. Bei allem, was die Tragkonstruktion betrifft, hol die Meinung eines Bauingenieurs ein und kläre, welche Genehmigungen nötig sind.
 
 ### Wie beziehe ich Renovierungskosten in mein Kaufangebot ein?
 

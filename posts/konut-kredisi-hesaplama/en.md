@@ -1,12 +1,12 @@
 ---
 title: Mortgage payment calculation - the formula and total interest
-description: How a monthly mortgage payment is calculated, why a longer term costs more interest, which extra costs can apply in Turkey and how early repayment works.
+description: How a monthly mortgage payment is calculated, why a longer term costs more interest, which extra costs can apply in Turkey and what to ask your bank.
 date: 2027-01-02
 slug: mortgage-payment-calculation
 keywords: mortgage payment formula, mortgage calculator, monthly mortgage payment, mortgage in turkey, total interest
 section: Mortgages and yield
 ---
-Most mortgages are repaid in equal monthly instalments, known as an annuity. The loan amount, the monthly interest rate and the term go into one formula, which produces the same payment every month. In the early months most of each payment is interest; over time the share that repays the loan grows. A longer term lowers the payment but raises the total interest considerably.
+Most mortgages are repaid in equal monthly instalments, known as an annuity. The loan amount, the monthly interest rate and the term go into one formula, which produces the same payment every month. In the early months the interest share of each payment is at its largest; over time the share that repays the loan grows. A longer term lowers the payment but raises the total interest considerably.
 
 Below we explain the formula with a hypothetical example, list the costs that can come on top of the instalment in Turkey, and suggest what to ask your bank. Rates and rules change often, so get current information from your bank and official sources.
 
@@ -35,7 +35,7 @@ The real cost of a loan is more than the interest. Depending on the bank and the
 - The bank's valuation (appraisal) fee,
 - Bank fees such as an arrangement fee,
 - Home insurance, compulsory earthquake insurance (DASK) and in some cases life insurance,
-- Taxes or fund charges that regulations may apply to the loan,
+- Any taxes or charges on the loan (ask your bank whether there are any),
 - Land registry procedures to register the mortgage.
 
 Ask the bank for all the terms in writing before you sign. When you compare offers, the total cost gives a truer picture than the interest rate alone. The other purchase costs are covered in [the title deed fee in Turkey](../title-deed-fee-turkey/).
@@ -44,7 +44,7 @@ Ask the bank for all the terms in writing before you sign. When you compare offe
 
 How much a bank will lend against a home depends on its own assessment and on the rules in force when you apply. Those rules can change, so we give no percentages here; ask your bank for the limit that applies to you.
 
-Your income, credit history and the appraised value of the home can affect approval and amount. If you live abroad or are not a Turkish citizen, whether and on what terms a Turkish bank will lend to you is up to the bank, so ask early. Ask too whether the bank has conditions on the title type or the occupancy permit.
+Your income, credit history and the appraised value of the home can affect approval and amount. If you live abroad or are not a Turkish citizen, ask Turkish banks early whether they lend in your situation and on what terms. Ask too whether the bank has conditions on the title type or the occupancy permit.
 
 ## Deciding on a loan
 
@@ -72,4 +72,4 @@ The bank's offer may include insurance, fees and regulatory charges. Compare off
 
 ### Can foreigners get a mortgage in Turkey?
 
-That depends on the bank and its conditions. Ask Turkish banks directly about eligibility, documents and limits before you start looking seriously.
+We cannot answer that in general terms. Ask Turkish banks directly about eligibility, documents and limits before you start looking seriously.

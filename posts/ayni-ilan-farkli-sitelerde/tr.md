@@ -16,7 +16,7 @@ En sık rastlanan sebep, ev sahibinin evini birkaç emlak ofisine birden vermesi
 
 İkinci sebep zamanlamadır. Ev sahibi fiyatı düşürdüğünde bunu bir emlakçıya söyler ama diğerinin ilanı eski fiyatla kalabilir. Bazen de bir ilan yayından kalkmak yerine unutulur ve aylarca eski bilgilerle durur.
 
-Üçüncü sebep ilanın "yenilenmesi"dir. Bazı ilanlar, listelerde üstte görünmek için kaldırılıp yeniden açılır. Böyle bir ilan yeni gibi görünür ama aslında uzun süredir satılamayan bir evdir.
+Üçüncü sebep ilanın "yenilenmesi"dir. Bazı ilanlar, listelerde üstte görünmek için kaldırılıp yeniden açılır. Böyle bir ilan yeni gibi görünür ama ev aslında uzun süredir satılık olabilir.
 
 Bu üçüncü durum alıcı açısından ayrıca önemlidir. Uzun süredir satılmayan bir evde fiyatın piyasanın üzerinde kalmış olması ya da evde alıcıları düşündüren bir konunun bulunması mümkündür. Bir ilanın ne kadar süredir yayında olduğunu bilmek, hem evi değerlendirirken hem de teklif verirken size fikir verir. Aynı evin aylar önce başka bir fiyatla yayınlandığını görüyorsanız, satıcıya bunu nazikçe sormaktan çekinmeyin.
 

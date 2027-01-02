@@ -46,9 +46,9 @@ So set part of the total aside as a reserve. No single percentage fits every job
 
 ## Legal and technical limits
 
-Not every change can be made freely. Any work that touches the building's structure, such as columns, beams or load-bearing walls, needs a structural engineer's opinion and may require a permit. Uncontrolled changes to load-bearing elements can create serious risks.
+Before any work that touches columns, beams or load-bearing walls, consult a structural engineer and ask the municipality whether a permit is needed. Uncontrolled changes to load-bearing elements can create serious risks.
 
-Work on shared parts, the façade or balconies may need the consent of the other owners and a municipal permit. Ask the municipality and the building management what applies. Nothing here is legal or technical advice.
+For work on shared parts, the façade or balconies, ask the municipality and the building management beforehand which consents and permits apply. Nothing here is legal or technical advice.
 
 ## The renovation budget in Fırsat Bul
 
@@ -72,7 +72,7 @@ No single percentage fits every job. Base it on the scope, the age of the buildi
 
 ### What should I watch for when renovating an older flat?
 
-Wiring, plumbing, damp and insulation are usually the biggest items. For anything to do with the structure, get a structural engineer's opinion and find out which permits are needed.
+Pay particular attention to wiring, plumbing, damp and insulation. For anything to do with the structure, get a structural engineer's opinion and find out which permits are needed.
 
 ### How do I factor renovation costs into an offer?
 

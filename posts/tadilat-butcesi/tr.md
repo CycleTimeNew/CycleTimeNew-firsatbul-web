@@ -46,9 +46,9 @@ Bu yüzden toplam bütçenin bir kısmını yedek olarak ayırın. Herkese uyan 
 
 ## Yasal ve teknik sınırlar
 
-Her tadilat serbestçe yapılamaz. Binanın taşıyıcı sistemine dokunan işler, yani kolon, kiriş ya da taşıyıcı duvarla ilgili her değişiklik, mutlaka bir inşaat mühendisinin görüşünü gerektirir ve izne tabi olabilir. Taşıyıcı elemanlara izinsiz ve kontrolsüz müdahale ciddi riskler doğurabilir.
+Kolon, kiriş ya da taşıyıcı duvara dokunan bir işe başlamadan önce mutlaka bir inşaat mühendisine danışın ve izin gerekip gerekmediğini belediyeye sorun. Taşıyıcı elemanlara izinsiz ve kontrolsüz müdahale ciddi riskler doğurabilir.
 
-Ortak yerlere ya da dış cepheye dokunan işler için diğer kat maliklerinin onayı ve belediye izni gerekebilir. Ne tür bir izne ihtiyaç olduğunu belediyenize ve bina yönetimine sormak en doğrusudur. Bu yazı hukuki ya da teknik bir tavsiye değildir.
+Ortak yerlere, dış cepheye ya da balkona dokunan işlerde hangi onay ve izinlerin gerektiğini önceden belediyenize ve bina yönetimine sorun. Bu yazı hukuki ya da teknik bir tavsiye değildir.
 
 ## Fırsat Bul'daki tadilat bütçesi
 
@@ -72,7 +72,7 @@ Herkese uyan bir oran yoktur. Payı işin kapsamına, binanın yaşına ve çık
 
 ### Eski bir evin tadilatında neye dikkat edilmeli?
 
-Elektrik ve sıhhi tesisat, nem ve yalıtım genellikle en önemli kalemlerdir. Taşıyıcı sistemle ilgili her konuda bir inşaat mühendisinin görüşünü alın ve gerekli izinleri öğrenin.
+Elektrik ve sıhhi tesisata, neme ve yalıtıma özellikle dikkat edin. Taşıyıcı sistemle ilgili her konuda bir inşaat mühendisinin görüşünü alın ve gerekli izinleri öğrenin.
 
 ### Ev alırken tadilat maliyeti fiyata nasıl yansıtılır?
 

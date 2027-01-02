@@ -45,7 +45,7 @@ Wenn du eine Wohnung ernsthaft in Betracht ziehst, kannst du einiges tun, um meh
 
 Frag Verkäufer oder Hausverwaltung nach Baugenehmigung, genehmigtem Bauplan und Nutzungsgenehmigung. Frag, ob es schon eine statische Untersuchung oder eine offizielle Risikobewertung gab. Achte auf den sichtbaren Zustand von Stützen und Trägern in Gemeinschaftsflächen, Tiefgarage und Keller, aber verwechsle deinen Eindruck nicht mit einer Bewertung.
 
-Der verlässlichste Schritt ist die Einschätzung eines unabhängigen, qualifizierten Bauingenieurs. Ist eine offizielle Risikobewertung nötig, wird sie nach dem [Gesetz Nr. 6306 (auf Türkisch)](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6306.pdf) von Einrichtungen durchgeführt, die das Präsidium für Stadterneuerung (Kentsel Dönüşüm Başkanlığı) lizenziert hat. Kaufst du aus dem Ausland, organisiere das über eine Vertrauensperson vor Ort oder deinen Anwalt, statt dich auf die Aussage des Verkäufers zu verlassen.
+Der verlässlichste Schritt ist die Einschätzung eines unabhängigen, qualifizierten Bauingenieurs. Eine offizielle Risikobewertung ist ein eigenes Verfahren nach dem [Gesetz Nr. 6306 (auf Türkisch)](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6306.pdf). Frag die Gemeinde oder einen Anwalt, wer sie durchführen darf und wie sie abläuft. Kaufst du aus dem Ausland, organisiere das über eine Vertrauensperson vor Ort oder deinen Anwalt, statt dich auf die Aussage des Verkäufers zu verlassen.
 
 Allgemeine Informationen zur Erdbebengefährdung einer Region bietet die türkische Erdbebengefährdungskarte, die mit einem Beschluss im [Amtsblatt vom 18. März 2018 (auf Türkisch)](https://www.resmigazete.gov.tr/eskiler/2018/03/20180318M1.htm) eingeführt wurde. Sie zeigt die regionale Gefährdung, nicht den Zustand einzelner Gebäude.
 
@@ -71,7 +71,7 @@ Die beiden jüngsten Vorschriften wurden 2007 und 2018 veröffentlicht. Die Tür
 
 ### Wie erfahre ich, ob ein Gebäude als riskant eingestuft ist?
 
-Offizielle Risikobewertungen führen Einrichtungen durch, die das Präsidium für Stadterneuerung lizenziert hat. Frag Verkäufer, Hausverwaltung und Gemeinde, ob es eine Bewertung gibt, und hol die Einschätzung eines unabhängigen Bauingenieurs ein.
+Frag die Gemeinde, wie eine offizielle Risikobewertung abläuft und wer sie durchführen darf. Frag Verkäufer, Hausverwaltung und Gemeinde, ob es eine Bewertung gibt, und hol die Einschätzung eines unabhängigen Bauingenieurs ein.
 
 ### Zeigt Fırsat Bul, ob ein Gebäude erdbebensicher ist?
 

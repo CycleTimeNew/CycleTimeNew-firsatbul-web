@@ -24,9 +24,9 @@ Nicht jedes günstige Inserat ist riskant. Manchmal liegt das Problem im Inserat
 
 Bei manchen Inseraten liegt der niedrige Preis an der rechtlichen Lage. Das macht einen Kauf nicht immer unmöglich, aber du musst es verstehen.
 
-**Bruchteilseigentum.** Die Wohnung kann mehreren Personen zu Anteilen gehören. Das wirkt sich auf Nutzung, Verkauf und Finanzierung aus.
+**Bruchteilseigentum.** Die Wohnung kann mehreren Personen zu Anteilen gehören. Frag einen Anwalt, was das für Nutzung, Verkauf und Finanzierung bedeutet.
 
-**Fehlende Nutzungsgenehmigung.** Ohne *iskan* kann es Probleme mit Versorgungsanschlüssen, Krediten und der Art des Grundbucheintrags geben.
+**Fehlende Nutzungsgenehmigung.** Fehlt der *iskan*, frag Gemeinde, Bank und einen Anwalt, was das für Versorgungsanschlüsse, Kredit und Grundbuch bedeutet.
 
 **Einträge im Grundbuch.** Pfändungen, Hypotheken oder andere Vermerke können eingetragen sein. Ein ungeklärter Eintrag kann den Verkauf erschweren oder für dich zum Risiko werden.
 
@@ -47,7 +47,7 @@ Keines dieser Zeichen beweist allein einen Betrug. Jedes ist aber ein Grund, inn
 
 ## Ein Inserat sicher prüfen
 
-Die wichtigste Regel ist einfach: Zahl keine Anzahlung und überhaupt nichts, bevor der Grundbucheintrag über offizielle Stellen geprüft ist.
+Die wichtigste Regel ist einfach: Zahl nichts, auch keine Anzahlung, bevor der Grundbucheintrag über offizielle Stellen geprüft ist.
 
 Sieh dir die Wohnung selbst an oder lass sie von jemandem ansehen, dem du vertraust. Stell sicher, dass der Verkäufer wirklich Eigentümer ist, und kläre, mit welcher Vollmacht jemand anderes für ihn handelt. Lass dir die Schritte für Zahlung und Übertragung vom Grundbuchamt oder einem Anwalt bestätigen und verlass dich nicht allein auf ein privat unterschriebenes Papier. Arbeitest du mit einem Makler, ist die Frage nach seiner Zulassung völlig normal.
 
@@ -57,13 +57,13 @@ Kommt dir etwas verdächtig vor, melde das Inserat dem Portal. Glaubst du, Ziel 
 
 Fırsat Bul vergleicht ein Inserat mit ähnlichen Inseraten im selben Bezirk und schätzt den Marktwert aus dem Median-Preis pro m². Ein Inserat weit unter Marktpreis hebt sich deshalb deutlich von den Vergleichsobjekten ab.
 
-Mit Fırsat Bul Pro zeigt der Risikobericht Warnungen zu Bruchteilseigentum, Bewohnbarkeitsbescheinigung, Finanzierbarkeit und auffälligen Preisen. Zu jedem Deal siehst du außerdem Vertrauensstufe und Begründung, mit wie vielen ähnlichen Inseraten verglichen wurde und wie aktuell das Inserat ist. Wie du das liest, steht in [Ist der Preis eines Wohnungsinserats fair](../ist-der-inseratspreis-fair/).
+Mit Fırsat Bul Pro zeigt der Risikobericht Warnungen zu Bruchteilseigentum, Nutzungsgenehmigung (Bewohnbarkeitsbescheinigung), Finanzierbarkeit und auffälligen Preisen. Zu jedem Deal siehst du außerdem Vertrauensstufe und Begründung, mit wie vielen ähnlichen Inseraten verglichen wurde und wie aktuell das Inserat ist. Wie du das liest, steht in [Ist der Preis eines Wohnungsinserats fair](../ist-der-inseratspreis-fair/).
 
 Die Warnungen beruhen auf Inseratsdaten. Sie prüfen nicht, ob ein Inserat echt ist, was im Grundbuch steht oder wer der Verkäufer ist. Die Daten sind statistische Schätzungen auf Basis von Inseratsdaten und keine Anlageberatung. Gefällt dir ein Inserat, hilft dir die [Checkliste Wohnungskauf](../checkliste-wohnungskauf/) bei den nächsten Schritten.
 
 ## Ein echtes Schnäppchen erkennen
 
-Nicht jedes Inserat unter Marktpreis ist verdächtig. Manchmal ist eine Wohnung günstig, weil schnell verkauft werden muss, ein Erbe aufgeteilt wird oder der Verkäufer rasch umziehen will. Den Unterschied macht eine klare, überprüfbare Erklärung für den Preis, eine Wohnung, die du wirklich besichtigen kannst, und ein Verkauf, der transparent über offizielle Stellen läuft.
+Nicht jedes Inserat unter Marktpreis ist verdächtig. Manchmal ist eine Wohnung günstig, weil schnell verkauft werden muss, ein Erbe aufgeteilt wird oder der Verkäufer sich schnell entscheiden will. Den Unterschied macht eine klare, überprüfbare Erklärung für den Preis, eine Wohnung, die du wirklich besichtigen kannst, und ein Verkauf, der transparent über offizielle Stellen läuft.
 
 ## Häufige Fragen
 

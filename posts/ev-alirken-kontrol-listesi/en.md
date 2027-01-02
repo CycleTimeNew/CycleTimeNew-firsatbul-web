@@ -22,7 +22,7 @@ Go in daylight if you can, and do not rush. Light, sound and smell tell you a lo
 
 **Damp and mould.** Look at the bottom of walls, around window frames, behind wardrobes and on the bathroom ceiling. Fresh paint is sometimes there to hide a stain. A musty smell is a sign worth noting.
 
-**Cracks.** Fine hairline cracks in plaster are not the same as cracks in beams, columns or where walls meet the structure. If you see a crack in a load-bearing element, ask a structural engineer. A visual check is never enough to judge a building's structure.
+**Cracks.** Note where you see cracks: in the plaster, in beams or columns, or where walls meet the structure. If you see a crack in a load-bearing element, ask a structural engineer. A visual check is never enough to judge a building's structure.
 
 **Plumbing.** Turn on the taps and check water pressure and colour. Watch how the sink and shower drain. Water stains on the ceiling, or on the ceiling of the flat below, are a warning.
 
@@ -76,7 +76,7 @@ The most useful ones are about the monthly building fee and any unpaid fees, the
 
 ### Is a crack in the wall dangerous?
 
-You cannot tell from a photo or a short visit. Hairline cracks in plaster are different from cracks in load-bearing elements. Get a structural engineer's opinion on any crack that worries you.
+You cannot tell from a photo or a short visit. It may not be possible to see whether a crack is only in the plaster or in a load-bearing element. Get a structural engineer's opinion on any crack that worries you.
 
 ### What should I look for on a Turkish title deed?
 

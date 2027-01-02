@@ -24,9 +24,9 @@ Her ucuz ilan riskli değildir. Bazen sorun sadece ilanın kendisindedir.
 
 Bazı ilanlarda düşük fiyatın sebebi evin yasal durumudur. Bunlar her zaman alımı imkânsız kılmaz, ama mutlaka anlaşılması gereken konulardır.
 
-**Hisseli tapu.** Ev birden fazla kişiye pay oranıyla ait olabilir. Bu durum kullanım, satış ve kredi açısından farklı sonuçlar doğurabilir.
+**Hisseli tapu.** Ev birden fazla kişiye pay oranıyla ait olabilir. Bunun kullanım, satış ve kredi açısından ne anlama geldiğini bir avukata sorun.
 
-**İskân olmaması.** Yapı kullanma izin belgesi olmayan bir binada abonelik, kredi ve tapu türü konusunda sorunlar çıkabilir.
+**İskân olmaması.** Yapı kullanma izin belgesi yoksa bunun abonelik, kredi ve tapu açısından ne anlama geldiğini belediyeye, bankaya ve bir avukata sorun.
 
 **Tapudaki kayıtlar.** Tapuda haciz, ipotek ya da çeşitli şerhler bulunabilir. Çözülmemiş bir kayıt, satışı zorlaştırabilir ya da alıcı için risk oluşturabilir.
 
@@ -37,7 +37,7 @@ Bu konularda kesin bilgiyi resmî kayıtlar ve bir avukat verir. Bu yazı hukuki
 Sahte ilanlar, gerçek dışı bir fiyatla dikkat çekip alıcıdan para almayı hedefler. Şu işaretlerden biri ya da birkaçı varsa çok dikkatli olun:
 
 - Ev görülmeden önce kapora ya da "ön ödeme" istenmesi,
-- Satıcının kendisini yurt dışında, şehir dışında ya da acil bir durumda olduğunu söyleyip evi göstermemesi,
+- Satıcının yurt dışında, şehir dışında ya da acil bir durumda olduğunu söyleyip evi göstermemesi,
 - Görüşmenin sadece mesajla yürümesi, telefonla ya da yüz yüze görüşmekten kaçınılması,
 - Fotoğrafların başka bir ilandan alınmış gibi görünmesi,
 - "Çok talep var, hemen karar vermelisiniz" gibi baskı cümleleri,

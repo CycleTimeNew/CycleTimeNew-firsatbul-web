@@ -8,7 +8,7 @@ section: Tapu ve alım süreci
 ---
 Ev alırken dikkat edilmesi gerekenler üç başlıkta toplanabilir: evin fiziki durumu, binanın ve yönetimin durumu, tapu ve borç gibi yasal konular. Bir evi gezdiğiniz yarım saatte hepsini anlamak mümkün değil, ama elinizde bir liste varsa en önemli soruları atlamazsınız.
 
-Aşağıdaki liste, ilk gezmeden teklif aşamasına kadar sırayla ilerliyor. Bir maddede şüpheye düşerseniz, o konuda bir uzmandan destek almak her zaman daha ucuza gelir.
+Aşağıdaki liste, ilk gezmeden teklif aşamasına kadar sırayla ilerliyor. Bir maddede şüpheye düşerseniz, o konuda bir uzmandan destek almak çoğu zaman yanlış bir karardan daha ucuza gelir.
 
 ## Gezmeden önce: ilanı ve fiyatı tanıyın
 
@@ -22,7 +22,7 @@ Gezmeye mümkünse gündüz gidin ve aceleye getirmeyin. Işık, ses ve koku ço
 
 **Nem ve küf.** Duvar diplerine, pencere kenarlarına, dolap arkalarına ve banyo tavanına bakın. Taze boya, bazen altındaki lekeyi örtmek için yapılmış olabilir. Rutubet kokusu da önemli bir işarettir.
 
-**Çatlaklar.** Sıva üzerindeki ince kılcal çatlaklar ile kirişte, kolonda ya da duvar birleşim yerlerinde görülen çatlaklar aynı şey değildir. Taşıyıcı elemanlarda bir çatlak görürseniz bunu mutlaka bir inşaat mühendisine danışın. Gözle yapılan bir kontrol, binanın taşıyıcı sistemi hakkında karar vermeye yetmez.
+**Çatlaklar.** Gördüğünüz çatlakların yerini not edin: sıvada mı, kirişte, kolonda ya da duvar birleşim yerlerinde mi? Taşıyıcı elemanlarda bir çatlak görürseniz bunu mutlaka bir inşaat mühendisine danışın. Gözle yapılan bir kontrol, binanın taşıyıcı sistemi hakkında karar vermeye yetmez.
 
 **Tesisat.** Muslukları açın, suyun basıncına ve rengine bakın. Lavabo ve duş giderlerinin nasıl aktığını gözleyin. Tavanda ya da alt kattaki komşunun tavanında su lekesi varsa sorun.
 
@@ -76,7 +76,7 @@ Aidat ve aidat borcu, ısınma tipi, son tadilat tarihi, tapu türü, iskân dur
 
 ### Duvardaki çatlak tehlikeli mi?
 
-Bunu fotoğraftan ya da kısa bir gezmeden anlamak mümkün değil. Sıvadaki kılcal çatlaklar ile taşıyıcı elemanlardaki çatlaklar farklıdır. Şüphe duyduğunuz her çatlak için bir inşaat mühendisinin görüşünü alın.
+Bunu fotoğraftan ya da kısa bir gezmeden anlamak mümkün değil. Çatlağın yalnızca sıvada mı yoksa taşıyıcı elemanda mı olduğu gözle anlaşılmayabilir. Şüphe duyduğunuz her çatlak için bir inşaat mühendisinin görüşünü alın.
 
 ### Tapuda neye bakılır?
 

@@ -24,9 +24,9 @@ Not every cheap listing is risky. Sometimes the problem is in the listing itself
 
 For some listings the low price comes from the home's legal status. These issues do not always make a purchase impossible, but you need to understand them.
 
-**Shared title.** The home may belong to several people with fractional shares, which affects use, sale and borrowing.
+**Shared title.** The home may belong to several people with fractional shares. Ask a lawyer what that means for use, sale and borrowing.
 
-**No occupancy permit.** A building without its *iskan* can run into problems with utility connections, loans and the type of title.
+**No occupancy permit.** If the building has no *iskan*, ask the municipality, your bank and a lawyer what that means for utilities, loans and the title.
 
 **Entries on the title.** The title record may carry a seizure, a mortgage or other annotations. An unresolved entry can make the sale difficult or put the buyer at risk.
 
