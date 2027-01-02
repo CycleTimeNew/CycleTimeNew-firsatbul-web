@@ -1,11 +1,10 @@
 ---
 title: Çok ucuz satılık daire ilanları neden riskli olabilir
 description: Piyasanın çok altında fiyatlı bir ilanın arkasında veri hatası, hisseli tapu, iskân sorunu ya da dolandırıcılık olabilir. Neye bakmalı, nasıl doğrulamalı.
-date: 2026-12-21
+date: 2027-01-02
 slug: cok-ucuz-ilanlar-neden-riskli
 keywords: ucuz satılık daire, emlak dolandırıcılığı, kapora dolandırıcılığı, piyasanın altında ev ilanı
 section: Riskler ve güvenlik
-draft: true
 ---
 Piyasanın çok altında görünen bir ev ilanı gerçek bir fırsat olabilir, ama çoğu zaman fiyatın düşük olmasının bir açıklaması vardır. Bu açıklama bazen basit bir veri hatası, bazen tapu ya da iskân gibi yasal bir konu, bazen de dolandırıcılık girişimidir. Böyle bir ilanla karşılaştığınızda ilk iş heyecanlanmak değil, fiyatın neden düşük olduğunu anlamaya çalışmaktır.
 
@@ -25,9 +24,9 @@ Her ucuz ilan riskli değildir. Bazen sorun sadece ilanın kendisindedir.
 
 Bazı ilanlarda düşük fiyatın sebebi evin yasal durumudur. Bunlar her zaman alımı imkânsız kılmaz, ama mutlaka anlaşılması gereken konulardır.
 
-**Hisseli tapu.** Ev birden fazla kişiye pay oranıyla ait olabilir. Bu durum kullanım, satış ve kredi açısından farklı sonuçlar doğurabilir. Ayrıntıları [hisseli tapunun riskleri](../hisseli-tapu-riskleri/) yazısında bulabilirsiniz.
+**Hisseli tapu.** Ev birden fazla kişiye pay oranıyla ait olabilir. Bu durum kullanım, satış ve kredi açısından farklı sonuçlar doğurabilir.
 
-**İskân olmaması.** Yapı kullanma izin belgesi olmayan bir binada abonelik, kredi ve tapu türü konusunda sorunlar çıkabilir. [İskân nedir](../iskan-nedir/) yazısında bunu ayrıca anlattık.
+**İskân olmaması.** Yapı kullanma izin belgesi olmayan bir binada abonelik, kredi ve tapu türü konusunda sorunlar çıkabilir.
 
 **Tapudaki kayıtlar.** Tapuda haciz, ipotek ya da çeşitli şerhler bulunabilir. Çözülmemiş bir kayıt, satışı zorlaştırabilir ya da alıcı için risk oluşturabilir.
 
@@ -50,7 +49,7 @@ Bu işaretlerin hiçbiri tek başına dolandırıcılık olduğunu kanıtlamaz. 
 
 En önemli kural basittir: Tapu kaydını resmî kanallardan doğrulamadan kapora ya da herhangi bir ödeme yapmayın.
 
-Evi mutlaka görün. Satıcının gerçekten mülkün sahibi olduğundan emin olun; başkası adına işlem yapılıyorsa bunun hangi yetkiyle yapıldığını öğrenin. Tapu devri tapu müdürlüğünde yapılır ve tapu işlemleri [Tapu ve Kadastro Genel Müdürlüğü](https://www.tkgm.gov.tr/) üzerinden yürütülür. Emlakçıyla çalışıyorsanız yetki belgesini sormak da makul bir adımdır.
+Evi mutlaka görün. Satıcının gerçekten mülkün sahibi olduğundan emin olun; başkası adına işlem yapılıyorsa bunun hangi yetkiyle yapıldığını öğrenin. Ödeme ve devir adımlarını tapu müdürlüğünden ya da bir avukattan teyit edin; yalnızca elden imzalanan bir kâğıda güvenmeyin. Emlakçıyla çalışıyorsanız yetki belgesini sormak da makul bir adımdır.
 
 Yurt dışında yaşıyorsanız ya da evi görmeye bizzat gidemiyorsanız, güvendiğiniz bir yakınınızdan ya da bağımsız bir avukattan destek alın. Satıcının önerdiği kişiler yerine kendi seçtiğiniz kişilerle çalışmak, olası bir çıkar çatışmasını baştan önler. Vekâletle işlem yapılacaksa, vekâletin kapsamını da mutlaka bir avukata kontrol ettirin.
 
@@ -80,7 +79,7 @@ Ev görülmeden kapora istenmesi, satıcının evi göstermekten kaçınması, b
 
 ### Ev görmeden kapora vermek doğru mu?
 
-Bu, dolandırıcılık girişimlerinde en sık karşılaşılan taleplerden biridir. Evi görmeden ve tapu kaydını doğrulamadan ödeme yapmamak en güvenli yoldur.
+Ev görülmeden kapora istenmesi önemli bir uyarı işaretidir. Evi görmeden ve tapu kaydını doğrulamadan ödeme yapmamak en güvenli yoldur.
 
 ### Fırsat Bul sahte ilanları tespit eder mi?
 

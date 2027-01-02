@@ -1,11 +1,10 @@
 ---
 title: Tadilat bütçesi nasıl hazırlanır - ev tadilatı maliyeti
 description: Ev tadilatı bütçesini iş listesi, karşılaştırmalı teklifler ve yedek payla adım adım planlayın. Tadilat maliyetini teklifinize nasıl katarsınız.
-date: 2026-12-21
+date: 2027-01-02
 slug: tadilat-butcesi-nasil-hazirlanir
 keywords: tadilat maliyeti, ev tadilatı bütçe, tadilat bütçesi hesaplama, eski ev tadilatı
 section: Tapu ve alım süreci
-draft: true
 ---
 İyi bir tadilat bütçesi üç parçadan oluşur: yapılacak işlerin net bir listesi, bu işler için alınmış karşılaştırılabilir teklifler ve beklenmedik masraflar için ayrılmış bir yedek pay. Bütçeyi bu sırayla kurduğunuzda, hem toplam maliyeti daha gerçekçi görürsünüz hem de işin ortasında paranın bitmesi riskini azaltırsınız.
 
@@ -43,19 +42,19 @@ Tadilat sırasında şehirde ya da yurt içinde değilseniz, işin ilerleyişini
 
 Tadilatta beklenmedik durumlar neredeyse her zaman çıkar. Duvar açıldığında eski bir boru, sökülen zeminin altında nem ya da öngörülmemiş bir elektrik sorunu bütçeyi zorlayabilir.
 
-Bu yüzden toplam bütçenin bir kısmını yedek olarak ayırmak genel bir uygulamadır. Tadilat rehberlerinde sık geçen bir kural, toplamın yüzde 10 ile 20'si arasında bir payın kenarda tutulmasıdır. Eski binalarda ya da kapsamlı işlerde bu payın daha yüksek tutulması mantıklı olabilir. Yedek pay harcanmazsa, bu iyi bir sürprizdir.
+Bu yüzden toplam bütçenin bir kısmını yedek olarak ayırın. Herkese uyan bir oran yoktur; payı işin kapsamına, binanın yaşına ve duvar ya da zemin altında neyle karşılaşabileceğinize göre belirleyin ve ustalara bu riski sorun. Yedek pay harcanmazsa, bu iyi bir sürprizdir.
 
 ## Yasal ve teknik sınırlar
 
 Her tadilat serbestçe yapılamaz. Binanın taşıyıcı sistemine dokunan işler, yani kolon, kiriş ya da taşıyıcı duvarla ilgili her değişiklik, mutlaka bir inşaat mühendisinin görüşünü gerektirir ve izne tabi olabilir. Taşıyıcı elemanlara izinsiz ve kontrolsüz müdahale ciddi riskler doğurabilir.
 
-Cepheyi, balkonu ya da ortak alanları etkileyen değişiklikler için de belediyenin ve diğer kat maliklerinin onayı gerekebilir. Ne tür bir izne ihtiyaç olduğunu belediyenize ve bina yönetimine sormak en doğrusudur. Bu yazı hukuki ya da teknik bir tavsiye değildir.
+Ortak yerlere ya da dış cepheye dokunan işler için diğer kat maliklerinin onayı ve belediye izni gerekebilir. Ne tür bir izne ihtiyaç olduğunu belediyenize ve bina yönetimine sormak en doğrusudur. Bu yazı hukuki ya da teknik bir tavsiye değildir.
 
 ## Fırsat Bul'daki tadilat bütçesi
 
 Fırsat Bul'da bir ilanın analizinde alım maliyeti, inceleme listesi ve tadilat bütçesi bir arada yer alır. Uygulamadaki yatırımcı araçları arasında kredi taksiti, tapu harcı ve vergi hesapları da bulunur. Böylece evin fiyatına tadilat ve alım masraflarını ekleyip toplam maliyeti tek yerde görebilirsiniz.
 
-Toplam maliyeti bilmek pazarlıkta da işe yarar. Gördüğünüz kusurları ve tahmini tadilat maliyetini teklifinizi açıklarken kullanabilirsiniz; bunu [ev alırken pazarlık](../ev-alirken-pazarlik/) yazısında ayrıntılı anlattık. Uygulamadaki veriler ilan verilerine dayalı istatistiksel tahminlerdir; yatırım tavsiyesi değildir.
+Toplam maliyeti bilmek pazarlıkta da işe yarar. Gördüğünüz kusurları ve tahmini tadilat maliyetini teklifinizi açıklarken kullanabilirsiniz; bunu [ev alırken pazarlık](../tr-emsal-ile-pazarlik-listesi/) yazısında ayrıntılı anlattık. Uygulamadaki veriler ilan verilerine dayalı istatistiksel tahminlerdir; yatırım tavsiyesi değildir.
 
 ## Tadilat sırasında bütçeyi korumak
 
@@ -69,7 +68,7 @@ Bütçeyi hazırlamak kadar, iş sırasında ona sadık kalmak da önemlidir. Ya
 
 ### Tadilatta yedek pay ne kadar olmalı?
 
-Tadilat rehberlerinde sık geçen kural, toplamın yüzde 10 ile 20'si arasında bir paydır. Eski binalarda ve kapsamlı işlerde daha yüksek bir pay ayırmak mantıklı olabilir.
+Herkese uyan bir oran yoktur. Payı işin kapsamına, binanın yaşına ve çıkabilecek sürprizlere göre belirleyin; eski binalarda ve kapsamlı işlerde daha yüksek bir pay mantıklı olabilir.
 
 ### Eski bir evin tadilatında neye dikkat edilmeli?
 

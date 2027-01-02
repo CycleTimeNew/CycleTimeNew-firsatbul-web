@@ -1,11 +1,10 @@
 ---
 title: Verdächtig günstige Inserate - Anzeichen für Immobilienbetrug
 description: Ein Inserat weit unter Marktpreis kann einen Datenfehler, Bruchteilseigentum, eine fehlende Genehmigung oder Betrug verbergen. So prüfst du es sicher.
-date: 2026-12-21
+date: 2027-01-02
 slug: verdaechtig-guenstige-inserate
 keywords: immobilienbetrug anzeichen, verdächtig günstige wohnung, fake immobilieninserat, immobilienbetrug türkei
 section: Risiken und Prüfung
-draft: true
 ---
 Ein Wohnungsinserat weit unter Marktpreis kann eine echte Chance sein, meistens gibt es für den niedrigen Preis aber einen Grund. Manchmal ist es ein einfacher Datenfehler, manchmal ein rechtliches Problem mit Grundbuch oder Nutzungsgenehmigung, und manchmal ein Betrugsversuch. Wenn ein Inserat zu gut aussieht, um wahr zu sein, ist der erste Schritt nicht Begeisterung, sondern die Frage, warum es so billig ist.
 
@@ -25,9 +24,9 @@ Nicht jedes günstige Inserat ist riskant. Manchmal liegt das Problem im Inserat
 
 Bei manchen Inseraten liegt der niedrige Preis an der rechtlichen Lage. Das macht einen Kauf nicht immer unmöglich, aber du musst es verstehen.
 
-**Bruchteilseigentum.** Die Wohnung kann mehreren Personen zu Anteilen gehören. Das wirkt sich auf Nutzung, Verkauf und Finanzierung aus. Mehr dazu in [hisseli tapu und Miteigentum](../hisseli-tapu-miteigentum/).
+**Bruchteilseigentum.** Die Wohnung kann mehreren Personen zu Anteilen gehören. Das wirkt sich auf Nutzung, Verkauf und Finanzierung aus.
 
-**Fehlende Nutzungsgenehmigung.** Ohne *iskan* kann es Probleme mit Versorgungsanschlüssen, Krediten und der Art des Grundbucheintrags geben. Das erklären wir in [iskan-Nutzungsgenehmigung](../iskan-nutzungsgenehmigung-tuerkei/).
+**Fehlende Nutzungsgenehmigung.** Ohne *iskan* kann es Probleme mit Versorgungsanschlüssen, Krediten und der Art des Grundbucheintrags geben.
 
 **Einträge im Grundbuch.** Pfändungen, Hypotheken oder andere Vermerke können eingetragen sein. Ein ungeklärter Eintrag kann den Verkauf erschweren oder für dich zum Risiko werden.
 
@@ -50,7 +49,7 @@ Keines dieser Zeichen beweist allein einen Betrug. Jedes ist aber ein Grund, inn
 
 Die wichtigste Regel ist einfach: Zahl keine Anzahlung und überhaupt nichts, bevor der Grundbucheintrag über offizielle Stellen geprüft ist.
 
-Sieh dir die Wohnung selbst an oder lass sie von jemandem ansehen, dem du vertraust. Stell sicher, dass der Verkäufer wirklich Eigentümer ist, und wenn jemand für ihn handelt, mit welcher Vollmacht. Die Übertragung findet beim Grundbuchamt statt, zuständig ist die [Generaldirektion für Grundbuch und Kataster](https://www.tkgm.gov.tr/). Arbeitest du mit einem Makler, ist die Frage nach seiner Zulassung völlig normal.
+Sieh dir die Wohnung selbst an oder lass sie von jemandem ansehen, dem du vertraust. Stell sicher, dass der Verkäufer wirklich Eigentümer ist, und kläre, mit welcher Vollmacht jemand anderes für ihn handelt. Lass dir die Schritte für Zahlung und Übertragung vom Grundbuchamt oder einem Anwalt bestätigen und verlass dich nicht allein auf ein privat unterschriebenes Papier. Arbeitest du mit einem Makler, ist die Frage nach seiner Zulassung völlig normal.
 
 Kommt dir etwas verdächtig vor, melde das Inserat dem Portal. Glaubst du, Ziel eines Betrugsversuchs geworden zu sein, kannst du dich an die Polizei wenden. Für rechtliche Fragen such dir einen Anwalt, als Käufer aus dem Ausland am besten einen unabhängigen in der Türkei und nicht einen, den der Verkäufer vorschlägt.
 
@@ -78,7 +77,7 @@ Die deutlichsten Anzeichen sind eine Anzahlung vor der Besichtigung, ein Verkäu
 
 ### Sollte ich eine Anzahlung leisten, ohne die Wohnung gesehen zu haben?
 
-Genau das wird bei Betrugsversuchen besonders oft verlangt. Am sichersten ist es, nichts zu zahlen, bevor du die Wohnung gesehen und den Grundbucheintrag geprüft hast.
+So eine Forderung ist ein ernstes Warnzeichen. Am sichersten ist es, nichts zu zahlen, bevor du die Wohnung gesehen und den Grundbucheintrag geprüft hast.
 
 ### Erkennt Fırsat Bul gefälschte Inserate?
 

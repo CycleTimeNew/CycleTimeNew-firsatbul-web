@@ -1,11 +1,10 @@
 ---
 title: Aynı ilan farklı sitelerde farklı fiyatla - neden olur
 description: Aynı ev neden birkaç emlak sitesinde farklı fiyat ve fotoğrafla çıkar? Mükerrer ilanları tanımanın yolları ve doğru fiyatı karşılaştırma yöntemi.
-date: 2026-12-21
+date: 2027-01-02
 slug: ayni-ilan-farkli-sitelerde
 keywords: aynı ilan farklı fiyat, emlak ilanları, mükerrer ilan, aynı ev farklı emlakçı
 section: Değerleme
-draft: true
 ---
 Aynı evin birkaç emlak sitesinde, hatta aynı sitede farklı fiyatlarla yayında olması oldukça yaygındır. Çoğu zaman bunun arkasında kötü niyet değil, evin birden fazla emlakçıya verilmesi, ilanların farklı zamanlarda güncellenmesi ya da fiyata komisyonun farklı yansıtılması gibi sıradan sebepler vardır. Yine de bu durum, fiyatı karşılaştırırken sizi kolayca yanıltabilir.
 
@@ -25,7 +24,7 @@ Bu üçüncü durum alıcı açısından ayrıca önemlidir. Uzun süredir satı
 
 Fiyat farkının bir kısmı açıklanabilir. Emlakçılar hizmet bedelini fiyata farklı şekilde yansıtabilir. Biri pazarlık payını fiyata eklemiş, diğeri eklememiş olabilir. Biri eşyalı, diğeri eşyasız fiyat vermiş olabilir.
 
-Bir kısmı ise sadece eski bilgidir. Güncellenmemiş bir ilan, artık geçerli olmayan bir fiyatı göstermeye devam eder. Bazen de metrekare bilgisi farklı girilmiştir: bir ilanda brüt, diğerinde net alan yazar. Bu durumda m² fiyatları da farklı çıkar. Brüt ve net alan farkını [metrekare fiyatı hesaplama](../metrekare-fiyati-hesaplama/) yazısında ayrıca anlattık.
+Bir kısmı ise sadece eski bilgidir. Güncellenmemiş bir ilan, artık geçerli olmayan bir fiyatı göstermeye devam eder. Bazen de metrekare bilgisi farklı girilmiştir: bir ilanda brüt, diğerinde net alan yazar. Bu durumda m² fiyatları da farklı çıkar. Brüt ve net alan farkını [metrekare fiyatı hesaplama](../tr-metrekare-birim-fiyat-kiyaslama/) yazısında ayrıca anlattık.
 
 ## Mükerrer ilanı nasıl tanırsınız
 
@@ -44,7 +43,7 @@ Mükerrer ilanlar, bölgenin fiyat seviyesini görmeye çalışırken de sorun y
 
 Bu yüzden emsal karşılaştırmasında iki şey önemlidir. Birincisi, aynı evi bir kez saymak. İkincisi, ortalama yerine ortancaya bakmak. Ortanca, listeyi sıraladığınızda ortada kalan değerdir ve birkaç uç fiyattan çok daha az etkilenir.
 
-Bir evi gerçekten beğendiyseniz, farklı ilanlardaki fiyatları not edin ve hangisinin güncel olduğunu ilan sahiplerine sorun. En düşük fiyatlı ilan her zaman güncel olan değildir, ama pazarlık sırasında hangi fiyatın konuşulduğunu bilmek size avantaj sağlar. Pazarlığa nasıl hazırlanılacağını [ev alırken pazarlık](../ev-alirken-pazarlik/) yazısında bulabilirsiniz.
+Bir evi gerçekten beğendiyseniz, farklı ilanlardaki fiyatları not edin ve hangisinin güncel olduğunu ilan sahiplerine sorun. En düşük fiyatlı ilan her zaman güncel olan değildir, ama pazarlık sırasında hangi fiyatın konuşulduğunu bilmek size avantaj sağlar. Pazarlığa nasıl hazırlanılacağını [ev alırken pazarlık](../tr-emsal-ile-pazarlik-listesi/) yazısında bulabilirsiniz.
 
 ## Fırsat Bul aynı ilanı nasıl ele alır
 

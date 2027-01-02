@@ -1,11 +1,10 @@
 ---
-title: Checkliste Wohnungskauf - worauf du bei der Besichtigung achtest
+title: Wohnungskauf in der Türkei - Checkliste für die Besichtigung
 description: Eine praktische Checkliste für die Wohnungsbesichtigung in der Türkei, von Feuchtigkeit, Rissen und Leitungen bis zu Hausgeld, Grundbuch und Schulden.
-date: 2026-12-21
+date: 2027-01-02
 slug: checkliste-wohnungskauf
 keywords: checkliste wohnungsbesichtigung, checkliste wohnungskauf, wohnung kaufen türkei worauf achten, besichtigung wohnung türkei
 section: Grundbuch und Kauf
-draft: true
 ---
 Worauf du beim Wohnungskauf achten solltest, lässt sich in drei Bereiche teilen: den Zustand der Wohnung selbst, den Zustand des Gebäudes und seiner Verwaltung und die rechtliche Seite, also Grundbuch und mögliche Schulden. In einer halben Stunde Besichtigung siehst du nicht alles. Mit einer Checkliste vergisst du aber die wichtigsten Fragen nicht.
 
@@ -45,15 +44,15 @@ Der Zustand von Treppenhaus, Keller und Gemeinschaftsflächen und ob der Aufzug 
 
 In der Türkei gehört das Thema Erdbeben zu jedem Wohnungskauf. Das Baujahr ist ein erster Anhaltspunkt, weil sich die Erdbebenvorschriften im Lauf der Jahre geändert haben. Über ein einzelnes Gebäude sagt es allein aber wenig. Mehr dazu liest du in [Baujahr und Erdbebensicherheit in der Türkei](../baujahr-und-erdbebensicherheit-tuerkei/).
 
-Du kannst Verkäufer oder Verwaltung nach Baugenehmigung, genehmigtem Bauplan und einer eventuell durchgeführten statischen Untersuchung fragen. Eine verlässliche Einschätzung des Gebäudes kann nur ein qualifizierter Bauingenieur geben. Auch die türkische Pflicht-Erdbebenversicherung (DASK) begegnet dir beim Grundbuchtermin; die aktuellen Regeln prüfst du am besten bei offiziellen Stellen.
+Du kannst Verkäufer oder Verwaltung nach Baugenehmigung, genehmigtem Bauplan und einer eventuell durchgeführten statischen Untersuchung fragen. Eine verlässliche Einschätzung des Gebäudes kann nur ein qualifizierter Bauingenieur geben. Frag auch, ob die türkische Pflicht-Erdbebenversicherung (DASK) besteht.
 
 ## Grundbuch und Schulden
 
 Gefällt dir die Wohnung, beginnt der Papierkram. Die wichtigsten Fragen: Welche Art von Eintrag gibt es (Wohnungseigentum, Eintrag aus der Bauphase oder Bruchteilseigentum), sind Hypothek, Pfändung oder Vermerke eingetragen, und hat das Gebäude eine Nutzungsgenehmigung?
 
-Stell sicher, dass der Verkäufer wirklich der Eigentümer ist. Handelt jemand anderes für ihn, kläre, mit welcher Vollmacht. Die Übertragung selbst findet beim Grundbuchamt statt, zuständig ist die [Generaldirektion für Grundbuch und Kataster](https://www.tkgm.gov.tr/). Verstehst du einen Eintrag nicht, frag einen Anwalt. Als ausländischer Käufer lohnt sich ein unabhängiger Anwalt in der Türkei besonders. Dieser Beitrag ist keine Rechtsberatung.
+Stell sicher, dass der Verkäufer wirklich der Eigentümer ist. Handelt jemand anderes für ihn, kläre, mit welcher Vollmacht. Lass dir die Schritte für Zahlung und Übertragung vom Grundbuchamt oder einem Anwalt bestätigen und verlass dich nicht allein auf ein privat unterschriebenes Papier. Verstehst du einen Eintrag nicht, frag einen Anwalt. Als ausländischer Käufer lohnt sich ein unabhängiger Anwalt in der Türkei besonders. Dieser Beitrag ist keine Rechtsberatung.
 
-Wenn du finanzieren willst, helfen dir an dieser Stelle die Fragen aus [kreditwürdige Immobilie in der Türkei](../kreditfaehige-immobilie-tuerkei/).
+Wenn du finanzieren willst, frag die Bank jetzt, ob sie Bedingungen an Grundbuchart oder Nutzungsgenehmigung stellt.
 
 ## Prüfliste und Renovierungsbudget in Fırsat Bul
 

@@ -1,11 +1,10 @@
 ---
 title: Bina yaşı ve deprem yönetmeliği - 2000 sonrası bina ne anlatır
 description: Türkiye'de deprem yönetmelikleri nasıl değişti, bina yaşı neden sadece kaba bir işarettir ve bir binanın durumunu gerçekten kim değerlendirebilir.
-date: 2026-12-21
+date: 2027-01-02
 slug: bina-yasi-ve-deprem-yonetmeligi
 keywords: bina yaşı, 2000 sonrası bina, deprem yönetmeliği, depreme dayanıklı bina nasıl anlaşılır, riskli yapı tespiti
 section: Riskler ve güvenlik
-draft: true
 ---
 Bina yaşı, bir binanın hangi dönemin deprem kurallarıyla tasarlanmış olabileceği hakkında kaba bir fikir verir, ama binanın depreme karşı durumu hakkında tek başına bir şey söylemez. Aynı yılda yapılmış iki bina; zemin, malzeme, işçilik, denetim ve sonradan yapılan değişikliklere göre birbirinden çok farklı olabilir. Bir binanın durumunu güvenilir şekilde ancak yetkin bir inşaat mühendisi ya da yetkili bir kuruluş değerlendirebilir.
 
@@ -19,13 +18,12 @@ Bu ilginin mantıklı bir temeli var: Deprem yönetmelikleri zaman içinde günc
 
 ## Deprem yönetmeliklerinin kısa tarihçesi
 
-Türkiye'de deprem bölgelerinde yapılacak binalar için kurallar uzun süredir vardır ve birkaç kez kapsamlı biçimde yenilenmiştir. Genel hatlarıyla:
+Türkiye'de deprem bölgelerinde yapılacak binalar için kurallar uzun süredir vardır ve zaman içinde yenilenmiştir. Son iki yönetmelik Resmî Gazete'de şöyle yayımlandı:
 
-- 1990'ların sonunda yürürlüğe giren ve halk arasında genellikle "1998 yönetmeliği" diye anılan düzenleme, betonarme binalar için daha ayrıntılı kurallar getirdi.
-- 2007 yılında yeni bir deprem yönetmeliği yayımlandı.
-- Türkiye Bina Deprem Yönetmeliği 2018'de yayımlandı ve 2019 başında yürürlüğe girdi. Bu yönetmelik, güncel deprem tehlike haritasıyla birlikte kullanılır.
+- [Deprem Bölgelerinde Yapılacak Binalar Hakkında Yönetmelik](https://www.resmigazete.gov.tr/eskiler/2007/03/20070306-3.htm) 6 Mart 2007'de yayımlandı ve aynı gün yürürlüğe girdi.
+- [Türkiye Bina Deprem Yönetmeliği](https://www.resmigazete.gov.tr/eskiler/2018/03/20180318M1-2.htm) 18 Mart 2018'de yayımlandı, 1 Ocak 2019'da yürürlüğe girdi ve 2007 yönetmeliğinin yerini aldı.
 
-Bunun yanında 2000'lerin başında yapı denetimi sistemi yeniden düzenlendi. Ayrıntılı ve güncel bilgi için [Çevre, Şehircilik ve İklim Değişikliği Bakanlığı](https://www.csb.gov.tr/) gibi resmî kaynaklara bakabilirsiniz.
+Bunun yanında 2001'de [4708 sayılı Yapı Denetimi Hakkında Kanun](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.4708.pdf) çıkarıldı. Daha eski bir bina için, yapıldığı tarihte hangi yönetmeliğin geçerli olduğunu bir inşaat mühendisine sorun.
 
 ## Bina yaşı neden sadece kaba bir işarettir
 
@@ -47,19 +45,19 @@ Bir evi ciddi olarak düşünüyorsanız, binanın durumu hakkında bilgi edinme
 
 Satıcıdan ya da bina yönetiminden yapı ruhsatını, onaylı projeyi ve iskân bilgisini isteyebilirsiniz. Binada daha önce bir inceleme ya da risk tespiti yapılıp yapılmadığını sorun. Ortak alanlarda, otoparkta ve bodrumda kolon ve kirişlerin görünen durumuna dikkat edin, ama bu gözlemi bir değerlendirme yerine koymayın.
 
-En sağlıklı yol, bağımsız ve yetkin bir inşaat mühendisinden görüş almaktır. Bina için resmî bir risk tespiti yaptırılması gerekiyorsa, bu tespit Bakanlık tarafından lisanslandırılmış kuruluşlarca yapılır ve bu süreç genellikle malikler tarafından başlatılır.
+En sağlıklı yol, bağımsız ve yetkin bir inşaat mühendisinden görüş almaktır. Resmî risk tespitini [6306 sayılı Kanun'a](https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6306.pdf) göre Kentsel Dönüşüm Başkanlığı'nın lisanslandırdığı kuruluşlar yapar.
 
-Bölgenin deprem tehlikesi hakkında genel bilgi için [AFAD](https://www.afad.gov.tr/) tarafından yayımlanan deprem tehlike haritasına bakılabilir. Bu harita bölgesel bir tehlikeyi gösterir, tek tek binaların durumunu göstermez.
+Bölgenin deprem tehlikesi hakkında genel bilgi için [18 Mart 2018 tarihli Resmî Gazete'de](https://www.resmigazete.gov.tr/eskiler/2018/03/20180318M1.htm) yayımlanan Türkiye Deprem Tehlike Haritası'na bakılabilir. Bu harita bölgesel bir tehlikeyi gösterir, tek tek binaların durumunu göstermez.
 
 ## Kentsel dönüşüm hakkında kısa bir not
 
-Afet riski altındaki alanların ve riskli yapıların dönüştürülmesine ilişkin kanun 2012'de yürürlüğe girdi ve bu süreç halk arasında kentsel dönüşüm olarak bilinir. Riskli yapı olarak tespit edilmiş ya da dönüşüm sürecindeki bir binada daire almak, kendine özgü hukuki ve mali sonuçlar doğurabilir. Böyle bir durumda karar vermeden önce bir avukattan ve ilgili belediyeden bilgi almak gerekir. Bu yazı hukuki tavsiye değildir.
+Afet riski altındaki alanların ve riskli yapıların dönüştürülmesine ilişkin 6306 sayılı Kanun 2012'de yayımlandı ve bu süreç halk arasında kentsel dönüşüm olarak bilinir. Riskli yapı olarak tespit edilmiş ya da dönüşüm sürecindeki bir binada daire almak, kendine özgü hukuki ve mali sonuçlar doğurabilir. Böyle bir durumda karar vermeden önce bir avukattan ve ilgili belediyeden bilgi almak gerekir. Bu yazı hukuki tavsiye değildir.
 
 ## Fırsat Bul'da bina yaşı filtresi
 
 Fırsat Bul'da arama kriterleriniz arasında ilçe, oda ve bütçenin yanında bina yaşı da bulunur. Böylece aramanızı belirli bir yapım dönemine göre daraltabilirsiniz. Tahmini piyasa değeri ise aynı ilçedeki benzer ilanların ortanca m² fiyatından hesaplanır; bunun nasıl okunduğunu [bir ev ilanının fiyatı adil mi](../ev-ilani-fiyati-adil-mi/) yazısında anlattık.
 
-Ancak uygulama bir binanın depreme karşı durumu hakkında hiçbir değerlendirme yapmaz. Bina yaşı bilgisi ilan verisinden gelir ve ilan sahibinin girdiği bilgiye bağlıdır. Sunulan veriler ilan verilerine dayalı istatistiksel tahminlerdir; yatırım tavsiyesi değildir. Ev gezerken sorulacak diğer sorular için [ev alırken kontrol listesi](../ev-alirken-kontrol-listesi/), iskân konusunda ise [iskân nedir](../iskan-nedir/) yazısına göz atabilirsiniz.
+Ancak uygulama bir binanın depreme karşı durumu hakkında hiçbir değerlendirme yapmaz. Bina yaşı bilgisi ilan verisinden gelir ve ilan sahibinin girdiği bilgiye bağlıdır. Sunulan veriler ilan verilerine dayalı istatistiksel tahminlerdir; yatırım tavsiyesi değildir. Ev gezerken sorulacak diğer sorular için [ev alırken kontrol listesi](../ev-alirken-kontrol-listesi/) yazısına göz atabilirsiniz.
 
 ## Sık sorulan sorular
 
@@ -69,11 +67,11 @@ Yapım yılı tek başına bunu söylemez. 2000 sonrası binalar daha güncel ku
 
 ### Türkiye'de deprem yönetmeliği ne zaman değişti?
 
-Genel hatlarıyla 1990'ların sonunda, 2007'de ve son olarak 2018'de yeni yönetmelikler yayımlandı. Türkiye Bina Deprem Yönetmeliği 2019 başında yürürlüğe girdi. Güncel bilgi için resmî kaynaklara bakın.
+Son iki yönetmelik 2007'de ve 2018'de yayımlandı. Türkiye Bina Deprem Yönetmeliği 1 Ocak 2019'da yürürlüğe girdi. Güncel bilgi için resmî kaynaklara bakın.
 
 ### Bir binanın riskli olup olmadığı nasıl öğrenilir?
 
-Resmî risk tespiti, Bakanlık tarafından lisanslandırılmış kuruluşlarca yapılır. Daha önce tespit yapılıp yapılmadığını satıcıya, bina yönetimine ve belediyeye sorabilirsiniz. Bağımsız bir inşaat mühendisinin görüşü de önemli bir adımdır.
+Resmî risk tespiti, Kentsel Dönüşüm Başkanlığı'nın lisanslandırdığı kuruluşlarca yapılır. Daha önce tespit yapılıp yapılmadığını satıcıya, bina yönetimine ve belediyeye sorabilirsiniz. Bağımsız bir inşaat mühendisinin görüşü de önemli bir adımdır.
 
 ### Fırsat Bul binanın depreme dayanıklı olup olmadığını gösterir mi?
 

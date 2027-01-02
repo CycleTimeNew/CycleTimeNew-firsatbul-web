@@ -1,11 +1,10 @@
 ---
 title: Property scam signs - when a Turkish listing looks too cheap
 description: A home listed far below market may hide a data error, a shared title, a missing occupancy permit or a scam. What to check and how to verify safely.
-date: 2026-12-21
+date: 2027-01-02
 slug: listings-that-look-too-cheap
 keywords: property scam signs, too good to be true listing, property scams turkey, fake property listing
 section: Risks and checks
-draft: true
 ---
 A home listed far below the market price can be a real opportunity, but more often there is a reason for the low price. Sometimes it is a simple data error, sometimes a legal issue with the title deed or the occupancy permit, and sometimes it is an attempt at fraud. When a listing looks too good to be true, the first job is not to get excited but to find out why it is so cheap.
 
@@ -25,9 +24,9 @@ Not every cheap listing is risky. Sometimes the problem is in the listing itself
 
 For some listings the low price comes from the home's legal status. These issues do not always make a purchase impossible, but you need to understand them.
 
-**Shared title.** The home may belong to several people with fractional shares, which affects use, sale and borrowing. See [shared title deed risks](../shared-title-deed-risks/) for details.
+**Shared title.** The home may belong to several people with fractional shares, which affects use, sale and borrowing.
 
-**No occupancy permit.** A building without its *iskan* can run into problems with utility connections, loans and the type of title. We explain this in [occupancy permit in Turkey](../occupancy-permit-turkey/).
+**No occupancy permit.** A building without its *iskan* can run into problems with utility connections, loans and the type of title.
 
 **Entries on the title.** The title record may carry a seizure, a mortgage or other annotations. An unresolved entry can make the sale difficult or put the buyer at risk.
 
@@ -50,7 +49,7 @@ None of these signs proves fraud on its own. Each one tells you to stop and chec
 
 The most important rule is simple: do not pay a deposit or anything else before the title record has been verified through official channels.
 
-See the home in person, or have someone you trust see it for you. Make sure the seller really is the owner, and if someone is acting for them, find out under what authority. The transfer takes place at the land registry office, and land registry matters are handled by the [General Directorate of Land Registry and Cadastre](https://www.tkgm.gov.tr/). If you work with an estate agent, asking to see their licence is reasonable.
+See the home in person, or have someone you trust see it for you. Make sure the seller really is the owner, and if someone is acting for them, find out under what authority. Check the payment and transfer steps with the land registry or a lawyer, and do not rely on a privately signed paper alone. If you work with an estate agent, asking to see their licence is reasonable.
 
 If something looks suspicious, report the listing to the listing site. If you believe you have been targeted by a fraud attempt, you can go to the police. For legal questions, consult a lawyer. Buyers abroad in particular should use an independent Turkish lawyer rather than one suggested by the seller.
 
@@ -78,7 +77,7 @@ A deposit requested before a viewing, a seller who avoids showing the home, pres
 
 ### Should I pay a deposit before seeing a property?
 
-This is one of the most common requests in fraud attempts. The safest approach is not to pay anything before seeing the home and verifying the title record.
+A request like this is a serious warning sign. The safest approach is not to pay anything before seeing the home and verifying the title record.
 
 ### Does Fırsat Bul detect fake listings?
 

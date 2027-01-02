@@ -1,11 +1,10 @@
 ---
 title: Duplicate property listings - same home, different prices
 description: Why the same Turkish home shows up on several property sites with different prices and photos, how to spot duplicate listings and compare prices fairly.
-date: 2026-12-21
+date: 2027-01-02
 slug: same-listing-on-multiple-sites
 keywords: duplicate property listings, same house different price, duplicate listings turkey, property portals turkey
 section: Valuation
-draft: true
 ---
 It is very common for the same home in Turkey to appear on several property sites, and sometimes several times on the same site, at different prices. Usually there is nothing sinister behind it. The owner has given the home to more than one agent, listings were updated at different times, or fees are shown differently in the price. Even so, duplicates make it easy to misread the market.
 
@@ -25,7 +24,7 @@ That last case matters to a buyer. A home that has been on the market for a long
 
 Part of the difference can be explained. Agents may include their service fee in the price in different ways. One may have built in room for negotiation, another may not. One price may include furniture and another may not.
 
-Part of it is simply old information. A listing that was never updated keeps showing a price that no longer applies. Sometimes the floor area is entered differently as well, gross (*brüt*) in one listing and net in another, which makes the price per m² look different too. We explain that difference in [price per square metre](../price-per-square-metre/).
+Part of it is simply old information. A listing that was never updated keeps showing a price that no longer applies. Sometimes the floor area is entered differently as well, gross (*brüt*) in one listing and net in another, which makes the price per m² look different too. Compare prices only on the same type of area; see our [price per square metre benchmark](../en-price-per-square-meter-benchmark/).
 
 ## How to recognise a duplicate
 
@@ -44,7 +43,7 @@ Duplicates also distort the picture when you try to judge the price level of an 
 
 Two habits help. Count each home once, and look at the median rather than the average. The median is the middle value when you sort the prices, and it is much less affected by a few extreme ones.
 
-If you like a particular home, note the prices in the different listings and ask the people behind them which one is current. The lowest price is not always the valid one, but knowing which figure is on the table helps when you negotiate. Our guide on [how to negotiate a house price](../how-to-negotiate-house-price/) covers the next step.
+If you like a particular home, note the prices in the different listings and ask the people behind them which one is current. The lowest price is not always the valid one, but knowing which figure is on the table helps when you negotiate. Our guide on [how to negotiate a house price](../en-offer-checklist-from-comps/) covers the next step.
 
 ## How Fırsat Bul handles duplicates
 

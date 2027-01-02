@@ -1,11 +1,10 @@
 ---
 title: Doppelte Immobilieninserate - eine Wohnung auf mehreren Portalen
 description: Warum dieselbe Wohnung in der Türkei auf mehreren Portalen zu unterschiedlichen Preisen steht, wie du doppelte Inserate erkennst und fair vergleichst.
-date: 2026-12-21
+date: 2027-01-02
 slug: gleiches-inserat-mehrere-portale
 keywords: doppelte immobilieninserate, gleiche wohnung unterschiedlicher preis, immobilienportale türkei, inserate vergleichen
 section: Bewertung
-draft: true
 ---
 Dass dieselbe Wohnung in der Türkei auf mehreren Immobilienportalen und manchmal sogar mehrfach auf demselben Portal zu verschiedenen Preisen steht, ist ganz normal. Meist steckt nichts Böses dahinter: Der Eigentümer hat mehrere Makler beauftragt, Inserate wurden zu unterschiedlichen Zeiten aktualisiert, oder Gebühren sind unterschiedlich eingerechnet. Trotzdem führen solche Doppelungen schnell zu einem falschen Bild vom Markt.
 
@@ -25,7 +24,7 @@ Gerade dieser Fall ist für Käufer interessant. Eine Wohnung, die lange auf dem
 
 Ein Teil der Unterschiede lässt sich erklären. Makler rechnen ihre Provision unterschiedlich in den Preis ein. Einer plant Verhandlungsspielraum ein, der andere nicht. Ein Preis gilt mit Möbeln, der andere ohne.
 
-Ein anderer Teil ist schlicht veraltet. Ein nicht aktualisiertes Inserat zeigt weiter einen Preis, der nicht mehr gilt. Manchmal ist auch die Fläche unterschiedlich angegeben, einmal brutto (*brüt*), einmal netto, und schon sieht der Quadratmeterpreis anders aus. Den Unterschied erklären wir in [Quadratmeterpreis berechnen](../quadratmeterpreis-berechnen/).
+Ein anderer Teil ist schlicht veraltet. Ein nicht aktualisiertes Inserat zeigt weiter einen Preis, der nicht mehr gilt. Manchmal ist auch die Fläche unterschiedlich angegeben, einmal brutto (*brüt*), einmal netto, und schon sieht der Quadratmeterpreis anders aus. Vergleiche Preise deshalb nur auf derselben Flächenbasis; mehr dazu unter [Quadratmeterpreis vergleichen](../de-quadratmeterpreis-immobilienkauf-vergleichen/).
 
 ## Doppelte Inserate erkennen
 
@@ -44,7 +43,7 @@ Doppelte Inserate verzerren auch das Bild, wenn du das Preisniveau einer Gegend 
 
 Zwei Gewohnheiten helfen: Zähl jede Wohnung nur einmal, und schau auf den Median statt auf den Durchschnitt. Der Median ist der mittlere Wert, wenn du die Preise sortierst, und reagiert kaum auf einzelne Ausreißer.
 
-Gefällt dir eine bestimmte Wohnung, notiere die Preise aus den verschiedenen Inseraten und frag nach, welcher aktuell ist. Der niedrigste Preis ist nicht immer der gültige. Aber wenn du weißt, welche Zahl im Raum steht, hilft dir das in der Verhandlung. Wie du sie vorbereitest, steht in [Immobilienpreis verhandeln](../immobilienpreis-verhandeln/).
+Gefällt dir eine bestimmte Wohnung, notiere die Preise aus den verschiedenen Inseraten und frag nach, welcher aktuell ist. Der niedrigste Preis ist nicht immer der gültige. Aber wenn du weißt, welche Zahl im Raum steht, hilft dir das in der Verhandlung. Wie du sie vorbereitest, steht in [Immobilienpreis verhandeln](../de-verhandeln-mit-vergleichswerten/).
 
 ## Wie Fırsat Bul mit Doppelungen umgeht
 

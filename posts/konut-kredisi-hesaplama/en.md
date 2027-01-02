@@ -1,15 +1,14 @@
 ---
 title: Mortgage payment calculation - the formula and total interest
-description: How a monthly mortgage payment is calculated, why a longer term costs more interest, which extra costs apply in Turkey and what limits the loan amount.
-date: 2026-12-21
+description: How a monthly mortgage payment is calculated, why a longer term costs more interest, which extra costs can apply in Turkey and how early repayment works.
+date: 2027-01-02
 slug: mortgage-payment-calculation
 keywords: mortgage payment formula, mortgage calculator, monthly mortgage payment, mortgage in turkey, total interest
 section: Mortgages and yield
-draft: true
 ---
 Most mortgages are repaid in equal monthly instalments, known as an annuity. The loan amount, the monthly interest rate and the term go into one formula, which produces the same payment every month. In the early months most of each payment is interest; over time the share that repays the loan grows. A longer term lowers the payment but raises the total interest considerably.
 
-Below we explain the formula with a hypothetical example, list the costs that can come on top of the instalment in Turkey, and outline the rules that limit how much can be borrowed. Rates and rules change often, so get current information from your bank and official sources.
+Below we explain the formula with a hypothetical example, list the costs that can come on top of the instalment in Turkey, and suggest what to ask your bank. Rates and rules change often, so get current information from your bank and official sources.
 
 ## The annuity formula
 
@@ -39,23 +38,23 @@ The real cost of a loan is more than the interest. Depending on the bank and the
 - Taxes or fund charges that regulations may apply to the loan,
 - Land registry procedures to register the mortgage.
 
-Banks in Turkey must tell consumers the total cost of the loan and its annual cost rate. When you compare offers, that total gives a truer picture than the interest rate alone. The other purchase costs are covered in [the title deed fee in Turkey](../title-deed-fee-turkey/).
+Ask the bank for all the terms in writing before you sign. When you compare offers, the total cost gives a truer picture than the interest rate alone. The other purchase costs are covered in [the title deed fee in Turkey](../title-deed-fee-turkey/).
 
-## Rules that limit the loan amount
+## What decides the loan amount
 
-In Turkey, the amount a bank may lend against a home can be capped as a share of the home's value. The Banking Regulation and Supervision Agency (BDDK) can set these limits differently depending on the value of the home and, in some rules, its energy class. The limits change from time to time, so we give no figures here. Check current rules on the [BDDK website](https://www.bddk.org.tr/) and with your bank.
+How much a bank will lend against a home depends on its own assessment and on the rules in force when you apply. Those rules can change, so we give no percentages here; ask your bank for the limit that applies to you.
 
-Banks also make their own assessment: your income, credit history and the appraised value of the home affect approval and amount. If you live abroad or are not a Turkish citizen, whether and on what terms a Turkish bank will lend to you is up to the bank, so ask early. The property itself must be suitable for a mortgage too; see [what makes a property mortgage eligible](../mortgage-eligible-property/).
+Your income, credit history and the appraised value of the home can affect approval and amount. If you live abroad or are not a Turkish citizen, whether and on what terms a Turkish bank will lend to you is up to the bank, so ask early. Ask too whether the bank has conditions on the title type or the occupancy permit.
 
 ## Deciding on a loan
 
-A payment you can comfortably afford can matter more than the lowest rate. It is sensible to leave room for unexpected costs, changes in income and charges beyond interest. Knowing where a home's price stands against comparables also matters before you borrow, because every unit overpaid is financed with interest. Our guide on [how to estimate a home's value](../how-to-estimate-home-value/) shows how.
+A payment you can comfortably afford can matter more than the lowest rate. It is sensible to leave room for unexpected costs, changes in income and charges beyond interest. Knowing where a home's price stands against comparables also matters before you borrow, because every unit overpaid is financed with interest. Our article on [whether a listing price is fair](../is-a-listing-price-fair/) shows how.
 
-When you compare offers, check whether the rate is fixed or variable, because that decides whether the payment stays the same over the term. Making partial prepayments or repaying the loan early may also be possible, in which case the remaining balance and interest are recalculated. Turkish consumer rules limit the fees a bank may charge for early repayment, but confirm the terms of your own loan in the contract and with your bank.
+When you compare offers, check whether the rate is fixed or variable, because that decides whether the payment stays the same over the term. Also ask what applies if you repay early, in part or in full, and whether the bank charges for it. Confirm the terms of your own loan in the contract and with your bank.
 
 ## Mortgage calculation in Fırsat Bul
 
-Fırsat Bul, an iPhone app for homes in Turkey, includes a mortgage calculator among its investor tools. While you look at a listing's asking price, comparable median value and estimated price gap, you can also work out the mortgage payment, the title deed fee and taxes, and a renovation budget in the same place. The calculations and data in the app are statistical estimates for information only, not investment advice. For a binding offer, talk to your bank.
+Fırsat Bul, an iPhone and Android app for homes in Turkey, includes a mortgage calculator among its investor tools. While you look at a listing's asking price, comparable median value and estimated price gap, you can also work out the mortgage payment, the title deed fee and taxes, and a renovation budget in the same place. The calculations and data in the app are statistical estimates for information only, not investment advice. For a binding offer, talk to your bank.
 
 ## Frequently asked questions
 
