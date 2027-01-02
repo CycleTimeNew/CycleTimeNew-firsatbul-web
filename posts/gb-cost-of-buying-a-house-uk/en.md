@@ -2,10 +2,12 @@
 title: The Cost of Buying a House in the UK: Fees and Expenses to Budget For
 description: Plan the full cost of buying a house in the UK, including stamp duty, conveyancing, surveys, mortgage fees, removals and other expenses that buyers often overlook.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-cost-of-buying-a-house-uk
 category: taxes-and-buying-costs
 country: GB
 trend_keyword: stamp duty fees
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **The cost of buying a house in the UK includes the purchase price plus additional expenses such as stamp duty, legal fees, surveys, mortgage fees and moving costs.** Overlooking these costs can strain a budget, so planning for them early is important.
@@ -39,7 +41,7 @@ After buying, owners pay mortgage payments, council tax, buildings insurance, ut
 
 Create a list of expected costs and include a contingency for unexpected expenses. Compare quotes for services such as conveyancing and surveys.
 
-When choosing a property, comparing it with similar homes nearby helps judge whether the price is fair. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+When choosing a property, comparing it with similar homes nearby helps judge whether the price is fair.
 
 If you are preparing an offer, our guide to [making an offer on a house](/blog/gb-making-an-offer-on-a-house-uk/) explains the process.
 

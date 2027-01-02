@@ -2,10 +2,12 @@
 title: First-Time Buyer Deposits and Mortgages: How to Prepare
 description: Prepare for your first home purchase in the UK with guidance on deposits, mortgage affordability checks, loan-to-value, credit history and documents lenders request.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-first-time-buyer-deposit-and-mortgage
 category: mortgages-and-financing
 country: GB
 trend_keyword: first time buyer deposit
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A first-time buyer deposit is the portion of a property's purchase price that the buyer pays upfront, while the remainder is usually borrowed through a mortgage.** The size of the deposit affects the loan-to-value ratio, the mortgage options available and often the interest rate offered.
@@ -38,7 +40,7 @@ Our guide to [fixed-rate mortgages in the UK](/blog/gb-fixed-rate-mortgages-uk-e
 
 Beyond the deposit, buyers should budget for stamp duty where applicable, conveyancing fees, surveys, mortgage fees and moving costs. See our overview of [the cost of buying a house in the UK](/blog/gb-cost-of-buying-a-house-uk/) and our article on [first-time buyer stamp duty relief](/blog/gb-first-time-buyer-stamp-duty-relief/).
 
-When comparing properties, checking how each listing compares with similar homes nearby helps avoid overpaying. Fırsat Bul can support this by highlighting listings priced below comparable properties in the same area.
+When comparing properties, checking how each listing compares with similar homes nearby helps avoid overpaying.
 
 **How can first-time buyers strengthen their mortgage application?**
 

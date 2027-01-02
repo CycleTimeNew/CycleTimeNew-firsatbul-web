@@ -2,10 +2,12 @@
 title: Buy-to-Let Mortgages and Tax: What UK Landlords Should Understand
 description: Learn how buy-to-let mortgages work in the UK, how lenders assess rental income, and which tax considerations landlords should review before investing in property.
 date: 2026-12-20
+updated: 2027-01-02
 slug: gb-buy-to-let-mortgages-and-tax
 category: investment-and-renting
 country: GB
 trend_keyword: buy to let mortgage
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A buy-to-let mortgage is a loan used to buy a property intended to be rented out, and lenders usually assess it based largely on the expected rental income as well as the borrower's circumstances.** Buy-to-let investing involves financing, tax, regulation and management considerations.
@@ -34,7 +36,7 @@ Tax rules can change, so landlords should check current guidance or seek profess
 
 Rental yield compares annual rent with the property price. Gross yield uses rent before costs, while net yield accounts for expenses such as maintenance, insurance, letting fees and void periods.
 
-Comparing purchase prices with similar properties nearby helps assess whether a property is fairly priced, which affects yield. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+Comparing purchase prices with similar properties nearby helps assess whether a property is fairly priced, which affects yield.
 
 ## What responsibilities do landlords have?
 

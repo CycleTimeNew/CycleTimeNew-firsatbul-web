@@ -2,10 +2,12 @@
 title: Buying Off the Plan in Australia: Benefits, Risks and Key Checks
 description: Understand what buying off the plan means in Australia, including deposits, sunset clauses, valuation risks, stamp duty concessions and checks before signing.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-buying-off-the-plan-explained
 category: buying-and-deal-analysis
 country: AU
 trend_keyword: buying off the plan
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **Buying off the plan means purchasing a property before it is built, based on plans, designs and specifications provided by the developer.** It can offer advantages such as time to save and potential stamp duty concessions, but it also involves risks related to construction, valuation and market changes.
@@ -37,7 +39,7 @@ Some states offer stamp duty concessions for eligible off-the-plan purchases, of
 
 Review the contract, plans, finishes schedule, disclosure documents and developer's track record. Understand sunset clauses, deposit arrangements and any conditions.
 
-Comparing expected prices with similar completed properties nearby helps assess value. Fırsat Bul compares listings with comparable properties in the same area and highlights those priced below typical levels.
+Comparing expected prices with similar completed properties nearby helps assess value.
 
 See also our overview of [the costs of buying a home in Australia](/blog/au-costs-of-buying-a-home-australia/).
 

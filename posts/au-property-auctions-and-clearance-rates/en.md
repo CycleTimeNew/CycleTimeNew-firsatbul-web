@@ -2,10 +2,12 @@
 title: Property Auctions in Australia: How They Work and What Clearance Rates Mean
 description: Learn how property auctions work in Australia, what clearance rates indicate about market conditions, how to prepare before bidding and the risks of buying.
 date: 2026-12-20
+updated: 2027-01-02
 slug: au-property-auctions-and-clearance-rates
 category: buying-and-deal-analysis
 country: AU
 trend_keyword: australia property auction clearance rates
+cta_note: The app's store pages say its listings, prices and districts cover Türkiye.
 ---
 
 **A property auction in Australia is a public sale where buyers bid on a property and, if the reserve price is met, the highest bidder generally buys it under a contract that is usually unconditional.** Auctions are common in cities such as Sydney and Melbourne and require careful preparation.
@@ -36,8 +38,6 @@ Our guide to [building and pest inspections](/blog/au-building-and-pest-inspecti
 ## How can buyers decide on a bidding limit?
 
 Research recent sales of comparable properties, consider the property's condition and factor in buying costs. Setting a limit helps avoid overbidding in the heat of the moment.
-
-Fırsat Bul compares listings with similar properties in the same area and highlights those priced below typical levels, which can provide additional context when assessing value.
 
 See also our article on [sold house prices in Australia](/blog/au-sold-house-prices-comparable-sales/).
 
