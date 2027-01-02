@@ -62,7 +62,8 @@
    "gb-lease-extension-guide": "The next step for a buyer with a short lease."
   },
   "gb-making-an-offer-on-a-house-uk": {
-   "gb-gazumping-explained": "What can happen after an offer is accepted."
+   "gb-gazumping-explained": "What can happen after an offer is accepted.",
+   "gb-council-tax-bands-explained": "Check the band, and whether it may rise after the sale."
   },
   "us-fha-loan-first-time-home-buyer": {
    "us-first-time-home-buyer-programs-checklist": "Programs that first-time buyers check next to an FHA loan.",
@@ -90,6 +91,16 @@
   },
   "us-pmi-removal": {
    "us-debt-to-income-ratio-mortgage": "PMI counts in the ratio lenders use."
+  },
+  "gb-cost-of-buying-a-house-uk": {
+   "gb-council-tax-bands-explained": "A yearly cost that depends on the home's band."
+  },
+  "gb-council-tax-bands-explained": {
+   "gb-cost-of-buying-a-house-uk": "The one-off costs that come before the yearly bill.",
+   "gb-making-an-offer-on-a-house-uk": "The step after checking the band."
+  },
+  "gb-sold-house-prices-how-to-check-comparables": {
+   "gb-council-tax-bands-explained": "Comparing bands in the same street."
   }
  },
  "de": {
